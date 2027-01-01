@@ -30,6 +30,8 @@ def test_chooser_requires_secret_origin_json_and_is_single_flight(controls, monk
         release.set()
         assert first.result().json() == {'paths': [], 'cancelled': True}
     assert len(calls) == 1
+    assert nc._flight.acquire(timeout=5)  # the answer arrives a moment before the dialog slot is free again
+    nc._flight.release()
     assert client.post('/app/choose-files', json={}, headers=headers()).status_code == 200
     assert calls[0] == calls[1]  # one dedicated native UI thread across requests
 
