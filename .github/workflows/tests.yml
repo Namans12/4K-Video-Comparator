@@ -1,0 +1,110 @@
+name: tests
+
+on:
+  push:
+    branches: ["**"]
+  pull_request:
+  workflow_dispatch:
+
+concurrency:
+  group: ${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+
+permissions:
+  contents: read
+
+env:
+  PYTHONDONTWRITEBYTECODE: "1"
+
+jobs:
+  screens:
+    name: Screens (lint, tests, build)
+    runs-on: windows-latest
+    timeout-minutes: 20
+    defaults:
+      run:
+        working-directory: dashboard
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+          cache-dependency-path: dashboard/package-lock.json
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: npm ci
+      - run: npm run lint
+      - name: npm test
+        shell: pwsh
+        run: |
+          # Two test files ask the real Python backend for its answers; a scratch data folder keeps them isolated.
+          pip install -r requirements-dev.txt
+          $env:VIDEOLYZER_TEST_PYTHON = (Get-Command python).Source
+          $env:VIDEOLYZER_DATA_ROOT = Join-Path $env:RUNNER_TEMP 'app'
+          New-Item -ItemType Directory -Force $env:VIDEOLYZER_DATA_ROOT | Out-Null
+          npm test
+      - run: npm run build
+
+  backend:
+    name: App backend
+    runs-on: windows-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: choco install mediainfo-cli -y --no-progress
+      - run: choco install ffmpeg --version=7.1.1 -y --no-progress
+      - run: pip install -r engine/requirements.txt -r dashboard/requirements-dev.txt libtorrent==2.0.11
+      - name: Put the engine where the backend tests expect it
+        shell: pwsh
+        run: New-Item -ItemType Junction 'D:\Video Comparizer' -Target (Resolve-Path engine) | Out-Null
+      - name: pytest
+        shell: pwsh
+        working-directory: dashboard
+        run: |
+          $env:VIDEOLYZER_DATA_ROOT = Join-Path $env:RUNNER_TEMP 'never-created'
+          $env:VIDEOSUITE_SETTINGS = Join-Path $env:RUNNER_TEMP 'no_settings.json'
+          $env:VIDEOSUITE_CALIBRATION = Join-Path $env:RUNNER_TEMP 'no_calibration.json'
+          $env:VIDEOLYZER_SUITE_STARTUP_CHECK = '0'
+          $env:VIDEOSUITE_ROOT = 'D:\Video Comparizer'
+          $env:VIDEOSUITE_PYTHON = (Get-Command python).Source
+          # Left out: these need the build computer (packed downloads, its snapshot tool).
+          $buildPcOnly = @(
+            '--ignore=tests/test_app_payload.py'
+            '--ignore=tests/test_app_dependency_lock.py'
+            '--deselect=tests/test_app_preflight.py::test_approved_libtorrent_wheel_installs_a_package_folder'
+          )
+          python -m pytest -q @buildPcOnly
+
+  engine:
+    name: Comparison engine
+    runs-on: windows-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: choco install ffmpeg --version=7.1.1 -y --no-progress
+      # Core packages only. Tests that need a graphics card or the picture models skip themselves.
+      - run: pip install -r engine/requirements.txt -r engine/requirements-dev.txt
+      - name: pytest
+        shell: pwsh
+        working-directory: engine
+        run: |
+          # Left out: these need the build computer (setup compiler, the PyTorch packages) or a normal
+          # Windows user account (GitHub's test computers run as a shared administrator), or a graphics card.
+          $buildPcOnly = @(
+            '--deselect=tests/unit/test_app_installer.py::test_actual_compile_channels_isolate_identity_and_extraction'
+            '--deselect=tests/unit/test_videosuite_offline.py::test_offline_wrapper_denies_library_download_before_socket_connect'
+            '--deselect=tests/unit/test_core_cli_and_fast.py::test_fast_detail_metrics_compare_at_common_resolution'
+            '--deselect=tests/unit/test_app_instance.py::test_native_user_acl_mutex_pipe_roundtrip_in_uuid_namespace'
+            '--deselect=tests/unit/test_app_instance.py::test_second_launch_waits_through_startup_but_stops_when_the_starting_app_exits'
+            '--deselect=tests/unit/test_app_instance.py::test_stale_record_recovery_never_duplicates_live_orphan'
+            '--deselect=tests/unit/test_app_launcher.py::test_concurrent_second_install_launch_uses_real_uuid_mutex_and_authenticated_pipe'
+          )
+          python -m pytest tests -q @buildPcOnly

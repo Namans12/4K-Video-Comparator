@@ -1,0 +1,674 @@
+{
+ "schema": "videosuite-rank/1",
+ "tool_version": "0.4.0",
+ "quality": [
+  {
+   "id": "c4fabb6b66f3958ee8bc947c83301ed19e81253e",
+   "games": 2,
+   "margin": 0.0,
+   "quality_score": 55.0,
+   "rank": 1,
+   "label": "clip_a_crf18.mkv"
+  },
+  {
+   "id": "6d3692afb5c680ab90a9d6496cce0b8caa914ce7",
+   "games": 2,
+   "margin": 0.034172,
+   "quality_score": 50.0746,
+   "rank": 2,
+   "label": "clip_c_crf26.mp4"
+  },
+  {
+   "id": "d86118ee4d7a93234661b9e99bc74c684aa67d85",
+   "games": 2,
+   "margin": -0.034172,
+   "quality_score": 44.9253,
+   "rank": 3,
+   "label": "clip_b_crf34.mkv"
+  }
+ ],
+ "same_picture_groups": [
+  [
+   "clip_c_crf26.mp4"
+  ],
+  [
+   "clip_a_crf18.mkv"
+  ],
+  [
+   "clip_b_crf34.mkv"
+  ]
+ ],
+ "not_compared": [],
+ "missing_pairs": [],
+ "weights": {
+  "quality": 0.5,
+  "playback": 0.5
+ },
+ "devices": {
+  "galaxy_tab_s9_ultra/vlc": {
+   "ranking": [
+    {
+     "id": "c4fabb6b66f3958ee8bc947c83301ed19e81253e",
+     "label": "clip_a_crf18.mkv",
+     "quality_score": 55.0,
+     "quality_rank": 1,
+     "games": 2,
+     "playback_score": 58.0,
+     "score_range": [
+      58.0,
+      58.0
+     ],
+     "verdict": "PLAYS_DEGRADED",
+     "evidence": "reviewed",
+     "effective_hdr": "SDR",
+     "effective_audio": null,
+     "reasons": [
+      "the file has no audio track"
+     ],
+     "why": null,
+     "tier": 0,
+     "device_score": 56.5,
+     "ranking_score": 56.5,
+     "device_rank": 1,
+     "neutral_quality_score": 55.0,
+     "neutral_quality_rank": 1
+    },
+    {
+     "id": "6d3692afb5c680ab90a9d6496cce0b8caa914ce7",
+     "label": "clip_c_crf26.mp4",
+     "quality_score": 50.0746,
+     "quality_rank": 2,
+     "games": 2,
+     "playback_score": 58.0,
+     "score_range": [
+      58.0,
+      58.0
+     ],
+     "verdict": "PLAYS_DEGRADED",
+     "evidence": "reviewed",
+     "effective_hdr": "SDR",
+     "effective_audio": null,
+     "reasons": [
+      "the file has no audio track"
+     ],
+     "why": null,
+     "tier": 0,
+     "device_score": 54.0,
+     "ranking_score": 54.0373,
+     "device_rank": 2,
+     "neutral_quality_score": 50.0746,
+     "neutral_quality_rank": 2
+    },
+    {
+     "id": "d86118ee4d7a93234661b9e99bc74c684aa67d85",
+     "label": "clip_b_crf34.mkv",
+     "quality_score": 44.9253,
+     "quality_rank": 3,
+     "games": 2,
+     "playback_score": 58.0,
+     "score_range": [
+      58.0,
+      58.0
+     ],
+     "verdict": "PLAYS_DEGRADED",
+     "evidence": "reviewed",
+     "effective_hdr": "SDR",
+     "effective_audio": null,
+     "reasons": [
+      "the file has no audio track"
+     ],
+     "why": null,
+     "tier": 0,
+     "device_score": 51.5,
+     "ranking_score": 51.4626,
+     "device_rank": 3,
+     "neutral_quality_score": 44.9253,
+     "neutral_quality_rank": 3
+    }
+   ],
+   "will_not_play": [],
+   "not_compared": [],
+   "crossing": 4.9,
+   "crossing_note": "clip_a_crf18.mkv leads on picture (quality 55 vs 50); clip_c_crf26.mp4 would only move ahead if its playback score were 5 points higher than clip_a_crf18.mkv's (now +0).",
+   "quality_basis": "neutral",
+   "format_credit_removed": []
+  },
+  "galaxy_tab_s9_ultra/samsung_video": {
+   "ranking": [
+    {
+     "id": "c4fabb6b66f3958ee8bc947c83301ed19e81253e",
+     "label": "clip_a_crf18.mkv",
+     "quality_score": 55.0,
+     "quality_rank": 1,
+     "games": 2,
+     "playback_score": 58.0,
+     "score_range": [
+      43.0,
+      73.0
+     ],
+     "verdict": "PLAYS_DEGRADED",
+     "evidence": "inferred",
+     "effective_hdr": "SDR",
+     "effective_audio": null,
+     "reasons": [
+      "the file has no audio track"
+     ],
+     "why": null,
+     "tier": 0,
+     "device_score": 56.5,
+     "ranking_score": 52.75,
+     "device_rank": 1,
+     "neutral_quality_score": 55.0,
+     "neutral_quality_rank": 1
+    },
+    {
+     "id": "6d3692afb5c680ab90a9d6496cce0b8caa914ce7",
+     "label": "clip_c_crf26.mp4",
+     "quality_score": 50.0746,
+     "quality_rank": 2,
+     "games": 2,
+     "playback_score": 58.0,
+     "score_range": [
+      43.0,
+      73.0
+     ],
+     "verdict": "PLAYS_DEGRADED",
+     "evidence": "inferred",
+     "effective_hdr": "SDR",
+     "effective_audio": null,
+     "reasons": [
+      "the file has no audio track"
+     ],
+     "why": null,
+     "tier": 0,
+     "device_score": 54.0,
+     "ranking_score": 50.2873,
+     "device_rank": 2,
+     "neutral_quality_score": 50.0746,
+     "neutral_quality_rank": 2
+    },
+    {
+     "id": "d86118ee4d7a93234661b9e99bc74c684aa67d85",
+     "label": "clip_b_crf34.mkv",
+     "quality_score": 44.9253,
+     "quality_rank": 3,
+     "games": 2,
+     "playback_score": 58.0,
+     "score_range": [
+      43.0,
+      73.0
+     ],
+     "verdict": "PLAYS_DEGRADED",
+     "evidence": "inferred",
+     "effective_hdr": "SDR",
+     "effective_audio": null,
+     "reasons": [
+      "the file has no audio track"
+     ],
+     "why": null,
+     "tier": 0,
+     "device_score": 51.5,
+     "ranking_score": 47.7126,
+     "device_rank": 3,
+     "neutral_quality_score": 44.9253,
+     "neutral_quality_rank": 3
+    }
+   ],
+   "will_not_play": [],
+   "not_compared": [],
+   "crossing": 4.9,
+   "crossing_note": "clip_a_crf18.mkv leads on picture (quality 55 vs 50); clip_c_crf26.mp4 would only move ahead if its playback score were 5 points higher than clip_a_crf18.mkv's (now +0).",
+   "quality_basis": "neutral",
+   "format_credit_removed": []
+  },
+  "sony_bravia_8_ii/builtin_usb": {
+   "ranking": [
+    {
+     "id": "c4fabb6b66f3958ee8bc947c83301ed19e81253e",
+     "label": "clip_a_crf18.mkv",
+     "quality_score": 55.0,
+     "quality_rank": 1,
+     "games": 2,
+     "playback_score": 58.0,
+     "score_range": [
+      58.0,
+      58.0
+     ],
+     "verdict": "PLAYS_DEGRADED",
+     "evidence": "official",
+     "effective_hdr": "SDR",
+     "effective_audio": null,
+     "reasons": [
+      "the file has no audio track"
+     ],
+     "why": null,
+     "tier": 0,
+     "device_score": 56.5,
+     "ranking_score": 56.5,
+     "device_rank": 1,
+     "neutral_quality_score": 55.0,
+     "neutral_quality_rank": 1
+    },
+    {
+     "id": "6d3692afb5c680ab90a9d6496cce0b8caa914ce7",
+     "label": "clip_c_crf26.mp4",
+     "quality_score": 50.0746,
+     "quality_rank": 2,
+     "games": 2,
+     "playback_score": 58.0,
+     "score_range": [
+      58.0,
+      58.0
+     ],
+     "verdict": "PLAYS_DEGRADED",
+     "evidence": "official",
+     "effective_hdr": "SDR",
+     "effective_audio": null,
+     "reasons": [
+      "the file has no audio track"
+     ],
+     "why": null,
+     "tier": 0,
+     "device_score": 54.0,
+     "ranking_score": 54.0373,
+     "device_rank": 2,
+     "neutral_quality_score": 50.0746,
+     "neutral_quality_rank": 2
+    },
+    {
+     "id": "d86118ee4d7a93234661b9e99bc74c684aa67d85",
+     "label": "clip_b_crf34.mkv",
+     "quality_score": 44.9253,
+     "quality_rank": 3,
+     "games": 2,
+     "playback_score": 58.0,
+     "score_range": [
+      58.0,
+      58.0
+     ],
+     "verdict": "PLAYS_DEGRADED",
+     "evidence": "official",
+     "effective_hdr": "SDR",
+     "effective_audio": null,
+     "reasons": [
+      "the file has no audio track"
+     ],
+     "why": null,
+     "tier": 0,
+     "device_score": 51.5,
+     "ranking_score": 51.4626,
+     "device_rank": 3,
+     "neutral_quality_score": 44.9253,
+     "neutral_quality_rank": 3
+    }
+   ],
+   "will_not_play": [],
+   "not_compared": [],
+   "crossing": 4.9,
+   "crossing_note": "clip_a_crf18.mkv leads on picture (quality 55 vs 50); clip_c_crf26.mp4 would only move ahead if its playback score were 5 points higher than clip_a_crf18.mkv's (now +0).",
+   "quality_basis": "neutral",
+   "format_credit_removed": []
+  },
+  "sony_bravia_8_ii/kodi": {
+   "ranking": [
+    {
+     "id": "c4fabb6b66f3958ee8bc947c83301ed19e81253e",
+     "label": "clip_a_crf18.mkv",
+     "quality_score": 55.0,
+     "quality_rank": 1,
+     "games": 2,
+     "playback_score": 58.0,
+     "score_range": [
+      43.0,
+      73.0
+     ],
+     "verdict": "PLAYS_DEGRADED",
+     "evidence": "inferred",
+     "effective_hdr": "SDR",
+     "effective_audio": null,
+     "reasons": [
+      "the file has no audio track"
+     ],
+     "why": null,
+     "tier": 0,
+     "device_score": 56.5,
+     "ranking_score": 52.75,
+     "device_rank": 1,
+     "neutral_quality_score": 55.0,
+     "neutral_quality_rank": 1
+    },
+    {
+     "id": "6d3692afb5c680ab90a9d6496cce0b8caa914ce7",
+     "label": "clip_c_crf26.mp4",
+     "quality_score": 50.0746,
+     "quality_rank": 2,
+     "games": 2,
+     "playback_score": 58.0,
+     "score_range": [
+      43.0,
+      73.0
+     ],
+     "verdict": "PLAYS_DEGRADED",
+     "evidence": "inferred",
+     "effective_hdr": "SDR",
+     "effective_audio": null,
+     "reasons": [
+      "the file has no audio track"
+     ],
+     "why": null,
+     "tier": 0,
+     "device_score": 54.0,
+     "ranking_score": 50.2873,
+     "device_rank": 2,
+     "neutral_quality_score": 50.0746,
+     "neutral_quality_rank": 2
+    },
+    {
+     "id": "d86118ee4d7a93234661b9e99bc74c684aa67d85",
+     "label": "clip_b_crf34.mkv",
+     "quality_score": 44.9253,
+     "quality_rank": 3,
+     "games": 2,
+     "playback_score": 58.0,
+     "score_range": [
+      43.0,
+      73.0
+     ],
+     "verdict": "PLAYS_DEGRADED",
+     "evidence": "inferred",
+     "effective_hdr": "SDR",
+     "effective_audio": null,
+     "reasons": [
+      "the file has no audio track"
+     ],
+     "why": null,
+     "tier": 0,
+     "device_score": 51.5,
+     "ranking_score": 47.7126,
+     "device_rank": 3,
+     "neutral_quality_score": 44.9253,
+     "neutral_quality_rank": 3
+    }
+   ],
+   "will_not_play": [],
+   "not_compared": [],
+   "crossing": 4.9,
+   "crossing_note": "clip_a_crf18.mkv leads on picture (quality 55 vs 50); clip_c_crf26.mp4 would only move ahead if its playback score were 5 points higher than clip_a_crf18.mkv's (now +0).",
+   "quality_basis": "neutral",
+   "format_credit_removed": []
+  },
+  "sony_bravia_8_ii/just_player": {
+   "ranking": [
+    {
+     "id": "c4fabb6b66f3958ee8bc947c83301ed19e81253e",
+     "label": "clip_a_crf18.mkv",
+     "quality_score": 55.0,
+     "quality_rank": 1,
+     "games": 2,
+     "playback_score": 58.0,
+     "score_range": [
+      43.0,
+      73.0
+     ],
+     "verdict": "PLAYS_DEGRADED",
+     "evidence": "inferred",
+     "effective_hdr": "SDR",
+     "effective_audio": null,
+     "reasons": [
+      "the file has no audio track"
+     ],
+     "why": null,
+     "tier": 0,
+     "device_score": 56.5,
+     "ranking_score": 52.75,
+     "device_rank": 1,
+     "neutral_quality_score": 55.0,
+     "neutral_quality_rank": 1
+    },
+    {
+     "id": "6d3692afb5c680ab90a9d6496cce0b8caa914ce7",
+     "label": "clip_c_crf26.mp4",
+     "quality_score": 50.0746,
+     "quality_rank": 2,
+     "games": 2,
+     "playback_score": 58.0,
+     "score_range": [
+      43.0,
+      73.0
+     ],
+     "verdict": "PLAYS_DEGRADED",
+     "evidence": "inferred",
+     "effective_hdr": "SDR",
+     "effective_audio": null,
+     "reasons": [
+      "the file has no audio track"
+     ],
+     "why": null,
+     "tier": 0,
+     "device_score": 54.0,
+     "ranking_score": 50.2873,
+     "device_rank": 2,
+     "neutral_quality_score": 50.0746,
+     "neutral_quality_rank": 2
+    },
+    {
+     "id": "d86118ee4d7a93234661b9e99bc74c684aa67d85",
+     "label": "clip_b_crf34.mkv",
+     "quality_score": 44.9253,
+     "quality_rank": 3,
+     "games": 2,
+     "playback_score": 58.0,
+     "score_range": [
+      43.0,
+      73.0
+     ],
+     "verdict": "PLAYS_DEGRADED",
+     "evidence": "inferred",
+     "effective_hdr": "SDR",
+     "effective_audio": null,
+     "reasons": [
+      "the file has no audio track"
+     ],
+     "why": null,
+     "tier": 0,
+     "device_score": 51.5,
+     "ranking_score": 47.7126,
+     "device_rank": 3,
+     "neutral_quality_score": 44.9253,
+     "neutral_quality_rank": 3
+    }
+   ],
+   "will_not_play": [],
+   "not_compared": [],
+   "crossing": 4.9,
+   "crossing_note": "clip_a_crf18.mkv leads on picture (quality 55 vs 50); clip_c_crf26.mp4 would only move ahead if its playback score were 5 points higher than clip_a_crf18.mkv's (now +0).",
+   "quality_basis": "neutral",
+   "format_credit_removed": []
+  },
+  "vivobook_pro_16x/vlc": {
+   "ranking": [
+    {
+     "id": "c4fabb6b66f3958ee8bc947c83301ed19e81253e",
+     "label": "clip_a_crf18.mkv",
+     "quality_score": 55.0,
+     "quality_rank": 1,
+     "games": 2,
+     "playback_score": 58.0,
+     "score_range": [
+      43.0,
+      73.0
+     ],
+     "verdict": "PLAYS_DEGRADED",
+     "evidence": "inferred",
+     "effective_hdr": "SDR",
+     "effective_audio": null,
+     "reasons": [
+      "the file has no audio track"
+     ],
+     "why": null,
+     "tier": 0,
+     "device_score": 56.5,
+     "ranking_score": 52.75,
+     "device_rank": 1,
+     "neutral_quality_score": 55.0,
+     "neutral_quality_rank": 1
+    },
+    {
+     "id": "6d3692afb5c680ab90a9d6496cce0b8caa914ce7",
+     "label": "clip_c_crf26.mp4",
+     "quality_score": 50.0746,
+     "quality_rank": 2,
+     "games": 2,
+     "playback_score": 58.0,
+     "score_range": [
+      43.0,
+      73.0
+     ],
+     "verdict": "PLAYS_DEGRADED",
+     "evidence": "inferred",
+     "effective_hdr": "SDR",
+     "effective_audio": null,
+     "reasons": [
+      "the file has no audio track"
+     ],
+     "why": null,
+     "tier": 0,
+     "device_score": 54.0,
+     "ranking_score": 50.2873,
+     "device_rank": 2,
+     "neutral_quality_score": 50.0746,
+     "neutral_quality_rank": 2
+    },
+    {
+     "id": "d86118ee4d7a93234661b9e99bc74c684aa67d85",
+     "label": "clip_b_crf34.mkv",
+     "quality_score": 44.9253,
+     "quality_rank": 3,
+     "games": 2,
+     "playback_score": 58.0,
+     "score_range": [
+      43.0,
+      73.0
+     ],
+     "verdict": "PLAYS_DEGRADED",
+     "evidence": "inferred",
+     "effective_hdr": "SDR",
+     "effective_audio": null,
+     "reasons": [
+      "the file has no audio track"
+     ],
+     "why": null,
+     "tier": 0,
+     "device_score": 51.5,
+     "ranking_score": 47.7126,
+     "device_rank": 3,
+     "neutral_quality_score": 44.9253,
+     "neutral_quality_rank": 3
+    }
+   ],
+   "will_not_play": [],
+   "not_compared": [],
+   "crossing": 4.9,
+   "crossing_note": "clip_a_crf18.mkv leads on picture (quality 55 vs 50); clip_c_crf26.mp4 would only move ahead if its playback score were 5 points higher than clip_a_crf18.mkv's (now +0).",
+   "quality_basis": "neutral",
+   "format_credit_removed": []
+  },
+  "vivobook_pro_16x/windows_player": {
+   "ranking": [
+    {
+     "id": "c4fabb6b66f3958ee8bc947c83301ed19e81253e",
+     "label": "clip_a_crf18.mkv",
+     "quality_score": 55.0,
+     "quality_rank": 1,
+     "games": 2,
+     "playback_score": 58.0,
+     "score_range": [
+      43.0,
+      73.0
+     ],
+     "verdict": "PLAYS_DEGRADED",
+     "evidence": "inferred",
+     "effective_hdr": "SDR",
+     "effective_audio": null,
+     "reasons": [
+      "the file has no audio track"
+     ],
+     "why": null,
+     "tier": 0,
+     "device_score": 56.5,
+     "ranking_score": 52.75,
+     "device_rank": 1,
+     "neutral_quality_score": 55.0,
+     "neutral_quality_rank": 1
+    },
+    {
+     "id": "6d3692afb5c680ab90a9d6496cce0b8caa914ce7",
+     "label": "clip_c_crf26.mp4",
+     "quality_score": 50.0746,
+     "quality_rank": 2,
+     "games": 2,
+     "playback_score": 58.0,
+     "score_range": [
+      43.0,
+      73.0
+     ],
+     "verdict": "PLAYS_DEGRADED",
+     "evidence": "inferred",
+     "effective_hdr": "SDR",
+     "effective_audio": null,
+     "reasons": [
+      "the file has no audio track"
+     ],
+     "why": null,
+     "tier": 0,
+     "device_score": 54.0,
+     "ranking_score": 50.2873,
+     "device_rank": 2,
+     "neutral_quality_score": 50.0746,
+     "neutral_quality_rank": 2
+    },
+    {
+     "id": "d86118ee4d7a93234661b9e99bc74c684aa67d85",
+     "label": "clip_b_crf34.mkv",
+     "quality_score": 44.9253,
+     "quality_rank": 3,
+     "games": 2,
+     "playback_score": 58.0,
+     "score_range": [
+      43.0,
+      73.0
+     ],
+     "verdict": "PLAYS_DEGRADED",
+     "evidence": "inferred",
+     "effective_hdr": "SDR",
+     "effective_audio": null,
+     "reasons": [
+      "the file has no audio track"
+     ],
+     "why": null,
+     "tier": 0,
+     "device_score": 51.5,
+     "ranking_score": 47.7126,
+     "device_rank": 3,
+     "neutral_quality_score": 44.9253,
+     "neutral_quality_rank": 3
+    }
+   ],
+   "will_not_play": [],
+   "not_compared": [],
+   "crossing": 4.9,
+   "crossing_note": "clip_a_crf18.mkv leads on picture (quality 55 vs 50); clip_c_crf26.mp4 would only move ahead if its playback score were 5 points higher than clip_a_crf18.mkv's (now +0).",
+   "quality_basis": "neutral",
+   "format_credit_removed": []
+  }
+ },
+ "stale_reports": [],
+ "legacy_reports": [],
+ "head_to_head_conflicts": [],
+ "settings": {
+  "path": "C:\\fixtures\\suite\\no_settings.json",
+  "loaded": false,
+  "errors": [],
+  "applied_count": 0
+ }
+}

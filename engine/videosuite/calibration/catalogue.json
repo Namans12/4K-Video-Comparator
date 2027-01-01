@@ -1,0 +1,691 @@
+{
+  "schema": "videosuite-calibration-catalogue/1",
+  "version": 1,
+  "device": "sony_bravia_8_ii",
+  "tests": [
+    {
+      "id": "T01",
+      "title": "Dolby Digital Plus Atmos on TV speakers",
+      "required_conditions": {"audio_output": "tv_speakers"},
+      "class": "decisive",
+      "players": [
+        "builtin_usb",
+        "kodi",
+        "just_player"
+      ],
+      "rule": "audio.eac3",
+      "source": {
+        "kind": "excerpt",
+        "selector": {
+          "audio_codec": "eac3",
+          "atmos": true,
+          "default": true
+        }
+      },
+      "instruction": "Choose TV speakers in Sound settings. Play this file without changing the audio track. Check for Dolby Atmos on screen and listen for sound coming from above.",
+      "question": "What does the TV show, and do you hear sound from above?",
+      "outcomes": [
+        {
+          "id": "objects_rendered",
+          "text": "Dolby Atmos is shown and I clearly hear sound from above",
+          "value": "decode_objects"
+        },
+        {
+          "id": "bed_only",
+          "text": "I hear sound, with no sound from above and no Dolby Atmos shown",
+          "value": "decode"
+        },
+        {
+          "id": "silent",
+          "text": "The picture plays but there is no sound",
+          "value": "silent"
+        },
+        {
+          "id": "error",
+          "text": "The file does not start or shows an error",
+          "value": null
+        }
+      ],
+      "conditions": [
+        "audio_output"
+      ]
+    },
+    {
+      "id": "T02",
+      "title": "Sound when the first track is TrueHD",
+      "class": "decisive",
+      "players": [
+        "builtin_usb",
+        "kodi",
+        "just_player"
+      ],
+      "rule": "behaviour.audio_track_selection",
+      "source": {
+        "kind": "excerpt",
+        "selector": {
+          "default_audio_codec": "truehd",
+          "compatibility_audio": true
+        }
+      },
+      "instruction": "Play this file without changing the audio track. Note which track played. If it is silent, open Audio, choose another track and note its name.",
+      "question": "Was there sound at first, and did changing the audio track help?",
+      "outcomes": [
+        {
+          "id": "silent_then_switch_works",
+          "text": "Silent at first; changing the audio track gives sound",
+          "value": "default"
+        },
+        {
+          "id": "silent_and_switch_fails",
+          "text": "Silent at first and after changing the audio track",
+          "value": null
+        },
+        {
+          "id": "sound_default_ok",
+          "text": "There was sound before I changed anything",
+          "value": null
+        },
+        {
+          "id": "error",
+          "text": "The file does not start or shows an error",
+          "value": null
+        }
+      ],
+      "conditions": [
+        "audio_output"
+      ]
+    },
+    {
+      "id": "T03",
+      "title": "TrueHD sound without another track",
+      "class": "decisive",
+      "players": [
+        "builtin_usb",
+        "kodi",
+        "just_player"
+      ],
+      "rule": "audio.truehd",
+      "source": {
+        "kind": "invented",
+        "recipe": "truehd_only"
+      },
+      "instruction": "Play this file. Leave the audio track unchanged and listen for sound.",
+      "question": "Do you hear sound while the picture plays?",
+      "outcomes": [
+        {
+          "id": "sound",
+          "text": "I hear sound",
+          "value": "decode"
+        },
+        {
+          "id": "silent",
+          "text": "The picture plays but there is no sound",
+          "value": "silent"
+        },
+        {
+          "id": "error",
+          "text": "The file does not start or shows an error",
+          "value": null
+        }
+      ],
+      "conditions": [
+        "audio_output"
+      ]
+    },
+    {
+      "id": "T04",
+      "title": "Dolby Vision 8.1 in MKV",
+      "class": "decisive",
+      "players": [
+        "builtin_usb",
+        "kodi",
+        "just_player"
+      ],
+      "rule": "hdr_map.dv_p8_1@matroska",
+      "source": {
+        "kind": "invented",
+        "recipe": "dv_p8_1_mkv"
+      },
+      "instruction": "Play this file. Open the picture settings or information banner and look for Dolby Vision or HDR. Check whether the colours look normal.",
+      "question": "Does the TV show Dolby Vision, HDR, or green or purple colours?",
+      "outcomes": [
+        {
+          "id": "dv_active",
+          "text": "Dolby Vision is shown",
+          "value": {
+            "out": "dolby_vision",
+            "risk": "none",
+            "qoe": "KEEP"
+          }
+        },
+        {
+          "id": "hdr10_only",
+          "text": "HDR is shown, without Dolby Vision",
+          "value": {
+            "out": "hdr10",
+            "risk": "none",
+            "qoe": "QOE_FALLBACK"
+          }
+        },
+        {
+          "id": "wrong_colours",
+          "text": "The picture has green or purple colours",
+          "value": {
+            "out": "wrong_colours",
+            "risk": "none",
+            "qoe": "QOE_BROKEN"
+          }
+        },
+        {
+          "id": "error",
+          "text": "The file does not start or shows an error",
+          "value": null
+        }
+      ],
+      "conditions": []
+    },
+    {
+      "id": "T05",
+      "title": "Dolby Vision 8.1 in MP4",
+      "class": "decisive",
+      "players": [
+        "builtin_usb",
+        "kodi",
+        "just_player"
+      ],
+      "rule": "hdr_map.dv_p8_1@mp4",
+      "source": {
+        "kind": "invented",
+        "recipe": "dv_p8_1_mp4"
+      },
+      "instruction": "Play this file. Open the picture settings or information banner and look for Dolby Vision or HDR. Check whether the colours look normal.",
+      "question": "Does the TV show Dolby Vision, HDR, or green or purple colours?",
+      "outcomes": [
+        {
+          "id": "dv_active",
+          "text": "Dolby Vision is shown",
+          "value": {
+            "out": "dolby_vision",
+            "risk": "none",
+            "qoe": "KEEP"
+          }
+        },
+        {
+          "id": "hdr10_only",
+          "text": "HDR is shown, without Dolby Vision",
+          "value": {
+            "out": "hdr10",
+            "risk": "none",
+            "qoe": "QOE_FALLBACK"
+          }
+        },
+        {
+          "id": "wrong_colours",
+          "text": "The picture has green or purple colours",
+          "value": {
+            "out": "wrong_colours",
+            "risk": "none",
+            "qoe": "QOE_BROKEN"
+          }
+        },
+        {
+          "id": "error",
+          "text": "The file does not start or shows an error",
+          "value": null
+        }
+      ],
+      "conditions": []
+    },
+    {
+      "id": "T06",
+      "title": "Dolby Vision profile 7",
+      "class": "decisive",
+      "players": [
+        "builtin_usb",
+        "kodi",
+        "just_player"
+      ],
+      "rule": "hdr_map.dv_p7_{el}",
+      "source": {
+        "kind": "excerpt",
+        "selector": {
+          "dv_profile": 7,
+          "verify_el": true
+        }
+      },
+      "instruction": "Play this file. Open the picture settings or information banner and look for Dolby Vision or HDR. Check whether the colours look normal.",
+      "question": "Does the TV show Dolby Vision, HDR, or green or purple colours?",
+      "outcomes": [
+        {
+          "id": "dv_active",
+          "text": "Dolby Vision is shown",
+          "value": {
+            "out": "dolby_vision",
+            "risk": "none",
+            "qoe": "KEEP"
+          }
+        },
+        {
+          "id": "hdr10_only",
+          "text": "HDR is shown, without Dolby Vision",
+          "value": {
+            "out": "hdr10",
+            "risk": "none",
+            "qoe": "QOE_FALLBACK"
+          }
+        },
+        {
+          "id": "wrong_colours",
+          "text": "The picture has green or purple colours",
+          "value": {
+            "out": "wrong_colours",
+            "risk": "none",
+            "qoe": "QOE_BROKEN"
+          }
+        },
+        {
+          "id": "error",
+          "text": "The file does not start or shows an error",
+          "value": null
+        }
+      ],
+      "conditions": []
+    },
+    {
+      "id": "T07",
+      "title": "AV1 picture",
+      "class": "decisive",
+      "players": [
+        "builtin_usb",
+        "kodi",
+        "just_player"
+      ],
+      "rule": "video_codecs.av1",
+      "source": {
+        "kind": "invented",
+        "recipe": "av1"
+      },
+      "instruction": "Play this file. Watch whether the picture moves smoothly or keeps freezing.",
+      "question": "Does the picture play smoothly?",
+      "outcomes": [
+        {
+          "id": "ok",
+          "text": "The picture plays smoothly",
+          "value": "ok"
+        },
+        {
+          "id": "risky",
+          "text": "It plays but freezes or stutters",
+          "value": "risky"
+        },
+        {
+          "id": "unsupported",
+          "text": "It does not play or shows an error",
+          "value": "unsupported"
+        }
+      ],
+      "conditions": []
+    },
+    {
+      "id": "T08",
+      "title": "Opus sound",
+      "class": "decisive",
+      "players": [
+        "builtin_usb",
+        "kodi",
+        "just_player"
+      ],
+      "rule": "audio.opus",
+      "source": {
+        "kind": "invented",
+        "recipe": "opus"
+      },
+      "instruction": "Play this file and listen for sound while the picture plays.",
+      "question": "Do you hear sound?",
+      "outcomes": [
+        {
+          "id": "sound",
+          "text": "I hear sound",
+          "value": "decode"
+        },
+        {
+          "id": "silent",
+          "text": "The picture plays but there is no sound",
+          "value": "silent"
+        },
+        {
+          "id": "error",
+          "text": "The file does not start or shows an error",
+          "value": null
+        }
+      ],
+      "conditions": [
+        "audio_output"
+      ]
+    },
+    {
+      "id": "T09",
+      "title": "LPCM sound",
+      "class": "decisive",
+      "players": [
+        "builtin_usb",
+        "kodi",
+        "just_player"
+      ],
+      "rule": "audio.pcm",
+      "source": {
+        "kind": "invented",
+        "recipe": "pcm"
+      },
+      "instruction": "Play this file and listen for sound while the picture plays.",
+      "question": "Do you hear sound?",
+      "outcomes": [
+        {
+          "id": "sound",
+          "text": "I hear sound",
+          "value": "decode"
+        },
+        {
+          "id": "silent",
+          "text": "The picture plays but there is no sound",
+          "value": "silent"
+        },
+        {
+          "id": "error",
+          "text": "The file does not start or shows an error",
+          "value": null
+        }
+      ],
+      "conditions": [
+        "audio_output"
+      ]
+    },
+    {
+      "id": "T10",
+      "title": "DTS-HD MA sound",
+      "class": "decisive",
+      "players": [
+        "builtin_usb",
+        "kodi",
+        "just_player"
+      ],
+      "rule": "audio.dts_hd",
+      "source": {
+        "kind": "excerpt",
+        "selector": {
+          "audio_codec": "dts_hd",
+          "profile": "DTS-HD MA",
+          "container": "matroska"
+        }
+      },
+      "instruction": "Play this file. Listen for sound and check the sound information for DTS-HD Master Audio or DTS. Choose Not sure if the TV does not distinguish them.",
+      "question": "What sound format is shown while you hear sound?",
+      "outcomes": [
+        {
+          "id": "sound",
+          "text": "DTS-HD Master Audio is shown and there is sound",
+          "value": "decode"
+        },
+        {
+          "id": "core_only",
+          "text": "DTS is shown, without DTS-HD Master Audio, and there is sound",
+          "value": "core_only"
+        },
+        {
+          "id": "silent",
+          "text": "The picture plays but there is no sound",
+          "value": "silent"
+        },
+        {
+          "id": "error",
+          "text": "The file does not start or shows an error",
+          "value": null
+        }
+      ],
+      "conditions": [
+        "audio_output"
+      ]
+    },
+    {
+      "id": "T11",
+      "title": "PGS subtitles",
+      "class": "decisive",
+      "players": [
+        "builtin_usb",
+        "kodi",
+        "just_player"
+      ],
+      "rule": "subtitles.hdmv_pgs_subtitle",
+      "source": {
+        "kind": "excerpt",
+        "selector": {
+          "subtitle_codec": "hdmv_pgs_subtitle"
+        }
+      },
+      "instruction": "Play this file with the specified subtitle track turned on. Look for words during speech. Choose Not sure if there is no speech in this clip.",
+      "question": "Do the selected subtitles appear correctly?",
+      "outcomes": [
+        {
+          "id": "supported",
+          "text": "The subtitles appear correctly",
+          "value": "supported"
+        },
+        {
+          "id": "unreliable",
+          "text": "The subtitles appear only sometimes or look wrong",
+          "value": "unreliable"
+        },
+        {
+          "id": "unsupported",
+          "text": "I chose the subtitles but no words appear",
+          "value": "unsupported"
+        },
+        {
+          "id": "error",
+          "text": "The file does not start or shows an error",
+          "value": null
+        }
+      ],
+      "conditions": []
+    },
+    {
+      "id": "T12",
+      "title": "SRT subtitles in MKV",
+      "class": "decisive",
+      "players": [
+        "builtin_usb",
+        "kodi",
+        "just_player"
+      ],
+      "rule": "subtitles.subrip",
+      "source": {
+        "kind": "invented",
+        "recipe": "srt_mkv"
+      },
+      "instruction": "Play this file. Open Subtitles and choose the subtitle track. Look for the test sentence on screen.",
+      "question": "Does the test sentence appear?",
+      "outcomes": [
+        {
+          "id": "supported",
+          "text": "The subtitles appear correctly",
+          "value": "supported"
+        },
+        {
+          "id": "unreliable",
+          "text": "The subtitles appear only sometimes or look wrong",
+          "value": "unreliable"
+        },
+        {
+          "id": "unsupported",
+          "text": "I chose the subtitles but no words appear",
+          "value": "unsupported"
+        },
+        {
+          "id": "error",
+          "text": "The file does not start or shows an error",
+          "value": null
+        }
+      ],
+      "conditions": []
+    },
+    {
+      "id": "T13",
+      "title": "Text subtitles in MP4",
+      "class": "decisive",
+      "players": [
+        "builtin_usb",
+        "kodi",
+        "just_player"
+      ],
+      "rule": "subtitles.mov_text",
+      "source": {
+        "kind": "invented",
+        "recipe": "mov_text_mp4"
+      },
+      "instruction": "Play this file. Open Subtitles and try to choose the subtitle track. Look for the test sentence on screen.",
+      "question": "Can you select the subtitles and see the test sentence?",
+      "outcomes": [
+        {
+          "id": "supported",
+          "text": "I can select the subtitles and see the sentence",
+          "value": "supported"
+        },
+        {
+          "id": "external_only",
+          "text": "The file plays but no subtitle track is listed",
+          "value": "external_only"
+        },
+        {
+          "id": "unreliable",
+          "text": "The subtitles appear only sometimes or look wrong",
+          "value": "unreliable"
+        },
+        {
+          "id": "unsupported",
+          "text": "A track is listed, but no words appear when selected",
+          "value": "unsupported"
+        },
+        {
+          "id": "error",
+          "text": "The file does not start or shows an error",
+          "value": null
+        }
+      ],
+      "conditions": []
+    },
+    {
+      "id": "T14",
+      "title": "38 subtitle tracks",
+      "class": "informational",
+      "players": [
+        "builtin_usb",
+        "kodi",
+        "just_player"
+      ],
+      "rule": "limits.max_subtitle_tracks",
+      "source": {
+        "kind": "invented",
+        "recipe": "subtitles_38"
+      },
+      "instruction": "Play this file. Open Subtitles and scroll to the last track. Try selecting track 38 and look for its test sentence.",
+      "question": "Can you open the file and use subtitle track 38?",
+      "outcomes": [
+        {
+          "id": "all_tracks",
+          "text": "Track 38 is listed and its sentence appears",
+          "value": 38
+        },
+        {
+          "id": "some_tracks",
+          "text": "The list stops before track 38",
+          "value": null
+        },
+        {
+          "id": "slow",
+          "text": "The file or subtitle list opens very slowly",
+          "value": null
+        },
+        {
+          "id": "error",
+          "text": "The file does not start or shows an error",
+          "value": null
+        }
+      ],
+      "conditions": []
+    },
+    {
+      "id": "T15",
+      "title": "HDR10+ information banner",
+      "class": "informational",
+      "players": [
+        "builtin_usb",
+        "kodi",
+        "just_player"
+      ],
+      "rule": "hdr_map.hdr10plus",
+      "source": {
+        "kind": "excerpt",
+        "selector": {
+          "hdr10plus": true,
+          "verified": true
+        }
+      },
+      "instruction": "Play this file. Open the picture settings or information banner. Look for HDR10+, HDR or Dolby Vision. Choose Not sure if no format name is shown.",
+      "question": "What picture format does the TV show?",
+      "outcomes": [
+        {
+          "id": "hdr10plus",
+          "text": "HDR10+",
+          "value": null
+        },
+        {
+          "id": "hdr10",
+          "text": "HDR without HDR10+",
+          "value": null
+        },
+        {
+          "id": "dolby_vision",
+          "text": "Dolby Vision",
+          "value": null
+        },
+        {
+          "id": "error",
+          "text": "The file does not start or shows an error",
+          "value": null
+        }
+      ],
+      "conditions": []
+    },
+    {
+      "id": "T16",
+      "title": "Start a file larger than 4 GB on exFAT",
+      "class": "informational",
+      "players": [
+        "builtin_usb",
+        "kodi",
+        "just_player"
+      ],
+      "source": {
+        "kind": "manual"
+      },
+      "instruction": "Use your own file larger than 4 GB on an exFAT USB drive. Open it on the TV and check whether playback starts. This test does not create or copy a file.",
+      "question": "Does your file larger than 4 GB start playing?",
+      "outcomes": [
+        {
+          "id": "plays",
+          "text": "The file starts playing",
+          "value": null
+        },
+        {
+          "id": "fails",
+          "text": "The file will not start or shows an error",
+          "value": null
+        }
+      ],
+      "conditions": [
+        "usb_filesystem"
+      ],
+      "manual": true
+    }
+  ]
+}

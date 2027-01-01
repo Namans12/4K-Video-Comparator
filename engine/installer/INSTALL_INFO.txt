@@ -1,0 +1,51 @@
+4K Video Comparator - offline Part 1 (VideoSuite 0.7.0 / offline_payload)
+
+This installer uses only the finite approved local payload. No runtime downloads,
+npm, online pip update or first-run provisioning. Current fixed target: Windows,
+RTX 3050 Ti Laptop GPU, CUDA 12.6 OpenCV, private Python 3.11.9 and cp311 libtorrent.
+
+Use Quit before upgrading. A per-user maintenance lease refuses an active app,
+including comparisons and Calibration, and holds Calibration's write lock.
+Each release lives under app\releases\<build_id>; private immutable runtimes are
+under runtimes\<lock_sha256>\suite and dashboard. A verified unchanged legacy
+.venv may be reused without any modification. Root CLI/Tk fallbacks stay recoverable.
+
+New code, both runtimes, model/tool hashes and native support are verified before
+atomic app\current.json / previous.json activation. Failure restores prior pointers,
+launcher files and shortcuts. Previous releases/runtimes/backups are never deleted
+to make space. Build/provision/backup enforce remaining peak plus 3 GiB margin on
+each drive. Release mode preserves production AppId
+{7D3A6C52-5B1E-4F0A-9C77-2E41B8A0D6F3}, uses normal per-user temporary
+extraction and checks the actual install-volume budget without any QA ledger.
+Explicit QA builds require a fresh owned root, distinct QA-only AppId and visible
+QA ONLY identity. QA keeps its measured extraction + 24 GiB QA + 3 GiB margin
+ledger on a verified fixed local QA disk. No builder scratch path is a release
+prerequisite. QA installs and extraction must stay under that root.
+QA never runs Python's registration-writing installer. Supply a verified QA-owned
+Python 3.11.9 copy with /QAPythonDir=ABS_QA_PYTHON_COPY and isolated data overrides.
+Only distinct QA shortcuts are created/removed; production shortcuts are preserved.
+
+Subprocess windows stay hidden; installer progress and install_log.txt explain
+failures. Start Menu and desktop shortcuts use private pythonw.exe plus the stable
+setup\launch_app.pyw. No service or login startup is installed. Uninstall preserves
+owner settings, Calibration, observations, uploads and reports by default.
+
+You can close this tab. Reopen the shortcut to return. Use Quit to stop the app.
+Keep running withdraws a pending Quit when finished; Stop jobs and quit cancels
+owned work and drains it. Surviving workers are reported; Job Object assignment
+failure leaves crash cleanup best effort. Any required Full-engine check failure
+(models, required CUDA or tools) refuses pixels; Quick/metadata remain available
+within their own requirements. Private cp311 libtorrent is required for release;
+System32 OpenSSL 1.1 is checked, never bundled/installed. Magnet-only prerequisite
+loss reports its own message and keeps file comparison available.
+
+Early bootstrap/refusal details: <I>\install-bootstrap-*.log. Provision details:
+<I>\install_log.txt. Open log opens the backend log under the app data root.
+See VIDEOSUITE.md for the tested source -> artifact -> installer pipeline and
+installed tools\activate_app_release.py rollback command with --expected-previous.
+The runnable rollback example supplies VIDEOLYZER_DATA_ROOT using a fresh owned
+NTFS verification directory and restores the environment/cleans it afterward.
+Quit before rollback; never edit pointers/move venvs or run online source setup
+as repair. Before production refresh preserve dated copies of the whole owner
+suite/app data and existing install, measure both backups and enforce the ledger.
+Real-TV validation is owner-only; compilation is not installed/native validation.

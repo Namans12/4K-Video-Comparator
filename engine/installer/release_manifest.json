@@ -1,0 +1,25 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "videosuite-app-release/1",
+  "type": "object",
+  "required": ["schema", "build_channel", "qa_dirty", "build_id", "install_profile", "sources", "suite", "frontend", "backend", "locks", "files", "tools", "models", "runtimes", "required_free_bytes"],
+  "properties": {
+    "schema": {"const": "videosuite-app-release/1"},
+    "build_channel": {"enum": ["release", "qa"]},
+    "qa_dirty": {"type": "boolean"},
+    "install_profile": {"const": "rtx3050ti-cu126-py311"},
+    "build_id": {"type": "string", "pattern": "^[A-Za-z0-9_-][A-Za-z0-9_.-]{0,127}$"},
+    "sources": {"type": "object", "required": ["comparizer", "dashboard"]},
+    "suite": {"type": "object", "required": ["version", "capabilities", "schemas", "facts_version", "engine_tag", "rules_versions"]},
+    "frontend": {"type": "object", "required": ["build_id", "entry"]},
+    "backend": {"type": "object", "required": ["build_id", "entry"]},
+    "locks": {"type": "object", "required": ["suite_sha256", "dashboard_sha256", "npm_sha256"]},
+    "files": {"type": "array", "items": {"type": "object", "required": ["path", "size", "sha256"]}},
+    "tools": {"type": "array"},
+    "models": {"type": "array"},
+    "runtimes": {"type": "object", "required": ["suite", "dashboard"], "additionalProperties": {"type": "string"}},
+    "required_free_bytes": {"type": "integer", "minimum": 0}
+  },
+  "allOf": [{"if": {"properties": {"build_channel": {"const": "release"}}},
+             "then": {"properties": {"qa_dirty": {"const": false}}}}]
+}

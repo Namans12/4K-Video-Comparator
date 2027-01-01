@@ -1,0 +1,136 @@
+{
+ "schema": "videosuite-rank/1",
+ "tool_version": "0.7.0",
+ "quality": [
+  {
+   "id": "2e9929ac57d537af2a54a53d3c96d15af6fb4526",
+   "games": 2,
+   "margin": 3.8,
+   "quality_score": 59.5,
+   "picture_ties": 0,
+   "same_picture_as": [],
+   "even_with": [],
+   "preference_wins": 0,
+   "preference_losses": 0,
+   "preference_share": null,
+   "preferences": [],
+   "rule_wins": [],
+   "rule_losses": [],
+   "rank": 1,
+   "shared_rank": false,
+   "order_basis": "measured",
+   "label": "A.mkv"
+  },
+  {
+   "id": "aa62d61172a26aa7aec6cfa47a3e4bcc892d06c9",
+   "games": 2,
+   "margin": 0.0,
+   "quality_score": 50.0,
+   "picture_ties": 0,
+   "same_picture_as": [],
+   "even_with": [],
+   "preference_wins": 0,
+   "preference_losses": 0,
+   "preference_share": null,
+   "preferences": [],
+   "rule_wins": [],
+   "rule_losses": [],
+   "rank": 2,
+   "shared_rank": false,
+   "order_basis": "measured",
+   "label": "B.mkv"
+  },
+  {
+   "id": "7b744b6c607f349a50d8af4e976ef0ac7c0b3d49",
+   "games": 2,
+   "margin": -3.8,
+   "quality_score": 40.5,
+   "picture_ties": 0,
+   "same_picture_as": [],
+   "even_with": [],
+   "preference_wins": 0,
+   "preference_losses": 0,
+   "preference_share": null,
+   "preferences": [],
+   "rule_wins": [],
+   "rule_losses": [],
+   "rank": 3,
+   "shared_rank": false,
+   "order_basis": "measured",
+   "label": "C.mkv"
+  }
+ ],
+ "no_clear_pick": null,
+ "share_scale": {
+  "even": 50.0,
+  "picture_tie_points": 0.0,
+  "soft_preference_points": [
+   5.0,
+   14.0
+  ],
+  "hard_win_points": [
+   15.0,
+   50.0
+  ],
+  "relative_to_this_set": true,
+  "quality_score": "Ranking share from 0 to 100: the average result of this file's comparisons in this set. 50 means every comparison was even. A pair whose measured pictures show no overall lead (they measure the same, each file measured better on some axes, or the frames could not be matched well enough) counts as even, whichever file a preference picked. A measured preference moves a pair 5 to 14 points and a clear win or a format rule 15 to 50 points. It is not a picture grade and cannot be compared between runs or between sets of files.",
+  "preference_share": "Among this file's comparisons whose measured pictures show no overall lead: 100 means a preference (for example MKV over MP4) picked this file every time, 50 means no preference either way, 0 means the other file every time. Empty when there is no such comparison."
+ },
+ "same_picture_groups": [
+  [
+   "A.mkv"
+  ],
+  [
+   "C.mkv"
+  ],
+  [
+   "B.mkv"
+  ]
+ ],
+ "not_compared": [],
+ "missing_pairs": [],
+ "weights": {
+  "quality": 0.5,
+  "playback": 0.5
+ },
+ "devices": {},
+ "stale_reports": [],
+ "legacy_reports": [],
+ "head_to_head_conflicts": [],
+ "settings": null,
+ "results": "overall",
+ "selection": "all",
+ "candidates": [
+  {
+   "path": "C:\\plan4b-fixture-inputs\\A.mkv",
+   "id": "2e9929ac57d537af2a54a53d3c96d15af6fb4526",
+   "status": "ready",
+   "reason": null,
+   "size": 4096,
+   "mtime_ns": 1700000000000000000
+  },
+  {
+   "path": "C:\\plan4b-fixture-inputs\\B.mkv",
+   "id": "aa62d61172a26aa7aec6cfa47a3e4bcc892d06c9",
+   "status": "ready",
+   "reason": null,
+   "size": 8192,
+   "mtime_ns": 1700000000000000001
+  },
+  {
+   "path": "C:\\plan4b-fixture-inputs\\C.mkv",
+   "id": "7b744b6c607f349a50d8af4e976ef0ac7c0b3d49",
+   "status": "ready",
+   "reason": null,
+   "size": 12288,
+   "mtime_ns": 1700000000000000002
+  }
+ ],
+ "records_digest": "8a32409d2bc14f277b1c0a4439f40bff86feca1263970fbb5e2b8b9f303786a9",
+ "coverage": {
+  "expected_pairs": 3,
+  "scheduled_pairs": 3,
+  "completed_pairs": 3,
+  "missing_pairs": 0
+ }
+}

@@ -1,0 +1,33 @@
+{
+  "decision_engine": {
+    "axis_weights": {
+      "information_preservation": 0.3,
+      "noise_handling": 0.25,
+      "motion_integrity": 0.2,
+      "hdr_tonemap_fidelity": 0.15,
+      "compression_damage": 0.1
+    }
+  },
+  "axis_scoring": {
+    "strong_tie_margin": 3.0,
+    "weak_tie_margin": 8.0,
+    "max_confidence_few_wins": 65.0,
+    "max_confidence_moderate_wins": 70.0,
+    "low_alignment_confidence_cap": 55.0,
+    "very_low_alignment_confidence_cap": 50.0,
+    "near_tie_confidence_cap": 55.0,
+    "true_tie_confidence_cap": 50.0
+  },
+  "reward": {
+    "correct_winner": 3.0,
+    "correct_tie": 2.0,
+    "acceptable_tie_low_confidence": 1.0,
+    "wrong_winner": -4.0,
+    "overconfidence_penalty": -2.0
+  },
+  "search": {
+    "iterations": 50,
+    "step_size": 0.05,
+    "seed": 42
+  }
+}

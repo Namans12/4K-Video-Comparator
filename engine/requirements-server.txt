@@ -1,0 +1,13 @@
+# =============================================================================
+# HTTP / streaming server (server/app.py, server/torrent_stream.py)
+# =============================================================================
+fastapi>=0.110.0,<1
+uvicorn>=0.27.0,<1
+pydantic>=2.0,<3
+requests>=2.31.0,<3
+python-multipart>=0.0.9,<1
+
+# Torrent streaming (optional). PyPI ships Windows wheels for CPython <= 3.12
+# only; on other platforms this line is skipped and the server runs without
+# torrent support.
+libtorrent>=2.0,<3; platform_system == "Windows" and python_version < "3.13"

@@ -1,0 +1,8 @@
+{
+ "schema": "videosuite-settings/1",
+ "devices": {
+  "sony_bravia_8_ii": {"usb_filesystem": "exfat", "audio_output": "tv_speakers"},
+  "vivobook_pro_16x": {"players": {"windows_player": {"store_extensions": {"hevc": true, "av1": true}}}}
+ },
+ "rule_overrides": []
+}

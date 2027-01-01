@@ -1,0 +1,144 @@
+axis_scoring:
+  k_values:
+    blur: 15.0
+    noise: 12.0
+    compression: 20.0
+    color_shift: 18.0
+    temporal: 25.0
+    grain: 10.0
+    perceptual: 22.0
+  min_evidence_threshold: 5.0
+  evidence_scale_factor: 1.0
+  axis_weights:
+    blur: 1.0
+    noise: 1.0
+    compression: 1.2
+    color_shift: 1.0
+    temporal: 0.9
+    grain: 0.8
+    perceptual: 1.1
+confidence:
+  max_without_5_wins: 0.8
+  resolution_dampen_factor: 0.85
+  min_confidence: 0.0
+  max_confidence: 100.0
+  winner_tiers:
+    clear: 75.0
+    moderate: 60.0
+    marginal: 50.0
+hdr:
+  valid_dv_profiles:
+  - 5
+  - 7
+  - 8
+  fake_dv_indicators:
+  - Fake
+  - Invalid
+  - Missing RPU
+  min_max_cll: 100
+  min_max_fall: 50
+  suspicious_nits_threshold: 100
+  penalties:
+    fake_dv: 30.0
+    partial_dv: 15.0
+    missing_metadata: 10.0
+    inconsistent_metadata: 8.0
+frame_extraction:
+  default_frame_count: 20
+  max_frame_count: 100
+  min_frame_count: 5
+  scene_detection_threshold: 30.0
+  min_scene_frames: 2
+  max_scene_frames: 5
+  min_frame_variance: 100
+  edge_skip_percent: 2.0
+  jpeg_quality: 95
+  resize_for_analysis: null
+metrics:
+  blur:
+    sharp_threshold: 500.0
+    blurry_threshold: 100.0
+    difference_threshold: 50.0
+  noise:
+    clean_threshold: 5.0
+    noisy_threshold: 15.0
+    difference_threshold: 3.0
+  compression:
+    blockiness_threshold: 0.1
+    ringing_threshold: 0.05
+    banding_threshold: 0.1
+  color:
+    delta_e_good: 3.0
+    delta_e_bad: 10.0
+    saturation_diff_threshold: 0.1
+  temporal:
+    frame_drop_threshold: 0.5
+    judder_threshold: 0.3
+    motion_blur_threshold: 0.4
+  grain:
+    grain_present_threshold: 0.1
+    grain_preserved_ratio: 0.8
+    excessive_grain_threshold: 0.5
+  perceptual:
+    good_score: 6.0
+    bad_score: 4.0
+    difference_threshold: 0.5
+performance:
+  max_workers: null
+  use_multiprocessing: true
+  enable_gpu: true
+  gpu_device: 0
+  gpu_memory_limit: null
+  enable_frame_cache: true
+  cache_max_frames: 1000
+  cache_dir: null
+  batch_size: 10
+  prefetch_batches: 2
+  max_memory_percent: 80
+  streaming_threshold_mb: 500
+reporting:
+  generate_json: true
+  generate_txt: true
+  generate_html: true
+  html_include_thumbnails: true
+  thumbnail_count: 5
+  thumbnail_width: 320
+  include_frame_details: false
+  include_timing_stats: true
+  include_axis_details: true
+  report_prefix: comparison
+  timestamp_format: '%Y%m%d_%H%M%S'
+logging:
+  console_level: INFO
+  file_level: DEBUG
+  log_dir: logs
+  max_log_size_mb: 10
+  backup_count: 5
+  module_levels:
+    frame_extractor: INFO
+    axis_scoring: INFO
+    neural_iqa: WARNING
+progressive:
+  enable: true
+  checkpoints:
+  - 25
+  - 50
+  - 75
+  - 100
+  early_winner_threshold: 70.0
+  min_frames_for_early: 10
+neural:
+  enable_nima: true
+  enable_clip: false
+  nima_model: mobilenet
+  clip_model: ViT-B/32
+  batch_size: 8
+  clip_prompts:
+    positive:
+    - a high quality image
+    - sharp and clear image
+    - well exposed photograph
+    negative:
+    - a low quality image
+    - blurry image
+    - compressed artifact image

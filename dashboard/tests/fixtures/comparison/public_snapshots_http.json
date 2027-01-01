@@ -1,0 +1,3229 @@
+{
+ "detail": {
+  "result": {
+   "completed_stages": [
+    "planning",
+    "facts",
+    "pixels",
+    "rank"
+   ],
+   "coverage": {
+    "complete": true,
+    "completed_pairs": 3,
+    "expected_pairs": 3,
+    "missing_pairs": 0,
+    "readable": 3,
+    "submitted": 3
+   },
+   "device": {
+    "candidates": [
+     {
+      "id": "2e9929ac57d537af2a54a53d3c96d15af6fb4526",
+      "mtime_ns": 1700000000000000000,
+      "path": "C:\\plan4b-fixture-inputs\\A.mkv",
+      "reason": null,
+      "size": 4096,
+      "status": "ready"
+     },
+     {
+      "id": "aa62d61172a26aa7aec6cfa47a3e4bcc892d06c9",
+      "mtime_ns": 1700000000000000001,
+      "path": "C:\\plan4b-fixture-inputs\\B.mkv",
+      "reason": null,
+      "size": 8192,
+      "status": "ready"
+     },
+     {
+      "id": "7b744b6c607f349a50d8af4e976ef0ac7c0b3d49",
+      "mtime_ns": 1700000000000000002,
+      "path": "C:\\plan4b-fixture-inputs\\C.mkv",
+      "reason": null,
+      "size": 12288,
+      "status": "ready"
+     }
+    ],
+    "coverage": {
+     "completed_pairs": 3,
+     "expected_pairs": 3,
+     "missing_pairs": 0,
+     "scheduled_pairs": 3
+    },
+    "devices": {
+     "sony_bravia_8_ii/builtin_usb": {
+      "crossing": 9.5,
+      "crossing_note": "A.mkv leads in the comparisons (ranking share 60 vs 50); B.mkv would only move ahead if its playback score were 10 points higher than A.mkv's (now +0).",
+      "format_credit_removed": [],
+      "no_clear_pick": null,
+      "not_compared": [],
+      "quality_basis": "neutral",
+      "ranking": [
+       {
+        "device_rank": 1,
+        "device_score": 58.8,
+        "effective_audio": null,
+        "effective_hdr": "SDR",
+        "even_with": [],
+        "evidence": "official",
+        "games": 2,
+        "id": "2e9929ac57d537af2a54a53d3c96d15af6fb4526",
+        "issues": [
+         {
+          "code": "video_codec_note",
+          "confidence": "official",
+          "message": "video codec h264: H.264 up to 4K@60 (Sony help guide)",
+          "rule": "video_codecs.h264",
+          "severity": "info"
+         },
+         {
+          "code": "container_note",
+          "confidence": "official",
+          "message": "container matroska: MKV with internal and external subtitles (Sony help guide)",
+          "rule": "containers.matroska",
+          "severity": "info"
+         },
+         {
+          "code": "no_audio_tracks",
+          "confidence": "n/a",
+          "message": "the file has no audio track",
+          "rule": "",
+          "severity": "warn"
+         }
+        ],
+        "label": "A.mkv",
+        "neutral_quality_rank": 1,
+        "neutral_quality_score": 59.5,
+        "order_basis": "measured",
+        "picture_ties": 0,
+        "playback_score": 58.0,
+        "preference_losses": 0,
+        "preference_share": null,
+        "preference_wins": 0,
+        "preferences": [],
+        "quality_rank": 1,
+        "quality_score": 59.5,
+        "ranking_score": 58.75,
+        "reasons": [
+         "the file has no audio track"
+        ],
+        "rule_losses": [],
+        "rule_notes": [],
+        "rule_wins": [],
+        "same_picture_as": [],
+        "score_range": [
+         58.0,
+         58.0
+        ],
+        "shared_rank": false,
+        "tier": 0,
+        "verdict": "PLAYS_DEGRADED",
+        "why": null
+       },
+       {
+        "device_rank": 2,
+        "device_score": 54.0,
+        "effective_audio": null,
+        "effective_hdr": "SDR",
+        "even_with": [],
+        "evidence": "official",
+        "games": 2,
+        "id": "aa62d61172a26aa7aec6cfa47a3e4bcc892d06c9",
+        "issues": [
+         {
+          "code": "video_codec_note",
+          "confidence": "official",
+          "message": "video codec h264: H.264 up to 4K@60 (Sony help guide)",
+          "rule": "video_codecs.h264",
+          "severity": "info"
+         },
+         {
+          "code": "container_note",
+          "confidence": "official",
+          "message": "container matroska: MKV with internal and external subtitles (Sony help guide)",
+          "rule": "containers.matroska",
+          "severity": "info"
+         },
+         {
+          "code": "no_audio_tracks",
+          "confidence": "n/a",
+          "message": "the file has no audio track",
+          "rule": "",
+          "severity": "warn"
+         }
+        ],
+        "label": "B.mkv",
+        "neutral_quality_rank": 2,
+        "neutral_quality_score": 50.0,
+        "order_basis": "measured",
+        "picture_ties": 0,
+        "playback_score": 58.0,
+        "preference_losses": 0,
+        "preference_share": null,
+        "preference_wins": 0,
+        "preferences": [],
+        "quality_rank": 2,
+        "quality_score": 50.0,
+        "ranking_score": 54.0,
+        "reasons": [
+         "the file has no audio track"
+        ],
+        "rule_losses": [],
+        "rule_notes": [],
+        "rule_wins": [],
+        "same_picture_as": [],
+        "score_range": [
+         58.0,
+         58.0
+        ],
+        "shared_rank": false,
+        "tier": 0,
+        "verdict": "PLAYS_DEGRADED",
+        "why": null
+       },
+       {
+        "device_rank": 3,
+        "device_score": 49.2,
+        "effective_audio": null,
+        "effective_hdr": "SDR",
+        "even_with": [],
+        "evidence": "official",
+        "games": 2,
+        "id": "7b744b6c607f349a50d8af4e976ef0ac7c0b3d49",
+        "issues": [
+         {
+          "code": "video_codec_note",
+          "confidence": "official",
+          "message": "video codec h264: H.264 up to 4K@60 (Sony help guide)",
+          "rule": "video_codecs.h264",
+          "severity": "info"
+         },
+         {
+          "code": "container_note",
+          "confidence": "official",
+          "message": "container matroska: MKV with internal and external subtitles (Sony help guide)",
+          "rule": "containers.matroska",
+          "severity": "info"
+         },
+         {
+          "code": "no_audio_tracks",
+          "confidence": "n/a",
+          "message": "the file has no audio track",
+          "rule": "",
+          "severity": "warn"
+         }
+        ],
+        "label": "C.mkv",
+        "neutral_quality_rank": 3,
+        "neutral_quality_score": 40.5,
+        "order_basis": "measured",
+        "picture_ties": 0,
+        "playback_score": 58.0,
+        "preference_losses": 0,
+        "preference_share": null,
+        "preference_wins": 0,
+        "preferences": [],
+        "quality_rank": 3,
+        "quality_score": 40.5,
+        "ranking_score": 49.25,
+        "reasons": [
+         "the file has no audio track"
+        ],
+        "rule_losses": [],
+        "rule_notes": [],
+        "rule_wins": [],
+        "same_picture_as": [],
+        "score_range": [
+         58.0,
+         58.0
+        ],
+        "shared_rank": false,
+        "tier": 0,
+        "verdict": "PLAYS_DEGRADED",
+        "why": null
+       }
+      ],
+      "will_not_play": []
+     },
+     "sony_bravia_8_ii/just_player": {
+      "crossing": 9.5,
+      "crossing_note": "A.mkv leads in the comparisons (ranking share 60 vs 50); B.mkv would only move ahead if its playback score were 10 points higher than A.mkv's (now +0).",
+      "format_credit_removed": [],
+      "no_clear_pick": null,
+      "not_compared": [],
+      "quality_basis": "neutral",
+      "ranking": [
+       {
+        "device_rank": 1,
+        "device_score": 58.8,
+        "effective_audio": null,
+        "effective_hdr": "SDR",
+        "even_with": [],
+        "evidence": "inferred",
+        "games": 2,
+        "id": "2e9929ac57d537af2a54a53d3c96d15af6fb4526",
+        "issues": [
+         {
+          "code": "video_codec_note",
+          "confidence": "inferred",
+          "message": "video codec h264: the TV's hardware decoders; not tested on this TV",
+          "rule": "video_codecs.h264",
+          "severity": "info"
+         },
+         {
+          "code": "container_note",
+          "confidence": "forum",
+          "message": "container matroska: MKV plays in Just Player on a BRAVIA 9",
+          "rule": "containers.matroska",
+          "severity": "info"
+         },
+         {
+          "code": "hdr_uncertain",
+          "confidence": "inferred",
+          "message": "the picture path rests on inferred evidence only: not tested on this TV",
+          "rule": "hdr_map.sdr",
+          "severity": "info"
+         },
+         {
+          "code": "no_audio_tracks",
+          "confidence": "n/a",
+          "message": "the file has no audio track",
+          "rule": "",
+          "severity": "warn"
+         },
+         {
+          "code": "unverified_path",
+          "confidence": "inferred",
+          "message": "the least certain rule used is video_codecs.h264 (inferred), so the score is a range",
+          "rule": "video_codecs.h264",
+          "severity": "info"
+         }
+        ],
+        "label": "A.mkv",
+        "neutral_quality_rank": 1,
+        "neutral_quality_score": 59.5,
+        "order_basis": "measured",
+        "picture_ties": 0,
+        "playback_score": 58.0,
+        "preference_losses": 0,
+        "preference_share": null,
+        "preference_wins": 0,
+        "preferences": [],
+        "quality_rank": 1,
+        "quality_score": 59.5,
+        "ranking_score": 55.0,
+        "reasons": [
+         "the file has no audio track"
+        ],
+        "rule_losses": [],
+        "rule_notes": [],
+        "rule_wins": [],
+        "same_picture_as": [],
+        "score_range": [
+         43.0,
+         73.0
+        ],
+        "shared_rank": false,
+        "tier": 0,
+        "verdict": "PLAYS_DEGRADED",
+        "why": null
+       },
+       {
+        "device_rank": 2,
+        "device_score": 54.0,
+        "effective_audio": null,
+        "effective_hdr": "SDR",
+        "even_with": [],
+        "evidence": "inferred",
+        "games": 2,
+        "id": "aa62d61172a26aa7aec6cfa47a3e4bcc892d06c9",
+        "issues": [
+         {
+          "code": "video_codec_note",
+          "confidence": "inferred",
+          "message": "video codec h264: the TV's hardware decoders; not tested on this TV",
+          "rule": "video_codecs.h264",
+          "severity": "info"
+         },
+         {
+          "code": "container_note",
+          "confidence": "forum",
+          "message": "container matroska: MKV plays in Just Player on a BRAVIA 9",
+          "rule": "containers.matroska",
+          "severity": "info"
+         },
+         {
+          "code": "hdr_uncertain",
+          "confidence": "inferred",
+          "message": "the picture path rests on inferred evidence only: not tested on this TV",
+          "rule": "hdr_map.sdr",
+          "severity": "info"
+         },
+         {
+          "code": "no_audio_tracks",
+          "confidence": "n/a",
+          "message": "the file has no audio track",
+          "rule": "",
+          "severity": "warn"
+         },
+         {
+          "code": "unverified_path",
+          "confidence": "inferred",
+          "message": "the least certain rule used is video_codecs.h264 (inferred), so the score is a range",
+          "rule": "video_codecs.h264",
+          "severity": "info"
+         }
+        ],
+        "label": "B.mkv",
+        "neutral_quality_rank": 2,
+        "neutral_quality_score": 50.0,
+        "order_basis": "measured",
+        "picture_ties": 0,
+        "playback_score": 58.0,
+        "preference_losses": 0,
+        "preference_share": null,
+        "preference_wins": 0,
+        "preferences": [],
+        "quality_rank": 2,
+        "quality_score": 50.0,
+        "ranking_score": 50.25,
+        "reasons": [
+         "the file has no audio track"
+        ],
+        "rule_losses": [],
+        "rule_notes": [],
+        "rule_wins": [],
+        "same_picture_as": [],
+        "score_range": [
+         43.0,
+         73.0
+        ],
+        "shared_rank": false,
+        "tier": 0,
+        "verdict": "PLAYS_DEGRADED",
+        "why": null
+       },
+       {
+        "device_rank": 3,
+        "device_score": 49.2,
+        "effective_audio": null,
+        "effective_hdr": "SDR",
+        "even_with": [],
+        "evidence": "inferred",
+        "games": 2,
+        "id": "7b744b6c607f349a50d8af4e976ef0ac7c0b3d49",
+        "issues": [
+         {
+          "code": "video_codec_note",
+          "confidence": "inferred",
+          "message": "video codec h264: the TV's hardware decoders; not tested on this TV",
+          "rule": "video_codecs.h264",
+          "severity": "info"
+         },
+         {
+          "code": "container_note",
+          "confidence": "forum",
+          "message": "container matroska: MKV plays in Just Player on a BRAVIA 9",
+          "rule": "containers.matroska",
+          "severity": "info"
+         },
+         {
+          "code": "hdr_uncertain",
+          "confidence": "inferred",
+          "message": "the picture path rests on inferred evidence only: not tested on this TV",
+          "rule": "hdr_map.sdr",
+          "severity": "info"
+         },
+         {
+          "code": "no_audio_tracks",
+          "confidence": "n/a",
+          "message": "the file has no audio track",
+          "rule": "",
+          "severity": "warn"
+         },
+         {
+          "code": "unverified_path",
+          "confidence": "inferred",
+          "message": "the least certain rule used is video_codecs.h264 (inferred), so the score is a range",
+          "rule": "video_codecs.h264",
+          "severity": "info"
+         }
+        ],
+        "label": "C.mkv",
+        "neutral_quality_rank": 3,
+        "neutral_quality_score": 40.5,
+        "order_basis": "measured",
+        "picture_ties": 0,
+        "playback_score": 58.0,
+        "preference_losses": 0,
+        "preference_share": null,
+        "preference_wins": 0,
+        "preferences": [],
+        "quality_rank": 3,
+        "quality_score": 40.5,
+        "ranking_score": 45.5,
+        "reasons": [
+         "the file has no audio track"
+        ],
+        "rule_losses": [],
+        "rule_notes": [],
+        "rule_wins": [],
+        "same_picture_as": [],
+        "score_range": [
+         43.0,
+         73.0
+        ],
+        "shared_rank": false,
+        "tier": 0,
+        "verdict": "PLAYS_DEGRADED",
+        "why": null
+       }
+      ],
+      "will_not_play": []
+     },
+     "sony_bravia_8_ii/kodi": {
+      "crossing": 9.5,
+      "crossing_note": "A.mkv leads in the comparisons (ranking share 60 vs 50); B.mkv would only move ahead if its playback score were 10 points higher than A.mkv's (now +0).",
+      "format_credit_removed": [],
+      "no_clear_pick": null,
+      "not_compared": [],
+      "quality_basis": "neutral",
+      "ranking": [
+       {
+        "device_rank": 1,
+        "device_score": 58.8,
+        "effective_audio": null,
+        "effective_hdr": "SDR",
+        "even_with": [],
+        "evidence": "inferred",
+        "games": 2,
+        "id": "2e9929ac57d537af2a54a53d3c96d15af6fb4526",
+        "issues": [
+         {
+          "code": "video_codec_note",
+          "confidence": "inferred",
+          "message": "video codec h264: not tested on this TV",
+          "rule": "video_codecs.h264",
+          "severity": "info"
+         },
+         {
+          "code": "container_note",
+          "confidence": "forum",
+          "message": "container matroska: MKV plays in Kodi on a BRAVIA 9 (same platform family)",
+          "rule": "containers.matroska",
+          "severity": "info"
+         },
+         {
+          "code": "hdr_uncertain",
+          "confidence": "inferred",
+          "message": "the picture path rests on inferred evidence only: not tested on this TV",
+          "rule": "hdr_map.sdr",
+          "severity": "info"
+         },
+         {
+          "code": "no_audio_tracks",
+          "confidence": "n/a",
+          "message": "the file has no audio track",
+          "rule": "",
+          "severity": "warn"
+         },
+         {
+          "code": "unverified_path",
+          "confidence": "inferred",
+          "message": "the least certain rule used is video_codecs.h264 (inferred), so the score is a range",
+          "rule": "video_codecs.h264",
+          "severity": "info"
+         }
+        ],
+        "label": "A.mkv",
+        "neutral_quality_rank": 1,
+        "neutral_quality_score": 59.5,
+        "order_basis": "measured",
+        "picture_ties": 0,
+        "playback_score": 58.0,
+        "preference_losses": 0,
+        "preference_share": null,
+        "preference_wins": 0,
+        "preferences": [],
+        "quality_rank": 1,
+        "quality_score": 59.5,
+        "ranking_score": 55.0,
+        "reasons": [
+         "the file has no audio track"
+        ],
+        "rule_losses": [],
+        "rule_notes": [],
+        "rule_wins": [],
+        "same_picture_as": [],
+        "score_range": [
+         43.0,
+         73.0
+        ],
+        "shared_rank": false,
+        "tier": 0,
+        "verdict": "PLAYS_DEGRADED",
+        "why": null
+       },
+       {
+        "device_rank": 2,
+        "device_score": 54.0,
+        "effective_audio": null,
+        "effective_hdr": "SDR",
+        "even_with": [],
+        "evidence": "inferred",
+        "games": 2,
+        "id": "aa62d61172a26aa7aec6cfa47a3e4bcc892d06c9",
+        "issues": [
+         {
+          "code": "video_codec_note",
+          "confidence": "inferred",
+          "message": "video codec h264: not tested on this TV",
+          "rule": "video_codecs.h264",
+          "severity": "info"
+         },
+         {
+          "code": "container_note",
+          "confidence": "forum",
+          "message": "container matroska: MKV plays in Kodi on a BRAVIA 9 (same platform family)",
+          "rule": "containers.matroska",
+          "severity": "info"
+         },
+         {
+          "code": "hdr_uncertain",
+          "confidence": "inferred",
+          "message": "the picture path rests on inferred evidence only: not tested on this TV",
+          "rule": "hdr_map.sdr",
+          "severity": "info"
+         },
+         {
+          "code": "no_audio_tracks",
+          "confidence": "n/a",
+          "message": "the file has no audio track",
+          "rule": "",
+          "severity": "warn"
+         },
+         {
+          "code": "unverified_path",
+          "confidence": "inferred",
+          "message": "the least certain rule used is video_codecs.h264 (inferred), so the score is a range",
+          "rule": "video_codecs.h264",
+          "severity": "info"
+         }
+        ],
+        "label": "B.mkv",
+        "neutral_quality_rank": 2,
+        "neutral_quality_score": 50.0,
+        "order_basis": "measured",
+        "picture_ties": 0,
+        "playback_score": 58.0,
+        "preference_losses": 0,
+        "preference_share": null,
+        "preference_wins": 0,
+        "preferences": [],
+        "quality_rank": 2,
+        "quality_score": 50.0,
+        "ranking_score": 50.25,
+        "reasons": [
+         "the file has no audio track"
+        ],
+        "rule_losses": [],
+        "rule_notes": [],
+        "rule_wins": [],
+        "same_picture_as": [],
+        "score_range": [
+         43.0,
+         73.0
+        ],
+        "shared_rank": false,
+        "tier": 0,
+        "verdict": "PLAYS_DEGRADED",
+        "why": null
+       },
+       {
+        "device_rank": 3,
+        "device_score": 49.2,
+        "effective_audio": null,
+        "effective_hdr": "SDR",
+        "even_with": [],
+        "evidence": "inferred",
+        "games": 2,
+        "id": "7b744b6c607f349a50d8af4e976ef0ac7c0b3d49",
+        "issues": [
+         {
+          "code": "video_codec_note",
+          "confidence": "inferred",
+          "message": "video codec h264: not tested on this TV",
+          "rule": "video_codecs.h264",
+          "severity": "info"
+         },
+         {
+          "code": "container_note",
+          "confidence": "forum",
+          "message": "container matroska: MKV plays in Kodi on a BRAVIA 9 (same platform family)",
+          "rule": "containers.matroska",
+          "severity": "info"
+         },
+         {
+          "code": "hdr_uncertain",
+          "confidence": "inferred",
+          "message": "the picture path rests on inferred evidence only: not tested on this TV",
+          "rule": "hdr_map.sdr",
+          "severity": "info"
+         },
+         {
+          "code": "no_audio_tracks",
+          "confidence": "n/a",
+          "message": "the file has no audio track",
+          "rule": "",
+          "severity": "warn"
+         },
+         {
+          "code": "unverified_path",
+          "confidence": "inferred",
+          "message": "the least certain rule used is video_codecs.h264 (inferred), so the score is a range",
+          "rule": "video_codecs.h264",
+          "severity": "info"
+         }
+        ],
+        "label": "C.mkv",
+        "neutral_quality_rank": 3,
+        "neutral_quality_score": 40.5,
+        "order_basis": "measured",
+        "picture_ties": 0,
+        "playback_score": 58.0,
+        "preference_losses": 0,
+        "preference_share": null,
+        "preference_wins": 0,
+        "preferences": [],
+        "quality_rank": 3,
+        "quality_score": 40.5,
+        "ranking_score": 45.5,
+        "reasons": [
+         "the file has no audio track"
+        ],
+        "rule_losses": [],
+        "rule_notes": [],
+        "rule_wins": [],
+        "same_picture_as": [],
+        "score_range": [
+         43.0,
+         73.0
+        ],
+        "shared_rank": false,
+        "tier": 0,
+        "verdict": "PLAYS_DEGRADED",
+        "why": null
+       }
+      ],
+      "will_not_play": []
+     }
+    },
+    "evaluated_players": [
+     "builtin_usb",
+     "kodi",
+     "just_player"
+    ],
+    "head_to_head_conflicts": [],
+    "legacy_reports": [],
+    "missing_pairs": [],
+    "no_clear_pick": null,
+    "not_compared": [],
+    "quality": [
+     {
+      "even_with": [],
+      "games": 2,
+      "id": "2e9929ac57d537af2a54a53d3c96d15af6fb4526",
+      "label": "A.mkv",
+      "margin": 3.8,
+      "order_basis": "measured",
+      "picture_ties": 0,
+      "preference_losses": 0,
+      "preference_share": null,
+      "preference_wins": 0,
+      "preferences": [],
+      "quality_score": 59.5,
+      "rank": 1,
+      "rule_losses": [],
+      "rule_wins": [],
+      "same_picture_as": [],
+      "shared_rank": false
+     },
+     {
+      "even_with": [],
+      "games": 2,
+      "id": "aa62d61172a26aa7aec6cfa47a3e4bcc892d06c9",
+      "label": "B.mkv",
+      "margin": 0.0,
+      "order_basis": "measured",
+      "picture_ties": 0,
+      "preference_losses": 0,
+      "preference_share": null,
+      "preference_wins": 0,
+      "preferences": [],
+      "quality_score": 50.0,
+      "rank": 2,
+      "rule_losses": [],
+      "rule_wins": [],
+      "same_picture_as": [],
+      "shared_rank": false
+     },
+     {
+      "even_with": [],
+      "games": 2,
+      "id": "7b744b6c607f349a50d8af4e976ef0ac7c0b3d49",
+      "label": "C.mkv",
+      "margin": -3.8,
+      "order_basis": "measured",
+      "picture_ties": 0,
+      "preference_losses": 0,
+      "preference_share": null,
+      "preference_wins": 0,
+      "preferences": [],
+      "quality_score": 40.5,
+      "rank": 3,
+      "rule_losses": [],
+      "rule_wins": [],
+      "same_picture_as": [],
+      "shared_rank": false
+     }
+    ],
+    "records_digest": "8a32409d2bc14f277b1c0a4439f40bff86feca1263970fbb5e2b8b9f303786a9",
+    "results": "device",
+    "same_picture_groups": [
+     [
+      "A.mkv"
+     ],
+     [
+      "C.mkv"
+     ],
+     [
+      "B.mkv"
+     ]
+    ],
+    "schema": "videosuite-rank/1",
+    "selected": {
+     "device": "sony_bravia_8_ii",
+     "player": "just_player"
+    },
+    "selection": "all",
+    "settings": {
+     "applied_count": 0,
+     "errors": [],
+     "inactive": [],
+     "loaded": false,
+     "path": "<SCRATCH>\\no_settings.json"
+    },
+    "share_scale": {
+     "even": 50.0,
+     "hard_win_points": [
+      15.0,
+      50.0
+     ],
+     "picture_tie_points": 0.0,
+     "preference_share": "Among this file's comparisons whose measured pictures show no overall lead: 100 means a preference (for example MKV over MP4) picked this file every time, 50 means no preference either way, 0 means the other file every time. Empty when there is no such comparison.",
+     "quality_score": "Ranking share from 0 to 100: the average result of this file's comparisons in this set. 50 means every comparison was even. A pair whose measured pictures show no overall lead (they measure the same, each file measured better on some axes, or the frames could not be matched well enough) counts as even, whichever file a preference picked. A measured preference moves a pair 5 to 14 points and a clear win or a format rule 15 to 50 points. It is not a picture grade and cannot be compared between runs or between sets of files.",
+     "relative_to_this_set": true,
+     "soft_preference_points": [
+      5.0,
+      14.0
+     ]
+    },
+    "stale_reports": [],
+    "tool_version": "0.7.0",
+    "weights": {
+     "playback": 0.5,
+     "quality": 0.5
+    }
+   },
+   "estimate": {
+    "minutes": 9,
+    "pairs": 3
+   },
+   "facts": [
+    {
+     "audio": [],
+     "claims": {
+      "claimed_audio": [],
+      "claimed_hdr": [],
+      "claimed_resolution": null,
+      "claimed_resolution_weak": false,
+      "release_name": "A.mkv",
+      "source_class": "unknown",
+      "source_class_spec": "unknown"
+     },
+     "container": {
+      "duration_s": 120.0,
+      "format": "matroska",
+      "overall_bitrate_kbps": 0,
+      "size_bytes": 4096
+     },
+     "facts_version": 3,
+     "hdr": {
+      "dolby_vision": {
+       "base_layer": null,
+       "el_present": null,
+       "el_type": "unknown",
+       "frames_scanned": 0,
+       "profile": null,
+       "status": "unknown",
+       "stop_reason": "not_hevc",
+       "sub_profile": null
+      },
+      "formats": [],
+      "hdr10plus": {
+       "coverage": 0.0,
+       "frames_scanned": 0,
+       "slices_scanned": 0,
+       "status": "not_scanned",
+       "stop_reason": "not_pq"
+      },
+      "mastering": null,
+      "max_cll": null,
+      "max_fall": null,
+      "realism": {
+       "sustained_peak_nits": null,
+       "verdict": "not_measured"
+      }
+     },
+     "id": "2e9929ac57d537af2a54a53d3c96d15af6fb4526",
+     "pixel_results": [],
+     "playback": {},
+     "schema": "media-record/1",
+     "source": {
+      "magnet": null,
+      "path": "C:\\plan4b-fixture-inputs\\A.mkv",
+      "probe_coverage": "full",
+      "tools": {
+       "ffprobe": ""
+      }
+     },
+     "subtitles": [],
+     "verification": {
+      "flags": [],
+      "trust_score": 100,
+      "vetoes": []
+     },
+     "video": {
+      "bit_depth": 8,
+      "bitrate_kbps": 10000.0,
+      "bitrate_source": "stream",
+      "codec": "h264",
+      "color_transfer": "bt709",
+      "fps": null,
+      "height": 1080,
+      "level": null,
+      "picture_height": null,
+      "picture_width": null,
+      "profile": null,
+      "width": 1920
+     }
+    },
+    {
+     "audio": [],
+     "claims": {
+      "claimed_audio": [],
+      "claimed_hdr": [],
+      "claimed_resolution": null,
+      "claimed_resolution_weak": false,
+      "release_name": "B.mkv",
+      "source_class": "unknown",
+      "source_class_spec": "unknown"
+     },
+     "container": {
+      "duration_s": 120.0,
+      "format": "matroska",
+      "overall_bitrate_kbps": 1,
+      "size_bytes": 8192
+     },
+     "facts_version": 3,
+     "hdr": {
+      "dolby_vision": {
+       "base_layer": null,
+       "el_present": null,
+       "el_type": "unknown",
+       "frames_scanned": 0,
+       "profile": null,
+       "status": "unknown",
+       "stop_reason": "not_hevc",
+       "sub_profile": null
+      },
+      "formats": [],
+      "hdr10plus": {
+       "coverage": 0.0,
+       "frames_scanned": 0,
+       "slices_scanned": 0,
+       "status": "not_scanned",
+       "stop_reason": "not_pq"
+      },
+      "mastering": null,
+      "max_cll": null,
+      "max_fall": null,
+      "realism": {
+       "sustained_peak_nits": null,
+       "verdict": "not_measured"
+      }
+     },
+     "id": "aa62d61172a26aa7aec6cfa47a3e4bcc892d06c9",
+     "pixel_results": [],
+     "playback": {},
+     "schema": "media-record/1",
+     "source": {
+      "magnet": null,
+      "path": "C:\\plan4b-fixture-inputs\\B.mkv",
+      "probe_coverage": "full",
+      "tools": {
+       "ffprobe": ""
+      }
+     },
+     "subtitles": [],
+     "verification": {
+      "flags": [],
+      "trust_score": 100,
+      "vetoes": []
+     },
+     "video": {
+      "bit_depth": 8,
+      "bitrate_kbps": 10000.0,
+      "bitrate_source": "stream",
+      "codec": "h264",
+      "color_transfer": "bt709",
+      "fps": null,
+      "height": 1080,
+      "level": null,
+      "picture_height": null,
+      "picture_width": null,
+      "profile": null,
+      "width": 1920
+     }
+    },
+    {
+     "audio": [],
+     "claims": {
+      "claimed_audio": [],
+      "claimed_hdr": [],
+      "claimed_resolution": null,
+      "claimed_resolution_weak": false,
+      "release_name": "C.mkv",
+      "source_class": "unknown",
+      "source_class_spec": "unknown"
+     },
+     "container": {
+      "duration_s": 120.0,
+      "format": "matroska",
+      "overall_bitrate_kbps": 1,
+      "size_bytes": 12288
+     },
+     "facts_version": 3,
+     "hdr": {
+      "dolby_vision": {
+       "base_layer": null,
+       "el_present": null,
+       "el_type": "unknown",
+       "frames_scanned": 0,
+       "profile": null,
+       "status": "unknown",
+       "stop_reason": "not_hevc",
+       "sub_profile": null
+      },
+      "formats": [],
+      "hdr10plus": {
+       "coverage": 0.0,
+       "frames_scanned": 0,
+       "slices_scanned": 0,
+       "status": "not_scanned",
+       "stop_reason": "not_pq"
+      },
+      "mastering": null,
+      "max_cll": null,
+      "max_fall": null,
+      "realism": {
+       "sustained_peak_nits": null,
+       "verdict": "not_measured"
+      }
+     },
+     "id": "7b744b6c607f349a50d8af4e976ef0ac7c0b3d49",
+     "pixel_results": [],
+     "playback": {},
+     "schema": "media-record/1",
+     "source": {
+      "magnet": null,
+      "path": "C:\\plan4b-fixture-inputs\\C.mkv",
+      "probe_coverage": "full",
+      "tools": {
+       "ffprobe": ""
+      }
+     },
+     "subtitles": [],
+     "verification": {
+      "flags": [],
+      "trust_score": 100,
+      "vetoes": []
+     },
+     "video": {
+      "bit_depth": 8,
+      "bitrate_kbps": 10000.0,
+      "bitrate_source": "stream",
+      "codec": "h264",
+      "color_transfer": "bt709",
+      "fps": null,
+      "height": 1080,
+      "level": null,
+      "picture_height": null,
+      "picture_width": null,
+      "profile": null,
+      "width": 1920
+     }
+    }
+   ],
+   "failures": [],
+   "measurement": "pixels",
+   "overall": {
+    "candidates": [
+     {
+      "id": "2e9929ac57d537af2a54a53d3c96d15af6fb4526",
+      "mtime_ns": 1700000000000000000,
+      "path": "C:\\plan4b-fixture-inputs\\A.mkv",
+      "reason": null,
+      "size": 4096,
+      "status": "ready"
+     },
+     {
+      "id": "aa62d61172a26aa7aec6cfa47a3e4bcc892d06c9",
+      "mtime_ns": 1700000000000000001,
+      "path": "C:\\plan4b-fixture-inputs\\B.mkv",
+      "reason": null,
+      "size": 8192,
+      "status": "ready"
+     },
+     {
+      "id": "7b744b6c607f349a50d8af4e976ef0ac7c0b3d49",
+      "mtime_ns": 1700000000000000002,
+      "path": "C:\\plan4b-fixture-inputs\\C.mkv",
+      "reason": null,
+      "size": 12288,
+      "status": "ready"
+     }
+    ],
+    "coverage": {
+     "completed_pairs": 3,
+     "expected_pairs": 3,
+     "missing_pairs": 0,
+     "scheduled_pairs": 3
+    },
+    "devices": {},
+    "head_to_head_conflicts": [],
+    "legacy_reports": [],
+    "missing_pairs": [],
+    "no_clear_pick": null,
+    "not_compared": [],
+    "quality": [
+     {
+      "even_with": [],
+      "games": 2,
+      "id": "2e9929ac57d537af2a54a53d3c96d15af6fb4526",
+      "label": "A.mkv",
+      "margin": 3.8,
+      "order_basis": "measured",
+      "picture_ties": 0,
+      "preference_losses": 0,
+      "preference_share": null,
+      "preference_wins": 0,
+      "preferences": [],
+      "quality_score": 59.5,
+      "rank": 1,
+      "rule_losses": [],
+      "rule_wins": [],
+      "same_picture_as": [],
+      "shared_rank": false
+     },
+     {
+      "even_with": [],
+      "games": 2,
+      "id": "aa62d61172a26aa7aec6cfa47a3e4bcc892d06c9",
+      "label": "B.mkv",
+      "margin": 0.0,
+      "order_basis": "measured",
+      "picture_ties": 0,
+      "preference_losses": 0,
+      "preference_share": null,
+      "preference_wins": 0,
+      "preferences": [],
+      "quality_score": 50.0,
+      "rank": 2,
+      "rule_losses": [],
+      "rule_wins": [],
+      "same_picture_as": [],
+      "shared_rank": false
+     },
+     {
+      "even_with": [],
+      "games": 2,
+      "id": "7b744b6c607f349a50d8af4e976ef0ac7c0b3d49",
+      "label": "C.mkv",
+      "margin": -3.8,
+      "order_basis": "measured",
+      "picture_ties": 0,
+      "preference_losses": 0,
+      "preference_share": null,
+      "preference_wins": 0,
+      "preferences": [],
+      "quality_score": 40.5,
+      "rank": 3,
+      "rule_losses": [],
+      "rule_wins": [],
+      "same_picture_as": [],
+      "shared_rank": false
+     }
+    ],
+    "records_digest": "8a32409d2bc14f277b1c0a4439f40bff86feca1263970fbb5e2b8b9f303786a9",
+    "results": "overall",
+    "same_picture_groups": [
+     [
+      "A.mkv"
+     ],
+     [
+      "C.mkv"
+     ],
+     [
+      "B.mkv"
+     ]
+    ],
+    "schema": "videosuite-rank/1",
+    "selection": "all",
+    "settings": null,
+    "share_scale": {
+     "even": 50.0,
+     "hard_win_points": [
+      15.0,
+      50.0
+     ],
+     "picture_tie_points": 0.0,
+     "preference_share": "Among this file's comparisons whose measured pictures show no overall lead: 100 means a preference (for example MKV over MP4) picked this file every time, 50 means no preference either way, 0 means the other file every time. Empty when there is no such comparison.",
+     "quality_score": "Ranking share from 0 to 100: the average result of this file's comparisons in this set. 50 means every comparison was even. A pair whose measured pictures show no overall lead (they measure the same, each file measured better on some axes, or the frames could not be matched well enough) counts as even, whichever file a preference picked. A measured preference moves a pair 5 to 14 points and a clear win or a format rule 15 to 50 points. It is not a picture grade and cannot be compared between runs or between sets of files.",
+     "relative_to_this_set": true,
+     "soft_preference_points": [
+      5.0,
+      14.0
+     ]
+    },
+    "stale_reports": [],
+    "tool_version": "0.7.0",
+    "weights": {
+     "playback": 0.5,
+     "quality": 0.5
+    }
+   },
+   "pair_areas": [
+    {
+     "areas": [],
+     "clear": false,
+     "ids": [
+      "2e9929ac57d537af2a54a53d3c96d15af6fb4526",
+      "aa62d61172a26aa7aec6cfa47a3e4bcc892d06c9"
+     ],
+     "lead": null,
+     "weak": true
+    },
+    {
+     "areas": [],
+     "clear": false,
+     "ids": [
+      "2e9929ac57d537af2a54a53d3c96d15af6fb4526",
+      "7b744b6c607f349a50d8af4e976ef0ac7c0b3d49"
+     ],
+     "lead": null,
+     "weak": true
+    },
+    {
+     "areas": [],
+     "clear": false,
+     "ids": [
+      "aa62d61172a26aa7aec6cfa47a3e4bcc892d06c9",
+      "7b744b6c607f349a50d8af4e976ef0ac7c0b3d49"
+     ],
+     "lead": null,
+     "weak": true
+    }
+   ],
+   "provenance": {
+    "build_id": null,
+    "engine_tag": "6661bb8f",
+    "facts_version": 3,
+    "records_digest": "8a32409d2bc14f277b1c0a4439f40bff86feca1263970fbb5e2b8b9f303786a9",
+    "rules_versions": {
+     "sony_bravia_8_ii": 3
+    },
+    "settings_digest": null,
+    "tool_version": "0.7.0"
+   },
+   "reports": [
+    {
+     "kind": "json",
+     "name": "A_vs_B_accurate_927080d52b.json",
+     "pair": [
+      "A.mkv",
+      "B.mkv"
+     ],
+     "pair_ids": [
+      "2e9929ac57d537af2a54a53d3c96d15af6fb4526",
+      "aa62d61172a26aa7aec6cfa47a3e4bcc892d06c9"
+     ],
+     "report_id": "2d569b0740800d53",
+     "sha256": "c3fd93755e9a277a91a90575791a7901d50fe6b2415adba49aec3be37ca974dd",
+     "url": "/comparison/runs/run-0001/reports/2d569b0740800d53"
+    },
+    {
+     "kind": "json",
+     "name": "A_vs_C_accurate_40505309d8.json",
+     "pair": [
+      "A.mkv",
+      "C.mkv"
+     ],
+     "pair_ids": [
+      "2e9929ac57d537af2a54a53d3c96d15af6fb4526",
+      "7b744b6c607f349a50d8af4e976ef0ac7c0b3d49"
+     ],
+     "report_id": "21ee9be4cfe968b8",
+     "sha256": "96dffdd16d2471f4bd5b500664ae6bdf4891d478b7c0d93d2331cacdc621f8ad",
+     "url": "/comparison/runs/run-0001/reports/21ee9be4cfe968b8"
+    },
+    {
+     "kind": "json",
+     "name": "B_vs_C_accurate_e8879b608b.json",
+     "pair": [
+      "B.mkv",
+      "C.mkv"
+     ],
+     "pair_ids": [
+      "aa62d61172a26aa7aec6cfa47a3e4bcc892d06c9",
+      "7b744b6c607f349a50d8af4e976ef0ac7c0b3d49"
+     ],
+     "report_id": "17f17bf0d335c358",
+     "sha256": "177a450230db32e715885468689a12c1921957762656af5d15237bf5bfecc29f",
+     "url": "/comparison/runs/run-0001/reports/17f17bf0d335c358"
+    }
+   ],
+   "request": {
+    "audio_output": null,
+    "depth": "full",
+    "device": "sony_bravia_8_ii",
+    "fs": null,
+    "include_alternatives": true,
+    "input_kind": "files",
+    "lang": "eng",
+    "paths": [
+     "C:\\plan4b-fixture-inputs\\A.mkv",
+     "C:\\plan4b-fixture-inputs\\B.mkv",
+     "C:\\plan4b-fixture-inputs\\C.mkv"
+    ],
+    "player": "all",
+    "primary_player": "just_player",
+    "results": "both"
+   },
+   "run_id": "run-0001",
+   "schema": "videosuite-comparison-run/1",
+   "snapshot": {
+    "candidates": [
+     {
+      "candidate_id": "c0",
+      "file_index": null,
+      "kind": "file",
+      "mtime_ns": 1700000000000000000,
+      "path": "C:\\plan4b-fixture-inputs\\A.mkv",
+      "reason": null,
+      "record_id": "2e9929ac57d537af2a54a53d3c96d15af6fb4526",
+      "size": 4096,
+      "status": "ready",
+      "uri": null
+     },
+     {
+      "candidate_id": "c1",
+      "file_index": null,
+      "kind": "file",
+      "mtime_ns": 1700000000000000001,
+      "path": "C:\\plan4b-fixture-inputs\\B.mkv",
+      "reason": null,
+      "record_id": "aa62d61172a26aa7aec6cfa47a3e4bcc892d06c9",
+      "size": 8192,
+      "status": "ready",
+      "uri": null
+     },
+     {
+      "candidate_id": "c2",
+      "file_index": null,
+      "kind": "file",
+      "mtime_ns": 1700000000000000002,
+      "path": "C:\\plan4b-fixture-inputs\\C.mkv",
+      "reason": null,
+      "record_id": "7b744b6c607f349a50d8af4e976ef0ac7c0b3d49",
+      "size": 12288,
+      "status": "ready",
+      "uri": null
+     }
+    ],
+    "conditions": {
+     "audio_output": null,
+     "device": "sony_bravia_8_ii",
+     "evaluated_players": [
+      "builtin_usb",
+      "kodi",
+      "just_player"
+     ],
+     "fs": null,
+     "lang": "eng",
+     "player": "all",
+     "primary_player": "just_player",
+     "settings_digest": null
+    },
+    "created_at": 1700000000.0,
+    "estimate": {
+     "minutes": 9,
+     "pairs": 3
+    },
+    "job_id": "00000000000000000000000000000003",
+    "plan_revision": "rev-302aa61015d20d93",
+    "records_digest": "8a32409d2bc14f277b1c0a4439f40bff86feca1263970fbb5e2b8b9f303786a9",
+    "request": {
+     "audio_output": null,
+     "depth": "full",
+     "device": "sony_bravia_8_ii",
+     "fs": null,
+     "include_alternatives": true,
+     "input_kind": "files",
+     "lang": "eng",
+     "paths": [
+      "C:\\plan4b-fixture-inputs\\A.mkv",
+      "C:\\plan4b-fixture-inputs\\B.mkv",
+      "C:\\plan4b-fixture-inputs\\C.mkv"
+     ],
+     "player": "all",
+     "primary_player": "just_player",
+     "results": "both"
+    },
+    "run_id": "run-0001",
+    "stage": "done",
+    "versions": {
+     "engine_tag": "6661bb8f",
+     "facts_version": 3,
+     "rules_versions": {
+      "sony_bravia_8_ii": 3
+     },
+     "tool_version": "0.7.0"
+    }
+   }
+  },
+  "run": {
+   "candidates": [
+    {
+     "candidate_id": "c0",
+     "file_index": null,
+     "kind": "file",
+     "mtime_ns": 1700000000000000000,
+     "path": "C:\\plan4b-fixture-inputs\\A.mkv",
+     "reason": null,
+     "record_id": "2e9929ac57d537af2a54a53d3c96d15af6fb4526",
+     "size": 4096,
+     "status": "ready",
+     "uri": null
+    },
+    {
+     "candidate_id": "c1",
+     "file_index": null,
+     "kind": "file",
+     "mtime_ns": 1700000000000000001,
+     "path": "C:\\plan4b-fixture-inputs\\B.mkv",
+     "reason": null,
+     "record_id": "aa62d61172a26aa7aec6cfa47a3e4bcc892d06c9",
+     "size": 8192,
+     "status": "ready",
+     "uri": null
+    },
+    {
+     "candidate_id": "c2",
+     "file_index": null,
+     "kind": "file",
+     "mtime_ns": 1700000000000000002,
+     "path": "C:\\plan4b-fixture-inputs\\C.mkv",
+     "reason": null,
+     "record_id": "7b744b6c607f349a50d8af4e976ef0ac7c0b3d49",
+     "size": 12288,
+     "status": "ready",
+     "uri": null
+    }
+   ],
+   "conditions": {
+    "audio_output": null,
+    "device": "sony_bravia_8_ii",
+    "evaluated_players": [
+     "builtin_usb",
+     "kodi",
+     "just_player"
+    ],
+    "fs": null,
+    "lang": "eng",
+    "player": "all",
+    "primary_player": "just_player",
+    "settings_digest": null
+   },
+   "created_at": 1700000000.0,
+   "estimate": {
+    "minutes": 9,
+    "pairs": 3
+   },
+   "job_id": "00000000000000000000000000000003",
+   "plan_revision": "rev-302aa61015d20d93",
+   "records_digest": "8a32409d2bc14f277b1c0a4439f40bff86feca1263970fbb5e2b8b9f303786a9",
+   "request": {
+    "audio_output": null,
+    "depth": "full",
+    "device": "sony_bravia_8_ii",
+    "fs": null,
+    "include_alternatives": true,
+    "input_kind": "files",
+    "lang": "eng",
+    "paths": [
+     "C:\\plan4b-fixture-inputs\\A.mkv",
+     "C:\\plan4b-fixture-inputs\\B.mkv",
+     "C:\\plan4b-fixture-inputs\\C.mkv"
+    ],
+    "player": "all",
+    "primary_player": "just_player",
+    "results": "both"
+   },
+   "run_id": "run-0001",
+   "stage": "done",
+   "versions": {
+    "engine_tag": "6661bb8f",
+    "facts_version": 3,
+    "rules_versions": {
+     "sony_bravia_8_ii": 3
+    },
+    "tool_version": "0.7.0"
+   }
+  }
+ },
+ "list": {
+  "runs": [
+   {
+    "candidates": [
+     {
+      "candidate_id": "c0",
+      "file_index": null,
+      "kind": "file",
+      "mtime_ns": 1700000000000000000,
+      "path": "C:\\plan4b-fixture-inputs\\A.mkv",
+      "reason": null,
+      "record_id": "2e9929ac57d537af2a54a53d3c96d15af6fb4526",
+      "size": 4096,
+      "status": "ready",
+      "uri": null
+     },
+     {
+      "candidate_id": "c1",
+      "file_index": null,
+      "kind": "file",
+      "mtime_ns": 1700000000000000001,
+      "path": "C:\\plan4b-fixture-inputs\\B.mkv",
+      "reason": null,
+      "record_id": "aa62d61172a26aa7aec6cfa47a3e4bcc892d06c9",
+      "size": 8192,
+      "status": "ready",
+      "uri": null
+     },
+     {
+      "candidate_id": "c2",
+      "file_index": null,
+      "kind": "file",
+      "mtime_ns": 1700000000000000002,
+      "path": "C:\\plan4b-fixture-inputs\\C.mkv",
+      "reason": null,
+      "record_id": "7b744b6c607f349a50d8af4e976ef0ac7c0b3d49",
+      "size": 12288,
+      "status": "ready",
+      "uri": null
+     }
+    ],
+    "conditions": {
+     "audio_output": null,
+     "device": "sony_bravia_8_ii",
+     "evaluated_players": [
+      "builtin_usb",
+      "kodi",
+      "just_player"
+     ],
+     "fs": null,
+     "lang": "eng",
+     "player": "all",
+     "primary_player": "just_player",
+     "settings_digest": null
+    },
+    "created_at": 1700000000.0,
+    "estimate": {
+     "minutes": 9,
+     "pairs": 3
+    },
+    "job_id": "00000000000000000000000000000003",
+    "plan_revision": "rev-302aa61015d20d93",
+    "records_digest": "8a32409d2bc14f277b1c0a4439f40bff86feca1263970fbb5e2b8b9f303786a9",
+    "request": {
+     "audio_output": null,
+     "depth": "full",
+     "device": "sony_bravia_8_ii",
+     "fs": null,
+     "include_alternatives": true,
+     "input_kind": "files",
+     "lang": "eng",
+     "paths": [
+      "C:\\plan4b-fixture-inputs\\A.mkv",
+      "C:\\plan4b-fixture-inputs\\B.mkv",
+      "C:\\plan4b-fixture-inputs\\C.mkv"
+     ],
+     "player": "all",
+     "primary_player": "just_player",
+     "results": "both"
+    },
+    "run_id": "run-0001",
+    "stage": "done",
+    "versions": {
+     "engine_tag": "6661bb8f",
+     "facts_version": 3,
+     "rules_versions": {
+      "sony_bravia_8_ii": 3
+     },
+     "tool_version": "0.7.0"
+    }
+   }
+  ]
+ },
+ "plan_job": {
+  "current": "",
+  "error": null,
+  "error_kind": null,
+  "events": [
+   {
+    "msg": "Planning 3 file(s)",
+    "ts": 1700000000.0
+   },
+   {
+    "msg": "Plan ready: confirm to start.",
+    "ts": 1700000000.0
+   }
+  ],
+  "kind": "comparison_plan",
+  "progress": "1/1",
+  "results": [],
+  "run": {
+   "candidates": [
+    {
+     "candidate_id": "c0",
+     "file_index": null,
+     "kind": "file",
+     "mtime_ns": 1700000000000000000,
+     "path": "C:\\plan4b-fixture-inputs\\A.mkv",
+     "reason": null,
+     "record_id": "2e9929ac57d537af2a54a53d3c96d15af6fb4526",
+     "size": 4096,
+     "status": "ready",
+     "uri": null
+    },
+    {
+     "candidate_id": "c1",
+     "file_index": null,
+     "kind": "file",
+     "mtime_ns": 1700000000000000001,
+     "path": "C:\\plan4b-fixture-inputs\\B.mkv",
+     "reason": null,
+     "record_id": "aa62d61172a26aa7aec6cfa47a3e4bcc892d06c9",
+     "size": 8192,
+     "status": "ready",
+     "uri": null
+    },
+    {
+     "candidate_id": "c2",
+     "file_index": null,
+     "kind": "file",
+     "mtime_ns": 1700000000000000002,
+     "path": "C:\\plan4b-fixture-inputs\\C.mkv",
+     "reason": null,
+     "record_id": "7b744b6c607f349a50d8af4e976ef0ac7c0b3d49",
+     "size": 12288,
+     "status": "ready",
+     "uri": null
+    }
+   ],
+   "conditions": {
+    "audio_output": null,
+    "device": "sony_bravia_8_ii",
+    "evaluated_players": [
+     "builtin_usb",
+     "kodi",
+     "just_player"
+    ],
+    "fs": null,
+    "lang": "eng",
+    "player": "all",
+    "primary_player": "just_player",
+    "settings_digest": null
+   },
+   "created_at": 1700000000.0,
+   "estimate": {
+    "minutes": 9,
+    "pairs": 3
+   },
+   "job_id": "00000000000000000000000000000001",
+   "plan_revision": "rev-302aa61015d20d93",
+   "records_digest": "8a32409d2bc14f277b1c0a4439f40bff86feca1263970fbb5e2b8b9f303786a9",
+   "request": {
+    "audio_output": null,
+    "depth": "full",
+    "device": "sony_bravia_8_ii",
+    "fs": null,
+    "include_alternatives": true,
+    "input_kind": "files",
+    "lang": "eng",
+    "paths": [
+     "C:\\plan4b-fixture-inputs\\A.mkv",
+     "C:\\plan4b-fixture-inputs\\B.mkv",
+     "C:\\plan4b-fixture-inputs\\C.mkv"
+    ],
+    "player": "all",
+    "primary_player": "just_player",
+    "results": "both"
+   },
+   "run_id": "run-0001",
+   "stage": "awaiting_confirmation",
+   "versions": {
+    "engine_tag": "6661bb8f",
+    "facts_version": 3,
+    "rules_versions": {
+     "sony_bravia_8_ii": 3
+    },
+    "tool_version": "0.7.0"
+   }
+  },
+  "run_id": "run-0001",
+  "status": "done",
+  "total": 3
+ },
+ "run_job": {
+  "current": "",
+  "error": null,
+  "error_kind": null,
+  "events": [
+   {
+    "msg": "Comparing every pair of 3 file(s) (accurate)",
+    "ts": 1700000000.0
+   },
+   {
+    "msg": "Ranking",
+    "ts": 1700000000.0
+   },
+   {
+    "msg": "Done.",
+    "ts": 1700000000.0
+   }
+  ],
+  "kind": "comparison_run",
+  "progress": "1/1",
+  "results": {
+   "completed_stages": [
+    "planning",
+    "facts",
+    "pixels",
+    "rank"
+   ],
+   "coverage": {
+    "complete": true,
+    "completed_pairs": 3,
+    "expected_pairs": 3,
+    "missing_pairs": 0,
+    "readable": 3,
+    "submitted": 3
+   },
+   "device": {
+    "candidates": [
+     {
+      "id": "2e9929ac57d537af2a54a53d3c96d15af6fb4526",
+      "mtime_ns": 1700000000000000000,
+      "path": "C:\\plan4b-fixture-inputs\\A.mkv",
+      "reason": null,
+      "size": 4096,
+      "status": "ready"
+     },
+     {
+      "id": "aa62d61172a26aa7aec6cfa47a3e4bcc892d06c9",
+      "mtime_ns": 1700000000000000001,
+      "path": "C:\\plan4b-fixture-inputs\\B.mkv",
+      "reason": null,
+      "size": 8192,
+      "status": "ready"
+     },
+     {
+      "id": "7b744b6c607f349a50d8af4e976ef0ac7c0b3d49",
+      "mtime_ns": 1700000000000000002,
+      "path": "C:\\plan4b-fixture-inputs\\C.mkv",
+      "reason": null,
+      "size": 12288,
+      "status": "ready"
+     }
+    ],
+    "coverage": {
+     "completed_pairs": 3,
+     "expected_pairs": 3,
+     "missing_pairs": 0,
+     "scheduled_pairs": 3
+    },
+    "devices": {
+     "sony_bravia_8_ii/builtin_usb": {
+      "crossing": 9.5,
+      "crossing_note": "A.mkv leads in the comparisons (ranking share 60 vs 50); B.mkv would only move ahead if its playback score were 10 points higher than A.mkv's (now +0).",
+      "format_credit_removed": [],
+      "no_clear_pick": null,
+      "not_compared": [],
+      "quality_basis": "neutral",
+      "ranking": [
+       {
+        "device_rank": 1,
+        "device_score": 58.8,
+        "effective_audio": null,
+        "effective_hdr": "SDR",
+        "even_with": [],
+        "evidence": "official",
+        "games": 2,
+        "id": "2e9929ac57d537af2a54a53d3c96d15af6fb4526",
+        "issues": [
+         {
+          "code": "video_codec_note",
+          "confidence": "official",
+          "message": "video codec h264: H.264 up to 4K@60 (Sony help guide)",
+          "rule": "video_codecs.h264",
+          "severity": "info"
+         },
+         {
+          "code": "container_note",
+          "confidence": "official",
+          "message": "container matroska: MKV with internal and external subtitles (Sony help guide)",
+          "rule": "containers.matroska",
+          "severity": "info"
+         },
+         {
+          "code": "no_audio_tracks",
+          "confidence": "n/a",
+          "message": "the file has no audio track",
+          "rule": "",
+          "severity": "warn"
+         }
+        ],
+        "label": "A.mkv",
+        "neutral_quality_rank": 1,
+        "neutral_quality_score": 59.5,
+        "order_basis": "measured",
+        "picture_ties": 0,
+        "playback_score": 58.0,
+        "preference_losses": 0,
+        "preference_share": null,
+        "preference_wins": 0,
+        "preferences": [],
+        "quality_rank": 1,
+        "quality_score": 59.5,
+        "ranking_score": 58.75,
+        "reasons": [
+         "the file has no audio track"
+        ],
+        "rule_losses": [],
+        "rule_notes": [],
+        "rule_wins": [],
+        "same_picture_as": [],
+        "score_range": [
+         58.0,
+         58.0
+        ],
+        "shared_rank": false,
+        "tier": 0,
+        "verdict": "PLAYS_DEGRADED",
+        "why": null
+       },
+       {
+        "device_rank": 2,
+        "device_score": 54.0,
+        "effective_audio": null,
+        "effective_hdr": "SDR",
+        "even_with": [],
+        "evidence": "official",
+        "games": 2,
+        "id": "aa62d61172a26aa7aec6cfa47a3e4bcc892d06c9",
+        "issues": [
+         {
+          "code": "video_codec_note",
+          "confidence": "official",
+          "message": "video codec h264: H.264 up to 4K@60 (Sony help guide)",
+          "rule": "video_codecs.h264",
+          "severity": "info"
+         },
+         {
+          "code": "container_note",
+          "confidence": "official",
+          "message": "container matroska: MKV with internal and external subtitles (Sony help guide)",
+          "rule": "containers.matroska",
+          "severity": "info"
+         },
+         {
+          "code": "no_audio_tracks",
+          "confidence": "n/a",
+          "message": "the file has no audio track",
+          "rule": "",
+          "severity": "warn"
+         }
+        ],
+        "label": "B.mkv",
+        "neutral_quality_rank": 2,
+        "neutral_quality_score": 50.0,
+        "order_basis": "measured",
+        "picture_ties": 0,
+        "playback_score": 58.0,
+        "preference_losses": 0,
+        "preference_share": null,
+        "preference_wins": 0,
+        "preferences": [],
+        "quality_rank": 2,
+        "quality_score": 50.0,
+        "ranking_score": 54.0,
+        "reasons": [
+         "the file has no audio track"
+        ],
+        "rule_losses": [],
+        "rule_notes": [],
+        "rule_wins": [],
+        "same_picture_as": [],
+        "score_range": [
+         58.0,
+         58.0
+        ],
+        "shared_rank": false,
+        "tier": 0,
+        "verdict": "PLAYS_DEGRADED",
+        "why": null
+       },
+       {
+        "device_rank": 3,
+        "device_score": 49.2,
+        "effective_audio": null,
+        "effective_hdr": "SDR",
+        "even_with": [],
+        "evidence": "official",
+        "games": 2,
+        "id": "7b744b6c607f349a50d8af4e976ef0ac7c0b3d49",
+        "issues": [
+         {
+          "code": "video_codec_note",
+          "confidence": "official",
+          "message": "video codec h264: H.264 up to 4K@60 (Sony help guide)",
+          "rule": "video_codecs.h264",
+          "severity": "info"
+         },
+         {
+          "code": "container_note",
+          "confidence": "official",
+          "message": "container matroska: MKV with internal and external subtitles (Sony help guide)",
+          "rule": "containers.matroska",
+          "severity": "info"
+         },
+         {
+          "code": "no_audio_tracks",
+          "confidence": "n/a",
+          "message": "the file has no audio track",
+          "rule": "",
+          "severity": "warn"
+         }
+        ],
+        "label": "C.mkv",
+        "neutral_quality_rank": 3,
+        "neutral_quality_score": 40.5,
+        "order_basis": "measured",
+        "picture_ties": 0,
+        "playback_score": 58.0,
+        "preference_losses": 0,
+        "preference_share": null,
+        "preference_wins": 0,
+        "preferences": [],
+        "quality_rank": 3,
+        "quality_score": 40.5,
+        "ranking_score": 49.25,
+        "reasons": [
+         "the file has no audio track"
+        ],
+        "rule_losses": [],
+        "rule_notes": [],
+        "rule_wins": [],
+        "same_picture_as": [],
+        "score_range": [
+         58.0,
+         58.0
+        ],
+        "shared_rank": false,
+        "tier": 0,
+        "verdict": "PLAYS_DEGRADED",
+        "why": null
+       }
+      ],
+      "will_not_play": []
+     },
+     "sony_bravia_8_ii/just_player": {
+      "crossing": 9.5,
+      "crossing_note": "A.mkv leads in the comparisons (ranking share 60 vs 50); B.mkv would only move ahead if its playback score were 10 points higher than A.mkv's (now +0).",
+      "format_credit_removed": [],
+      "no_clear_pick": null,
+      "not_compared": [],
+      "quality_basis": "neutral",
+      "ranking": [
+       {
+        "device_rank": 1,
+        "device_score": 58.8,
+        "effective_audio": null,
+        "effective_hdr": "SDR",
+        "even_with": [],
+        "evidence": "inferred",
+        "games": 2,
+        "id": "2e9929ac57d537af2a54a53d3c96d15af6fb4526",
+        "issues": [
+         {
+          "code": "video_codec_note",
+          "confidence": "inferred",
+          "message": "video codec h264: the TV's hardware decoders; not tested on this TV",
+          "rule": "video_codecs.h264",
+          "severity": "info"
+         },
+         {
+          "code": "container_note",
+          "confidence": "forum",
+          "message": "container matroska: MKV plays in Just Player on a BRAVIA 9",
+          "rule": "containers.matroska",
+          "severity": "info"
+         },
+         {
+          "code": "hdr_uncertain",
+          "confidence": "inferred",
+          "message": "the picture path rests on inferred evidence only: not tested on this TV",
+          "rule": "hdr_map.sdr",
+          "severity": "info"
+         },
+         {
+          "code": "no_audio_tracks",
+          "confidence": "n/a",
+          "message": "the file has no audio track",
+          "rule": "",
+          "severity": "warn"
+         },
+         {
+          "code": "unverified_path",
+          "confidence": "inferred",
+          "message": "the least certain rule used is video_codecs.h264 (inferred), so the score is a range",
+          "rule": "video_codecs.h264",
+          "severity": "info"
+         }
+        ],
+        "label": "A.mkv",
+        "neutral_quality_rank": 1,
+        "neutral_quality_score": 59.5,
+        "order_basis": "measured",
+        "picture_ties": 0,
+        "playback_score": 58.0,
+        "preference_losses": 0,
+        "preference_share": null,
+        "preference_wins": 0,
+        "preferences": [],
+        "quality_rank": 1,
+        "quality_score": 59.5,
+        "ranking_score": 55.0,
+        "reasons": [
+         "the file has no audio track"
+        ],
+        "rule_losses": [],
+        "rule_notes": [],
+        "rule_wins": [],
+        "same_picture_as": [],
+        "score_range": [
+         43.0,
+         73.0
+        ],
+        "shared_rank": false,
+        "tier": 0,
+        "verdict": "PLAYS_DEGRADED",
+        "why": null
+       },
+       {
+        "device_rank": 2,
+        "device_score": 54.0,
+        "effective_audio": null,
+        "effective_hdr": "SDR",
+        "even_with": [],
+        "evidence": "inferred",
+        "games": 2,
+        "id": "aa62d61172a26aa7aec6cfa47a3e4bcc892d06c9",
+        "issues": [
+         {
+          "code": "video_codec_note",
+          "confidence": "inferred",
+          "message": "video codec h264: the TV's hardware decoders; not tested on this TV",
+          "rule": "video_codecs.h264",
+          "severity": "info"
+         },
+         {
+          "code": "container_note",
+          "confidence": "forum",
+          "message": "container matroska: MKV plays in Just Player on a BRAVIA 9",
+          "rule": "containers.matroska",
+          "severity": "info"
+         },
+         {
+          "code": "hdr_uncertain",
+          "confidence": "inferred",
+          "message": "the picture path rests on inferred evidence only: not tested on this TV",
+          "rule": "hdr_map.sdr",
+          "severity": "info"
+         },
+         {
+          "code": "no_audio_tracks",
+          "confidence": "n/a",
+          "message": "the file has no audio track",
+          "rule": "",
+          "severity": "warn"
+         },
+         {
+          "code": "unverified_path",
+          "confidence": "inferred",
+          "message": "the least certain rule used is video_codecs.h264 (inferred), so the score is a range",
+          "rule": "video_codecs.h264",
+          "severity": "info"
+         }
+        ],
+        "label": "B.mkv",
+        "neutral_quality_rank": 2,
+        "neutral_quality_score": 50.0,
+        "order_basis": "measured",
+        "picture_ties": 0,
+        "playback_score": 58.0,
+        "preference_losses": 0,
+        "preference_share": null,
+        "preference_wins": 0,
+        "preferences": [],
+        "quality_rank": 2,
+        "quality_score": 50.0,
+        "ranking_score": 50.25,
+        "reasons": [
+         "the file has no audio track"
+        ],
+        "rule_losses": [],
+        "rule_notes": [],
+        "rule_wins": [],
+        "same_picture_as": [],
+        "score_range": [
+         43.0,
+         73.0
+        ],
+        "shared_rank": false,
+        "tier": 0,
+        "verdict": "PLAYS_DEGRADED",
+        "why": null
+       },
+       {
+        "device_rank": 3,
+        "device_score": 49.2,
+        "effective_audio": null,
+        "effective_hdr": "SDR",
+        "even_with": [],
+        "evidence": "inferred",
+        "games": 2,
+        "id": "7b744b6c607f349a50d8af4e976ef0ac7c0b3d49",
+        "issues": [
+         {
+          "code": "video_codec_note",
+          "confidence": "inferred",
+          "message": "video codec h264: the TV's hardware decoders; not tested on this TV",
+          "rule": "video_codecs.h264",
+          "severity": "info"
+         },
+         {
+          "code": "container_note",
+          "confidence": "forum",
+          "message": "container matroska: MKV plays in Just Player on a BRAVIA 9",
+          "rule": "containers.matroska",
+          "severity": "info"
+         },
+         {
+          "code": "hdr_uncertain",
+          "confidence": "inferred",
+          "message": "the picture path rests on inferred evidence only: not tested on this TV",
+          "rule": "hdr_map.sdr",
+          "severity": "info"
+         },
+         {
+          "code": "no_audio_tracks",
+          "confidence": "n/a",
+          "message": "the file has no audio track",
+          "rule": "",
+          "severity": "warn"
+         },
+         {
+          "code": "unverified_path",
+          "confidence": "inferred",
+          "message": "the least certain rule used is video_codecs.h264 (inferred), so the score is a range",
+          "rule": "video_codecs.h264",
+          "severity": "info"
+         }
+        ],
+        "label": "C.mkv",
+        "neutral_quality_rank": 3,
+        "neutral_quality_score": 40.5,
+        "order_basis": "measured",
+        "picture_ties": 0,
+        "playback_score": 58.0,
+        "preference_losses": 0,
+        "preference_share": null,
+        "preference_wins": 0,
+        "preferences": [],
+        "quality_rank": 3,
+        "quality_score": 40.5,
+        "ranking_score": 45.5,
+        "reasons": [
+         "the file has no audio track"
+        ],
+        "rule_losses": [],
+        "rule_notes": [],
+        "rule_wins": [],
+        "same_picture_as": [],
+        "score_range": [
+         43.0,
+         73.0
+        ],
+        "shared_rank": false,
+        "tier": 0,
+        "verdict": "PLAYS_DEGRADED",
+        "why": null
+       }
+      ],
+      "will_not_play": []
+     },
+     "sony_bravia_8_ii/kodi": {
+      "crossing": 9.5,
+      "crossing_note": "A.mkv leads in the comparisons (ranking share 60 vs 50); B.mkv would only move ahead if its playback score were 10 points higher than A.mkv's (now +0).",
+      "format_credit_removed": [],
+      "no_clear_pick": null,
+      "not_compared": [],
+      "quality_basis": "neutral",
+      "ranking": [
+       {
+        "device_rank": 1,
+        "device_score": 58.8,
+        "effective_audio": null,
+        "effective_hdr": "SDR",
+        "even_with": [],
+        "evidence": "inferred",
+        "games": 2,
+        "id": "2e9929ac57d537af2a54a53d3c96d15af6fb4526",
+        "issues": [
+         {
+          "code": "video_codec_note",
+          "confidence": "inferred",
+          "message": "video codec h264: not tested on this TV",
+          "rule": "video_codecs.h264",
+          "severity": "info"
+         },
+         {
+          "code": "container_note",
+          "confidence": "forum",
+          "message": "container matroska: MKV plays in Kodi on a BRAVIA 9 (same platform family)",
+          "rule": "containers.matroska",
+          "severity": "info"
+         },
+         {
+          "code": "hdr_uncertain",
+          "confidence": "inferred",
+          "message": "the picture path rests on inferred evidence only: not tested on this TV",
+          "rule": "hdr_map.sdr",
+          "severity": "info"
+         },
+         {
+          "code": "no_audio_tracks",
+          "confidence": "n/a",
+          "message": "the file has no audio track",
+          "rule": "",
+          "severity": "warn"
+         },
+         {
+          "code": "unverified_path",
+          "confidence": "inferred",
+          "message": "the least certain rule used is video_codecs.h264 (inferred), so the score is a range",
+          "rule": "video_codecs.h264",
+          "severity": "info"
+         }
+        ],
+        "label": "A.mkv",
+        "neutral_quality_rank": 1,
+        "neutral_quality_score": 59.5,
+        "order_basis": "measured",
+        "picture_ties": 0,
+        "playback_score": 58.0,
+        "preference_losses": 0,
+        "preference_share": null,
+        "preference_wins": 0,
+        "preferences": [],
+        "quality_rank": 1,
+        "quality_score": 59.5,
+        "ranking_score": 55.0,
+        "reasons": [
+         "the file has no audio track"
+        ],
+        "rule_losses": [],
+        "rule_notes": [],
+        "rule_wins": [],
+        "same_picture_as": [],
+        "score_range": [
+         43.0,
+         73.0
+        ],
+        "shared_rank": false,
+        "tier": 0,
+        "verdict": "PLAYS_DEGRADED",
+        "why": null
+       },
+       {
+        "device_rank": 2,
+        "device_score": 54.0,
+        "effective_audio": null,
+        "effective_hdr": "SDR",
+        "even_with": [],
+        "evidence": "inferred",
+        "games": 2,
+        "id": "aa62d61172a26aa7aec6cfa47a3e4bcc892d06c9",
+        "issues": [
+         {
+          "code": "video_codec_note",
+          "confidence": "inferred",
+          "message": "video codec h264: not tested on this TV",
+          "rule": "video_codecs.h264",
+          "severity": "info"
+         },
+         {
+          "code": "container_note",
+          "confidence": "forum",
+          "message": "container matroska: MKV plays in Kodi on a BRAVIA 9 (same platform family)",
+          "rule": "containers.matroska",
+          "severity": "info"
+         },
+         {
+          "code": "hdr_uncertain",
+          "confidence": "inferred",
+          "message": "the picture path rests on inferred evidence only: not tested on this TV",
+          "rule": "hdr_map.sdr",
+          "severity": "info"
+         },
+         {
+          "code": "no_audio_tracks",
+          "confidence": "n/a",
+          "message": "the file has no audio track",
+          "rule": "",
+          "severity": "warn"
+         },
+         {
+          "code": "unverified_path",
+          "confidence": "inferred",
+          "message": "the least certain rule used is video_codecs.h264 (inferred), so the score is a range",
+          "rule": "video_codecs.h264",
+          "severity": "info"
+         }
+        ],
+        "label": "B.mkv",
+        "neutral_quality_rank": 2,
+        "neutral_quality_score": 50.0,
+        "order_basis": "measured",
+        "picture_ties": 0,
+        "playback_score": 58.0,
+        "preference_losses": 0,
+        "preference_share": null,
+        "preference_wins": 0,
+        "preferences": [],
+        "quality_rank": 2,
+        "quality_score": 50.0,
+        "ranking_score": 50.25,
+        "reasons": [
+         "the file has no audio track"
+        ],
+        "rule_losses": [],
+        "rule_notes": [],
+        "rule_wins": [],
+        "same_picture_as": [],
+        "score_range": [
+         43.0,
+         73.0
+        ],
+        "shared_rank": false,
+        "tier": 0,
+        "verdict": "PLAYS_DEGRADED",
+        "why": null
+       },
+       {
+        "device_rank": 3,
+        "device_score": 49.2,
+        "effective_audio": null,
+        "effective_hdr": "SDR",
+        "even_with": [],
+        "evidence": "inferred",
+        "games": 2,
+        "id": "7b744b6c607f349a50d8af4e976ef0ac7c0b3d49",
+        "issues": [
+         {
+          "code": "video_codec_note",
+          "confidence": "inferred",
+          "message": "video codec h264: not tested on this TV",
+          "rule": "video_codecs.h264",
+          "severity": "info"
+         },
+         {
+          "code": "container_note",
+          "confidence": "forum",
+          "message": "container matroska: MKV plays in Kodi on a BRAVIA 9 (same platform family)",
+          "rule": "containers.matroska",
+          "severity": "info"
+         },
+         {
+          "code": "hdr_uncertain",
+          "confidence": "inferred",
+          "message": "the picture path rests on inferred evidence only: not tested on this TV",
+          "rule": "hdr_map.sdr",
+          "severity": "info"
+         },
+         {
+          "code": "no_audio_tracks",
+          "confidence": "n/a",
+          "message": "the file has no audio track",
+          "rule": "",
+          "severity": "warn"
+         },
+         {
+          "code": "unverified_path",
+          "confidence": "inferred",
+          "message": "the least certain rule used is video_codecs.h264 (inferred), so the score is a range",
+          "rule": "video_codecs.h264",
+          "severity": "info"
+         }
+        ],
+        "label": "C.mkv",
+        "neutral_quality_rank": 3,
+        "neutral_quality_score": 40.5,
+        "order_basis": "measured",
+        "picture_ties": 0,
+        "playback_score": 58.0,
+        "preference_losses": 0,
+        "preference_share": null,
+        "preference_wins": 0,
+        "preferences": [],
+        "quality_rank": 3,
+        "quality_score": 40.5,
+        "ranking_score": 45.5,
+        "reasons": [
+         "the file has no audio track"
+        ],
+        "rule_losses": [],
+        "rule_notes": [],
+        "rule_wins": [],
+        "same_picture_as": [],
+        "score_range": [
+         43.0,
+         73.0
+        ],
+        "shared_rank": false,
+        "tier": 0,
+        "verdict": "PLAYS_DEGRADED",
+        "why": null
+       }
+      ],
+      "will_not_play": []
+     }
+    },
+    "evaluated_players": [
+     "builtin_usb",
+     "kodi",
+     "just_player"
+    ],
+    "head_to_head_conflicts": [],
+    "legacy_reports": [],
+    "missing_pairs": [],
+    "no_clear_pick": null,
+    "not_compared": [],
+    "quality": [
+     {
+      "even_with": [],
+      "games": 2,
+      "id": "2e9929ac57d537af2a54a53d3c96d15af6fb4526",
+      "label": "A.mkv",
+      "margin": 3.8,
+      "order_basis": "measured",
+      "picture_ties": 0,
+      "preference_losses": 0,
+      "preference_share": null,
+      "preference_wins": 0,
+      "preferences": [],
+      "quality_score": 59.5,
+      "rank": 1,
+      "rule_losses": [],
+      "rule_wins": [],
+      "same_picture_as": [],
+      "shared_rank": false
+     },
+     {
+      "even_with": [],
+      "games": 2,
+      "id": "aa62d61172a26aa7aec6cfa47a3e4bcc892d06c9",
+      "label": "B.mkv",
+      "margin": 0.0,
+      "order_basis": "measured",
+      "picture_ties": 0,
+      "preference_losses": 0,
+      "preference_share": null,
+      "preference_wins": 0,
+      "preferences": [],
+      "quality_score": 50.0,
+      "rank": 2,
+      "rule_losses": [],
+      "rule_wins": [],
+      "same_picture_as": [],
+      "shared_rank": false
+     },
+     {
+      "even_with": [],
+      "games": 2,
+      "id": "7b744b6c607f349a50d8af4e976ef0ac7c0b3d49",
+      "label": "C.mkv",
+      "margin": -3.8,
+      "order_basis": "measured",
+      "picture_ties": 0,
+      "preference_losses": 0,
+      "preference_share": null,
+      "preference_wins": 0,
+      "preferences": [],
+      "quality_score": 40.5,
+      "rank": 3,
+      "rule_losses": [],
+      "rule_wins": [],
+      "same_picture_as": [],
+      "shared_rank": false
+     }
+    ],
+    "records_digest": "8a32409d2bc14f277b1c0a4439f40bff86feca1263970fbb5e2b8b9f303786a9",
+    "results": "device",
+    "same_picture_groups": [
+     [
+      "A.mkv"
+     ],
+     [
+      "C.mkv"
+     ],
+     [
+      "B.mkv"
+     ]
+    ],
+    "schema": "videosuite-rank/1",
+    "selected": {
+     "device": "sony_bravia_8_ii",
+     "player": "just_player"
+    },
+    "selection": "all",
+    "settings": {
+     "applied_count": 0,
+     "errors": [],
+     "inactive": [],
+     "loaded": false,
+     "path": "<SCRATCH>\\no_settings.json"
+    },
+    "share_scale": {
+     "even": 50.0,
+     "hard_win_points": [
+      15.0,
+      50.0
+     ],
+     "picture_tie_points": 0.0,
+     "preference_share": "Among this file's comparisons whose measured pictures show no overall lead: 100 means a preference (for example MKV over MP4) picked this file every time, 50 means no preference either way, 0 means the other file every time. Empty when there is no such comparison.",
+     "quality_score": "Ranking share from 0 to 100: the average result of this file's comparisons in this set. 50 means every comparison was even. A pair whose measured pictures show no overall lead (they measure the same, each file measured better on some axes, or the frames could not be matched well enough) counts as even, whichever file a preference picked. A measured preference moves a pair 5 to 14 points and a clear win or a format rule 15 to 50 points. It is not a picture grade and cannot be compared between runs or between sets of files.",
+     "relative_to_this_set": true,
+     "soft_preference_points": [
+      5.0,
+      14.0
+     ]
+    },
+    "stale_reports": [],
+    "tool_version": "0.7.0",
+    "weights": {
+     "playback": 0.5,
+     "quality": 0.5
+    }
+   },
+   "estimate": {
+    "minutes": 9,
+    "pairs": 3
+   },
+   "facts": [
+    {
+     "audio": [],
+     "claims": {
+      "claimed_audio": [],
+      "claimed_hdr": [],
+      "claimed_resolution": null,
+      "claimed_resolution_weak": false,
+      "release_name": "A.mkv",
+      "source_class": "unknown",
+      "source_class_spec": "unknown"
+     },
+     "container": {
+      "duration_s": 120.0,
+      "format": "matroska",
+      "overall_bitrate_kbps": 0,
+      "size_bytes": 4096
+     },
+     "facts_version": 3,
+     "hdr": {
+      "dolby_vision": {
+       "base_layer": null,
+       "el_present": null,
+       "el_type": "unknown",
+       "frames_scanned": 0,
+       "profile": null,
+       "status": "unknown",
+       "stop_reason": "not_hevc",
+       "sub_profile": null
+      },
+      "formats": [],
+      "hdr10plus": {
+       "coverage": 0.0,
+       "frames_scanned": 0,
+       "slices_scanned": 0,
+       "status": "not_scanned",
+       "stop_reason": "not_pq"
+      },
+      "mastering": null,
+      "max_cll": null,
+      "max_fall": null,
+      "realism": {
+       "sustained_peak_nits": null,
+       "verdict": "not_measured"
+      }
+     },
+     "id": "2e9929ac57d537af2a54a53d3c96d15af6fb4526",
+     "pixel_results": [],
+     "playback": {},
+     "schema": "media-record/1",
+     "source": {
+      "magnet": null,
+      "path": "C:\\plan4b-fixture-inputs\\A.mkv",
+      "probe_coverage": "full",
+      "tools": {
+       "ffprobe": ""
+      }
+     },
+     "subtitles": [],
+     "verification": {
+      "flags": [],
+      "trust_score": 100,
+      "vetoes": []
+     },
+     "video": {
+      "bit_depth": 8,
+      "bitrate_kbps": 10000.0,
+      "bitrate_source": "stream",
+      "codec": "h264",
+      "color_transfer": "bt709",
+      "fps": null,
+      "height": 1080,
+      "level": null,
+      "picture_height": null,
+      "picture_width": null,
+      "profile": null,
+      "width": 1920
+     }
+    },
+    {
+     "audio": [],
+     "claims": {
+      "claimed_audio": [],
+      "claimed_hdr": [],
+      "claimed_resolution": null,
+      "claimed_resolution_weak": false,
+      "release_name": "B.mkv",
+      "source_class": "unknown",
+      "source_class_spec": "unknown"
+     },
+     "container": {
+      "duration_s": 120.0,
+      "format": "matroska",
+      "overall_bitrate_kbps": 1,
+      "size_bytes": 8192
+     },
+     "facts_version": 3,
+     "hdr": {
+      "dolby_vision": {
+       "base_layer": null,
+       "el_present": null,
+       "el_type": "unknown",
+       "frames_scanned": 0,
+       "profile": null,
+       "status": "unknown",
+       "stop_reason": "not_hevc",
+       "sub_profile": null
+      },
+      "formats": [],
+      "hdr10plus": {
+       "coverage": 0.0,
+       "frames_scanned": 0,
+       "slices_scanned": 0,
+       "status": "not_scanned",
+       "stop_reason": "not_pq"
+      },
+      "mastering": null,
+      "max_cll": null,
+      "max_fall": null,
+      "realism": {
+       "sustained_peak_nits": null,
+       "verdict": "not_measured"
+      }
+     },
+     "id": "aa62d61172a26aa7aec6cfa47a3e4bcc892d06c9",
+     "pixel_results": [],
+     "playback": {},
+     "schema": "media-record/1",
+     "source": {
+      "magnet": null,
+      "path": "C:\\plan4b-fixture-inputs\\B.mkv",
+      "probe_coverage": "full",
+      "tools": {
+       "ffprobe": ""
+      }
+     },
+     "subtitles": [],
+     "verification": {
+      "flags": [],
+      "trust_score": 100,
+      "vetoes": []
+     },
+     "video": {
+      "bit_depth": 8,
+      "bitrate_kbps": 10000.0,
+      "bitrate_source": "stream",
+      "codec": "h264",
+      "color_transfer": "bt709",
+      "fps": null,
+      "height": 1080,
+      "level": null,
+      "picture_height": null,
+      "picture_width": null,
+      "profile": null,
+      "width": 1920
+     }
+    },
+    {
+     "audio": [],
+     "claims": {
+      "claimed_audio": [],
+      "claimed_hdr": [],
+      "claimed_resolution": null,
+      "claimed_resolution_weak": false,
+      "release_name": "C.mkv",
+      "source_class": "unknown",
+      "source_class_spec": "unknown"
+     },
+     "container": {
+      "duration_s": 120.0,
+      "format": "matroska",
+      "overall_bitrate_kbps": 1,
+      "size_bytes": 12288
+     },
+     "facts_version": 3,
+     "hdr": {
+      "dolby_vision": {
+       "base_layer": null,
+       "el_present": null,
+       "el_type": "unknown",
+       "frames_scanned": 0,
+       "profile": null,
+       "status": "unknown",
+       "stop_reason": "not_hevc",
+       "sub_profile": null
+      },
+      "formats": [],
+      "hdr10plus": {
+       "coverage": 0.0,
+       "frames_scanned": 0,
+       "slices_scanned": 0,
+       "status": "not_scanned",
+       "stop_reason": "not_pq"
+      },
+      "mastering": null,
+      "max_cll": null,
+      "max_fall": null,
+      "realism": {
+       "sustained_peak_nits": null,
+       "verdict": "not_measured"
+      }
+     },
+     "id": "7b744b6c607f349a50d8af4e976ef0ac7c0b3d49",
+     "pixel_results": [],
+     "playback": {},
+     "schema": "media-record/1",
+     "source": {
+      "magnet": null,
+      "path": "C:\\plan4b-fixture-inputs\\C.mkv",
+      "probe_coverage": "full",
+      "tools": {
+       "ffprobe": ""
+      }
+     },
+     "subtitles": [],
+     "verification": {
+      "flags": [],
+      "trust_score": 100,
+      "vetoes": []
+     },
+     "video": {
+      "bit_depth": 8,
+      "bitrate_kbps": 10000.0,
+      "bitrate_source": "stream",
+      "codec": "h264",
+      "color_transfer": "bt709",
+      "fps": null,
+      "height": 1080,
+      "level": null,
+      "picture_height": null,
+      "picture_width": null,
+      "profile": null,
+      "width": 1920
+     }
+    }
+   ],
+   "failures": [],
+   "measurement": "pixels",
+   "overall": {
+    "candidates": [
+     {
+      "id": "2e9929ac57d537af2a54a53d3c96d15af6fb4526",
+      "mtime_ns": 1700000000000000000,
+      "path": "C:\\plan4b-fixture-inputs\\A.mkv",
+      "reason": null,
+      "size": 4096,
+      "status": "ready"
+     },
+     {
+      "id": "aa62d61172a26aa7aec6cfa47a3e4bcc892d06c9",
+      "mtime_ns": 1700000000000000001,
+      "path": "C:\\plan4b-fixture-inputs\\B.mkv",
+      "reason": null,
+      "size": 8192,
+      "status": "ready"
+     },
+     {
+      "id": "7b744b6c607f349a50d8af4e976ef0ac7c0b3d49",
+      "mtime_ns": 1700000000000000002,
+      "path": "C:\\plan4b-fixture-inputs\\C.mkv",
+      "reason": null,
+      "size": 12288,
+      "status": "ready"
+     }
+    ],
+    "coverage": {
+     "completed_pairs": 3,
+     "expected_pairs": 3,
+     "missing_pairs": 0,
+     "scheduled_pairs": 3
+    },
+    "devices": {},
+    "head_to_head_conflicts": [],
+    "legacy_reports": [],
+    "missing_pairs": [],
+    "no_clear_pick": null,
+    "not_compared": [],
+    "quality": [
+     {
+      "even_with": [],
+      "games": 2,
+      "id": "2e9929ac57d537af2a54a53d3c96d15af6fb4526",
+      "label": "A.mkv",
+      "margin": 3.8,
+      "order_basis": "measured",
+      "picture_ties": 0,
+      "preference_losses": 0,
+      "preference_share": null,
+      "preference_wins": 0,
+      "preferences": [],
+      "quality_score": 59.5,
+      "rank": 1,
+      "rule_losses": [],
+      "rule_wins": [],
+      "same_picture_as": [],
+      "shared_rank": false
+     },
+     {
+      "even_with": [],
+      "games": 2,
+      "id": "aa62d61172a26aa7aec6cfa47a3e4bcc892d06c9",
+      "label": "B.mkv",
+      "margin": 0.0,
+      "order_basis": "measured",
+      "picture_ties": 0,
+      "preference_losses": 0,
+      "preference_share": null,
+      "preference_wins": 0,
+      "preferences": [],
+      "quality_score": 50.0,
+      "rank": 2,
+      "rule_losses": [],
+      "rule_wins": [],
+      "same_picture_as": [],
+      "shared_rank": false
+     },
+     {
+      "even_with": [],
+      "games": 2,
+      "id": "7b744b6c607f349a50d8af4e976ef0ac7c0b3d49",
+      "label": "C.mkv",
+      "margin": -3.8,
+      "order_basis": "measured",
+      "picture_ties": 0,
+      "preference_losses": 0,
+      "preference_share": null,
+      "preference_wins": 0,
+      "preferences": [],
+      "quality_score": 40.5,
+      "rank": 3,
+      "rule_losses": [],
+      "rule_wins": [],
+      "same_picture_as": [],
+      "shared_rank": false
+     }
+    ],
+    "records_digest": "8a32409d2bc14f277b1c0a4439f40bff86feca1263970fbb5e2b8b9f303786a9",
+    "results": "overall",
+    "same_picture_groups": [
+     [
+      "A.mkv"
+     ],
+     [
+      "C.mkv"
+     ],
+     [
+      "B.mkv"
+     ]
+    ],
+    "schema": "videosuite-rank/1",
+    "selection": "all",
+    "settings": null,
+    "share_scale": {
+     "even": 50.0,
+     "hard_win_points": [
+      15.0,
+      50.0
+     ],
+     "picture_tie_points": 0.0,
+     "preference_share": "Among this file's comparisons whose measured pictures show no overall lead: 100 means a preference (for example MKV over MP4) picked this file every time, 50 means no preference either way, 0 means the other file every time. Empty when there is no such comparison.",
+     "quality_score": "Ranking share from 0 to 100: the average result of this file's comparisons in this set. 50 means every comparison was even. A pair whose measured pictures show no overall lead (they measure the same, each file measured better on some axes, or the frames could not be matched well enough) counts as even, whichever file a preference picked. A measured preference moves a pair 5 to 14 points and a clear win or a format rule 15 to 50 points. It is not a picture grade and cannot be compared between runs or between sets of files.",
+     "relative_to_this_set": true,
+     "soft_preference_points": [
+      5.0,
+      14.0
+     ]
+    },
+    "stale_reports": [],
+    "tool_version": "0.7.0",
+    "weights": {
+     "playback": 0.5,
+     "quality": 0.5
+    }
+   },
+   "pair_areas": [
+    {
+     "areas": [],
+     "clear": false,
+     "ids": [
+      "2e9929ac57d537af2a54a53d3c96d15af6fb4526",
+      "aa62d61172a26aa7aec6cfa47a3e4bcc892d06c9"
+     ],
+     "lead": null,
+     "weak": true
+    },
+    {
+     "areas": [],
+     "clear": false,
+     "ids": [
+      "2e9929ac57d537af2a54a53d3c96d15af6fb4526",
+      "7b744b6c607f349a50d8af4e976ef0ac7c0b3d49"
+     ],
+     "lead": null,
+     "weak": true
+    },
+    {
+     "areas": [],
+     "clear": false,
+     "ids": [
+      "aa62d61172a26aa7aec6cfa47a3e4bcc892d06c9",
+      "7b744b6c607f349a50d8af4e976ef0ac7c0b3d49"
+     ],
+     "lead": null,
+     "weak": true
+    }
+   ],
+   "provenance": {
+    "build_id": null,
+    "engine_tag": "6661bb8f",
+    "facts_version": 3,
+    "records_digest": "8a32409d2bc14f277b1c0a4439f40bff86feca1263970fbb5e2b8b9f303786a9",
+    "rules_versions": {
+     "sony_bravia_8_ii": 3
+    },
+    "settings_digest": null,
+    "tool_version": "0.7.0"
+   },
+   "reports": [
+    {
+     "kind": "json",
+     "name": "A_vs_B_accurate_927080d52b.json",
+     "pair": [
+      "A.mkv",
+      "B.mkv"
+     ],
+     "pair_ids": [
+      "2e9929ac57d537af2a54a53d3c96d15af6fb4526",
+      "aa62d61172a26aa7aec6cfa47a3e4bcc892d06c9"
+     ],
+     "report_id": "2d569b0740800d53",
+     "sha256": "c3fd93755e9a277a91a90575791a7901d50fe6b2415adba49aec3be37ca974dd",
+     "url": "/comparison/runs/run-0001/reports/2d569b0740800d53"
+    },
+    {
+     "kind": "json",
+     "name": "A_vs_C_accurate_40505309d8.json",
+     "pair": [
+      "A.mkv",
+      "C.mkv"
+     ],
+     "pair_ids": [
+      "2e9929ac57d537af2a54a53d3c96d15af6fb4526",
+      "7b744b6c607f349a50d8af4e976ef0ac7c0b3d49"
+     ],
+     "report_id": "21ee9be4cfe968b8",
+     "sha256": "96dffdd16d2471f4bd5b500664ae6bdf4891d478b7c0d93d2331cacdc621f8ad",
+     "url": "/comparison/runs/run-0001/reports/21ee9be4cfe968b8"
+    },
+    {
+     "kind": "json",
+     "name": "B_vs_C_accurate_e8879b608b.json",
+     "pair": [
+      "B.mkv",
+      "C.mkv"
+     ],
+     "pair_ids": [
+      "aa62d61172a26aa7aec6cfa47a3e4bcc892d06c9",
+      "7b744b6c607f349a50d8af4e976ef0ac7c0b3d49"
+     ],
+     "report_id": "17f17bf0d335c358",
+     "sha256": "177a450230db32e715885468689a12c1921957762656af5d15237bf5bfecc29f",
+     "url": "/comparison/runs/run-0001/reports/17f17bf0d335c358"
+    }
+   ],
+   "request": {
+    "audio_output": null,
+    "depth": "full",
+    "device": "sony_bravia_8_ii",
+    "fs": null,
+    "include_alternatives": true,
+    "input_kind": "files",
+    "lang": "eng",
+    "paths": [
+     "C:\\plan4b-fixture-inputs\\A.mkv",
+     "C:\\plan4b-fixture-inputs\\B.mkv",
+     "C:\\plan4b-fixture-inputs\\C.mkv"
+    ],
+    "player": "all",
+    "primary_player": "just_player",
+    "results": "both"
+   },
+   "run_id": "run-0001",
+   "schema": "videosuite-comparison-run/1",
+   "snapshot": {
+    "candidates": [
+     {
+      "candidate_id": "c0",
+      "file_index": null,
+      "kind": "file",
+      "mtime_ns": 1700000000000000000,
+      "path": "C:\\plan4b-fixture-inputs\\A.mkv",
+      "reason": null,
+      "record_id": "2e9929ac57d537af2a54a53d3c96d15af6fb4526",
+      "size": 4096,
+      "status": "ready",
+      "uri": null
+     },
+     {
+      "candidate_id": "c1",
+      "file_index": null,
+      "kind": "file",
+      "mtime_ns": 1700000000000000001,
+      "path": "C:\\plan4b-fixture-inputs\\B.mkv",
+      "reason": null,
+      "record_id": "aa62d61172a26aa7aec6cfa47a3e4bcc892d06c9",
+      "size": 8192,
+      "status": "ready",
+      "uri": null
+     },
+     {
+      "candidate_id": "c2",
+      "file_index": null,
+      "kind": "file",
+      "mtime_ns": 1700000000000000002,
+      "path": "C:\\plan4b-fixture-inputs\\C.mkv",
+      "reason": null,
+      "record_id": "7b744b6c607f349a50d8af4e976ef0ac7c0b3d49",
+      "size": 12288,
+      "status": "ready",
+      "uri": null
+     }
+    ],
+    "conditions": {
+     "audio_output": null,
+     "device": "sony_bravia_8_ii",
+     "evaluated_players": [
+      "builtin_usb",
+      "kodi",
+      "just_player"
+     ],
+     "fs": null,
+     "lang": "eng",
+     "player": "all",
+     "primary_player": "just_player",
+     "settings_digest": null
+    },
+    "created_at": 1700000000.0,
+    "estimate": {
+     "minutes": 9,
+     "pairs": 3
+    },
+    "job_id": "00000000000000000000000000000003",
+    "plan_revision": "rev-302aa61015d20d93",
+    "records_digest": "8a32409d2bc14f277b1c0a4439f40bff86feca1263970fbb5e2b8b9f303786a9",
+    "request": {
+     "audio_output": null,
+     "depth": "full",
+     "device": "sony_bravia_8_ii",
+     "fs": null,
+     "include_alternatives": true,
+     "input_kind": "files",
+     "lang": "eng",
+     "paths": [
+      "C:\\plan4b-fixture-inputs\\A.mkv",
+      "C:\\plan4b-fixture-inputs\\B.mkv",
+      "C:\\plan4b-fixture-inputs\\C.mkv"
+     ],
+     "player": "all",
+     "primary_player": "just_player",
+     "results": "both"
+    },
+    "run_id": "run-0001",
+    "stage": "done",
+    "versions": {
+     "engine_tag": "6661bb8f",
+     "facts_version": 3,
+     "rules_versions": {
+      "sony_bravia_8_ii": 3
+     },
+     "tool_version": "0.7.0"
+    }
+   }
+  },
+  "run": {
+   "candidates": [
+    {
+     "candidate_id": "c0",
+     "file_index": null,
+     "kind": "file",
+     "mtime_ns": 1700000000000000000,
+     "path": "C:\\plan4b-fixture-inputs\\A.mkv",
+     "reason": null,
+     "record_id": "2e9929ac57d537af2a54a53d3c96d15af6fb4526",
+     "size": 4096,
+     "status": "ready",
+     "uri": null
+    },
+    {
+     "candidate_id": "c1",
+     "file_index": null,
+     "kind": "file",
+     "mtime_ns": 1700000000000000001,
+     "path": "C:\\plan4b-fixture-inputs\\B.mkv",
+     "reason": null,
+     "record_id": "aa62d61172a26aa7aec6cfa47a3e4bcc892d06c9",
+     "size": 8192,
+     "status": "ready",
+     "uri": null
+    },
+    {
+     "candidate_id": "c2",
+     "file_index": null,
+     "kind": "file",
+     "mtime_ns": 1700000000000000002,
+     "path": "C:\\plan4b-fixture-inputs\\C.mkv",
+     "reason": null,
+     "record_id": "7b744b6c607f349a50d8af4e976ef0ac7c0b3d49",
+     "size": 12288,
+     "status": "ready",
+     "uri": null
+    }
+   ],
+   "conditions": {
+    "audio_output": null,
+    "device": "sony_bravia_8_ii",
+    "evaluated_players": [
+     "builtin_usb",
+     "kodi",
+     "just_player"
+    ],
+    "fs": null,
+    "lang": "eng",
+    "player": "all",
+    "primary_player": "just_player",
+    "settings_digest": null
+   },
+   "created_at": 1700000000.0,
+   "estimate": {
+    "minutes": 9,
+    "pairs": 3
+   },
+   "job_id": "00000000000000000000000000000003",
+   "plan_revision": "rev-302aa61015d20d93",
+   "records_digest": "8a32409d2bc14f277b1c0a4439f40bff86feca1263970fbb5e2b8b9f303786a9",
+   "request": {
+    "audio_output": null,
+    "depth": "full",
+    "device": "sony_bravia_8_ii",
+    "fs": null,
+    "include_alternatives": true,
+    "input_kind": "files",
+    "lang": "eng",
+    "paths": [
+     "C:\\plan4b-fixture-inputs\\A.mkv",
+     "C:\\plan4b-fixture-inputs\\B.mkv",
+     "C:\\plan4b-fixture-inputs\\C.mkv"
+    ],
+    "player": "all",
+    "primary_player": "just_player",
+    "results": "both"
+   },
+   "run_id": "run-0001",
+   "stage": "done",
+   "versions": {
+    "engine_tag": "6661bb8f",
+    "facts_version": 3,
+    "rules_versions": {
+     "sony_bravia_8_ii": 3
+    },
+    "tool_version": "0.7.0"
+   }
+  },
+  "run_id": "run-0001",
+  "status": "done",
+  "total": 3
+ }
+}

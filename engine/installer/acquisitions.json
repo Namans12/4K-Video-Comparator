@@ -1,0 +1,2470 @@
+{
+  "schema": "videosuite-app-acquisitions/1",
+  "source_revisions": {
+    "comparizer": "9104a0bd6e9b7ecedaa56d35dde3d2227899c0b6",
+    "dashboard": "4ef0b36d004ba291f8d15c4d3768b09dabfe81e6"
+  },
+  "runtime_reuse": {
+    "proven": true,
+    "distributions": 113,
+    "accepted_tag_differences": [
+      "fonttools",
+      "protobuf",
+      "wcwidth"
+    ],
+    "opencv_sha256": "5d8aad700b181bf43aae05747b1657a9775a151f53e39e2558ed429997efca68"
+  },
+  "space_ledger": {
+    "unit": "GiB",
+    "D": {
+      "reuse": 37.5,
+      "replacement": 45.5
+    },
+    "C": {
+      "reuse": 26,
+      "replacement": 26
+    },
+    "margin": 3,
+    "acquisition_component": 4.5,
+    "reason": "4.03963659144938 GiB sealed artifacts including two physical timm cache copies; reserve 0.5 GiB more than the original 4 GiB component for build tooling/workspace.",
+    "qa_root": "C:\\plan4b-qa-l1-20261018"
+  },
+  "artifacts": [
+    {
+      "id": "python-1",
+      "name": "absl-py",
+      "version": "2.5.0",
+      "filename": "absl_py-2.5.0-py3-none-any.whl",
+      "url": "https://files.pythonhosted.org/packages/58/0a/a10b45aab35b175aded078a462dc8d0c698f5b13946e7cb0869097b78bb6/absl_py-2.5.0-py3-none-any.whl",
+      "source": null,
+      "destination": "wheelhouse/absl_py-2.5.0-py3-none-any.whl",
+      "approx_size": "134.2 KiB",
+      "size": 137410,
+      "sha256": "0f17b89f2a4eaaedc4f28c622998aa690564b3012a396a4ffad0821007fe03ba",
+      "install": [
+        "S"
+      ],
+      "kind": "wheel"
+    },
+    {
+      "id": "python-2",
+      "name": "accelerate",
+      "version": "1.15.0",
+      "filename": "accelerate-1.15.0-py3-none-any.whl",
+      "url": "https://files.pythonhosted.org/packages/8a/4c/34f0450479d01195027260da68d8a3880683f1640c3ca5adf64acb3185f1/accelerate-1.15.0-py3-none-any.whl",
+      "source": null,
+      "destination": "wheelhouse/accelerate-1.15.0-py3-none-any.whl",
+      "approx_size": "385.1 KiB",
+      "size": 394295,
+      "sha256": "97eacca0b73e45cb867dbf8c5d5d4dc32219544300e0c8992c7334dc2ef33cec",
+      "install": [
+        "S"
+      ],
+      "kind": "wheel"
+    },
+    {
+      "id": "python-3",
+      "name": "addict",
+      "version": "2.4.0",
+      "filename": "addict-2.4.0-py3-none-any.whl",
+      "url": "https://files.pythonhosted.org/packages/6a/00/b08f23b7d7e1e14ce01419a467b583edbb93c6cdb8654e54a9cc579cd61f/addict-2.4.0-py3-none-any.whl",
+      "source": null,
+      "destination": "wheelhouse/addict-2.4.0-py3-none-any.whl",
+      "approx_size": "3.7 KiB",
+      "size": 3832,
+      "sha256": "249bb56bbfd3cdc2a004ea0ff4c2b6ddc84d53bc2194761636eb314d5cfa5dfc",
+      "install": [
+        "S"
+      ],
+      "kind": "wheel"
+    },
+    {
+      "id": "python-4",
+      "name": "aiohappyeyeballs",
+      "version": "2.7.1",
+      "filename": "aiohappyeyeballs-2.7.1-py3-none-any.whl",
+      "url": "https://files.pythonhosted.org/packages/71/43/1947f06babed6b3f1d7f38b0c767f52df66bfb2bc10b468c4a7de9eceff2/aiohappyeyeballs-2.7.1-py3-none-any.whl",
+      "source": null,
+      "destination": "wheelhouse/aiohappyeyeballs-2.7.1-py3-none-any.whl",
+      "approx_size": "14.7 KiB",
+      "size": 15038,
+      "sha256": "9243213661e29250eb41368e5daa826fc017156c3b8a11440826b2e3ed376472",
+      "install": [
+        "S"
+      ],
+      "kind": "wheel"
+    },
+    {
+      "id": "python-5",
+      "name": "aiohttp",
+      "version": "3.14.4",
+      "filename": "aiohttp-3.14.4-cp311-cp311-win_amd64.whl",
+      "url": "https://files.pythonhosted.org/packages/e7/0b/21bdd70a1e072222d9dbd96bed4fbed26f7c46c5a20af11b78d32fd049d6/aiohttp-3.14.4-cp311-cp311-win_amd64.whl",
+      "source": null,
+      "destination": "wheelhouse/aiohttp-3.14.4-cp311-cp311-win_amd64.whl",
+      "approx_size": "500.7 KiB",
+      "size": 512755,
+      "sha256": "2efbdb87e79d596325c4eefaef0f4495d701145e882351310ebc538e854dc7a3",
+      "install": [
+        "S"
+      ],
+      "kind": "wheel"
+    },
+    {
+      "id": "python-6",
+      "name": "aiosignal",
+      "version": "1.4.0",
+      "filename": "aiosignal-1.4.0-py3-none-any.whl",
+      "url": "https://files.pythonhosted.org/packages/fb/76/641ae371508676492379f16e2fa48f4e2c11741bd63c48be4b12a6b09cba/aiosignal-1.4.0-py3-none-any.whl",
+      "source": null,
+      "destination": "wheelhouse/aiosignal-1.4.0-py3-none-any.whl",
+      "approx_size": "7.3 KiB",
+      "size": 7490,
+      "sha256": "053243f8b92b990551949e63930a839ff0cf0b0ebbe0597b0f3fb19e1a0fe82e",
+      "install": [
+        "S"
+      ],
+      "kind": "wheel"
+    },
+    {
+      "id": "python-7",
+      "name": "annotated-doc",
+      "version": "0.0.5",
+      "filename": "annotated_doc-0.0.5-py3-none-any.whl",
+      "url": "https://files.pythonhosted.org/packages/3e/30/e900b21425a860e195f32e37657aa1f7c7f2b1bfb26f03ca209b90933c06/annotated_doc-0.0.5-py3-none-any.whl",
+      "source": null,
+      "destination": "wheelhouse/annotated_doc-0.0.5-py3-none-any.whl",
+      "approx_size": "5.2 KiB",
+      "size": 5302,
+      "sha256": "117bac03a25ede5df5440e855b32d556049ca169ead221505badf432fed4b101",
+      "install": [
+        "S",
+        "D"
+      ],
+      "kind": "wheel"
+    },
+    {
+      "id": "python-8",
+      "name": "annotated-types",
+      "version": "0.8.0",
+      "filename": "annotated_types-0.8.0-py3-none-any.whl",
+      "url": "https://files.pythonhosted.org/packages/99/91/8acff4f5e50511b911bbccb72b8628a49c68ce14148cd9f6431094859a90/annotated_types-0.8.0-py3-none-any.whl",
+      "source": null,
+      "destination": "wheelhouse/annotated_types-0.8.0-py3-none-any.whl",
+      "approx_size": "13.1 KiB",
+      "size": 13427,
+      "sha256": "f072f4d804ea359e4eaf198b1af7a8b0943881a87f31bb764f8bf219bb9419e0",
+      "install": [
+        "D"
+      ],
+      "kind": "wheel"
+    },
+    {
+      "id": "python-9",
+      "name": "anyio",
+      "version": "4.15.1",
+      "filename": "anyio-4.15.1-py3-none-any.whl",
+      "url": "https://files.pythonhosted.org/packages/12/b8/4bd346e22b28902df4d651910f5242c28d84e4a5c2435ca5c3f797ed7e2e/anyio-4.15.1-py3-none-any.whl",
+      "source": null,
+      "destination": "wheelhouse/anyio-4.15.1-py3-none-any.whl",
+      "approx_size": "129.0 KiB",
+      "size": 132079,
+      "sha256": "6152fdbbf9a77fdec97731721bebf7c4c44f7c29b424b0065826173efc7ed101",
+      "install": [
+        "S",
+        "D"
+      ],
+      "kind": "wheel"
+    },
+    {
+      "id": "python-10",
+      "name": "attrs",
+      "version": "26.1.0",
+      "filename": "attrs-26.1.0-py3-none-any.whl",
+      "url": "https://files.pythonhosted.org/packages/64/b4/17d4b0b2a2dc85a6df63d1157e028ed19f90d4cd97c36717afef2bc2f395/attrs-26.1.0-py3-none-any.whl",
+      "source": null,
+      "destination": "wheelhouse/attrs-26.1.0-py3-none-any.whl",
+      "approx_size": "66.0 KiB",
+      "size": 67548,
+      "sha256": "c647aa4a12dfbad9333ca4e71fe62ddc36f4e63b2d260a37a8b83d2f043ac309",
+      "install": [
+        "S"
+      ],
+      "kind": "wheel"
+    },
+    {
+      "id": "python-11",
+      "name": "bitsandbytes",
+      "version": "0.50.2",
+      "filename": "bitsandbytes-0.50.2-py3-none-win_amd64.whl",
+      "url": "https://files.pythonhosted.org/packages/72/82/742dc27a1feab90c8f87f2ed14e6d72d05f9e1cf764b4d2ba30aa9b4a2cb/bitsandbytes-0.50.2-py3-none-win_amd64.whl",
+      "source": null,
+      "destination": "wheelhouse/bitsandbytes-0.50.2-py3-none-win_amd64.whl",
+      "approx_size": "37.3 MiB",
+      "size": 39096375,
+      "sha256": "c697963c8fda3dcd0d7ebd9b5211ae4067feef7cd06e0350d4e816a434fe683d",
+      "install": [
+        "S"
+      ],
+      "kind": "wheel"
+    },
+    {
+      "id": "python-12",
+      "name": "certifi",
+      "version": "2026.7.22",
+      "filename": "certifi-2026.7.22-py3-none-any.whl",
+      "url": "https://files.pythonhosted.org/packages/0b/a7/71ac2cff56fec219ed242bb11b8efb69fcc4bec75db06fb7bfe35de520e6/certifi-2026.7.22-py3-none-any.whl",
+      "source": null,
+      "destination": "wheelhouse/certifi-2026.7.22-py3-none-any.whl",
+      "approx_size": "133.8 KiB",
+      "size": 136983,
+      "sha256": "62f22742b58a1a33014a2b6b706588a8d7e2a88ae7bd1a6ebe8c992928483775",
+      "install": [
+        "S"
+      ],
+      "kind": "wheel"
+    },
+    {
+      "id": "python-13",
+      "name": "cfgv",
+      "version": "3.5.0",
+      "filename": "cfgv-3.5.0-py2.py3-none-any.whl",
+      "url": "https://files.pythonhosted.org/packages/db/3c/33bac158f8ab7f89b2e59426d5fe2e4f63f7ed25df84c036890172b412b5/cfgv-3.5.0-py2.py3-none-any.whl",
+      "source": null,
+      "destination": "wheelhouse/cfgv-3.5.0-py2.py3-none-any.whl",
+      "approx_size": "7.3 KiB",
+      "size": 7445,
+      "sha256": "a8dc6b26ad22ff227d2634a65cb388215ce6cc96bbcc5cfde7641ae87e8dacc0",
+      "install": [
+        "S"
+      ],
+      "kind": "wheel"
+    },
+    {
+      "id": "python-14",
+      "name": "charset-normalizer",
+      "version": "3.5.2",
+      "filename": "charset_normalizer-3.5.2-cp311-cp311-win_amd64.whl",
+      "url": "https://files.pythonhosted.org/packages/e8/fc/fdf8cf52ff21cd5bf158f20978991cf985325842f74283eb6df26c8a39d8/charset_normalizer-3.5.2-cp311-cp311-win_amd64.whl",
+      "source": null,
+      "destination": "wheelhouse/charset_normalizer-3.5.2-cp311-cp311-win_amd64.whl",
+      "approx_size": "209.9 KiB",
+      "size": 214932,
+      "sha256": "87e50a3e7cb90af586b6c5faf23e302a970415ac73bd7bd90a515a04b427ef96",
+      "install": [
+        "S"
+      ],
+      "kind": "wheel"
+    },
+    {
+      "id": "python-15",
+      "name": "click",
+      "version": "8.5.0",
+      "filename": "click-8.5.0-py3-none-any.whl",
+      "url": "https://files.pythonhosted.org/packages/58/50/6c0d534c5f134586a8e1ba4e330569e32f057e33372ae556463212fb4cd3/click-8.5.0-py3-none-any.whl",
+      "source": null,
+      "destination": "wheelhouse/click-8.5.0-py3-none-any.whl",
+      "approx_size": "122.3 KiB",
+      "size": 125251,
+      "sha256": "255bc9599cf7748b4b1a446ccc735421bd08a2ae529a8b88597d3de5664ee360",
+      "install": [
+        "S",
+        "D"
+      ],
+      "kind": "wheel"
+    },
+    {
+      "id": "python-16",
+      "name": "colorama",
+      "version": "0.4.6",
+      "filename": "colorama-0.4.6-py2.py3-none-any.whl",
+      "url": "https://files.pythonhosted.org/packages/d1/d6/3965ed04c63042e047cb6a3e6ed1a63a35087b6a609aa3a15ed8ac56c221/colorama-0.4.6-py2.py3-none-any.whl",
+      "source": null,
+      "destination": "wheelhouse/colorama-0.4.6-py2.py3-none-any.whl",
+      "approx_size": "24.7 KiB",
+      "size": 25335,
+      "sha256": "4f1d9991f5acc0ca119f9d443620b77f9d6b33703e51011c16baf57afb285fc6",
+      "install": [
+        "S",
+        "D"
+      ],
+      "kind": "wheel"
+    },
+    {
+      "id": "python-17",
+      "name": "contourpy",
+      "version": "1.3.3",
+      "filename": "contourpy-1.3.3-cp311-cp311-win_amd64.whl",
+      "url": "https://files.pythonhosted.org/packages/98/4b/9bd370b004b5c9d8045c6c33cf65bae018b27aca550a3f657cdc99acdbd8/contourpy-1.3.3-cp311-cp311-win_amd64.whl",
+      "source": null,
+      "destination": "wheelhouse/contourpy-1.3.3-cp311-cp311-win_amd64.whl",
+      "approx_size": "220.0 KiB",
+      "size": 225234,
+      "sha256": "3519428f6be58431c56581f1694ba8e50626f2dd550af225f82fb5f5814d2a42",
+      "install": [
+        "S"
+      ],
+      "kind": "wheel"
+    },
+    {
+      "id": "python-18",
+      "name": "cuda-pathfinder",
+      "version": "1.8.3",
+      "filename": "cuda_pathfinder-1.8.3-py3-none-any.whl",
+      "url": "https://files.pythonhosted.org/packages/b9/fb/f8e1890428f9f590b4beebd63b068aac1ce32a3331510c847b9f9a78f261/cuda_pathfinder-1.8.3-py3-none-any.whl",
+      "source": null,
+      "destination": "wheelhouse/cuda_pathfinder-1.8.3-py3-none-any.whl",
+      "approx_size": "61.1 KiB",
+      "size": 62561,
+      "sha256": "e29e59829c297a7a5233bd9cc71094fc5bddbd076951482670178f9eade39b1f",
+      "install": [
+        "S"
+      ],
+      "kind": "wheel"
+    },
+    {
+      "id": "python-19",
+      "name": "cupy-cuda12x",
+      "version": "14.2.0",
+      "filename": "cupy_cuda12x-14.2.0-cp311-cp311-win_amd64.whl",
+      "url": "https://files.pythonhosted.org/packages/a0/d0/a3f4c7b7c4d642c7c8cf8ae6128ccd70cb05592f35b89d76281456e3de00/cupy_cuda12x-14.2.0-cp311-cp311-win_amd64.whl",
+      "source": null,
+      "destination": "wheelhouse/cupy_cuda12x-14.2.0-cp311-cp311-win_amd64.whl",
+      "approx_size": "94.3 MiB",
+      "size": 98876640,
+      "sha256": "eceffbf02a5833c8ba1c94615da07c374284db76a60f8c8b217b0d9d2667162a",
+      "install": [
+        "S"
+      ],
+      "kind": "wheel"
+    },
+    {
+      "id": "python-20",
+      "name": "cycler",
+      "version": "0.12.1",
+      "filename": "cycler-0.12.1-py3-none-any.whl",
+      "url": "https://files.pythonhosted.org/packages/e7/05/c19819d5e3d95294a6f5947fb9b9629efb316b96de511b418c53d245aae6/cycler-0.12.1-py3-none-any.whl",
+      "source": null,
+      "destination": "wheelhouse/cycler-0.12.1-py3-none-any.whl",
+      "approx_size": "8.1 KiB",
+      "size": 8321,
+      "sha256": "85cef7cff222d8644161529808465972e51340599459b8ac3ccbac5a854e0d30",
+      "install": [
+        "S"
+      ],
+      "kind": "wheel"
+    },
+    {
+      "id": "python-21",
+      "name": "datasets",
+      "version": "5.1.0",
+      "filename": "datasets-5.1.0-py3-none-any.whl",
+      "url": "https://files.pythonhosted.org/packages/24/cc/7f624629846c709ef1c68aa61bfb8d0ae2638cbe265104a1c2f7a630949e/datasets-5.1.0-py3-none-any.whl",
+      "source": null,
+      "destination": "wheelhouse/datasets-5.1.0-py3-none-any.whl",
+      "approx_size": "590.3 KiB",
+      "size": 604432,
+      "sha256": "86fd08b280485aab82894d2c81842c4151d93b575efea0054315104cb7bc3cec",
+      "install": [
+        "S"
+      ],
+      "kind": "wheel"
+    },
+    {
+      "id": "python-22",
+      "name": "dill",
+      "version": "0.4.1",
+      "filename": "dill-0.4.1-py3-none-any.whl",
+      "url": "https://files.pythonhosted.org/packages/1e/77/dc8c558f7593132cf8fefec57c4f60c83b16941c574ac5f619abb3ae7933/dill-0.4.1-py3-none-any.whl",
+      "source": null,
+      "destination": "wheelhouse/dill-0.4.1-py3-none-any.whl",
+      "approx_size": "117.2 KiB",
+      "size": 120019,
+      "sha256": "1e1ce33e978ae97fcfcff5638477032b801c46c7c65cf717f95fbc2248f79a9d",
+      "install": [
+        "S"
+      ],
+      "kind": "wheel"
+    },
+    {
+      "id": "python-23",
+      "name": "distlib",
+      "version": "0.4.3",
+      "filename": "distlib-0.4.3-py2.py3-none-any.whl",
+      "url": "https://files.pythonhosted.org/packages/02/08/9c41fb51ab5b43eb21674aff13df270e8ba6c4b29c8624e328dc7a9482af/distlib-0.4.3-py2.py3-none-any.whl",
+      "source": null,
+      "destination": "wheelhouse/distlib-0.4.3-py2.py3-none-any.whl",
+      "approx_size": "459.6 KiB",
+      "size": 470628,
+      "sha256": "4b0ce306c966eb73bc3a7b6abad017c556dadd92c44701562cd528ac7fde4d5b",
+      "install": [
+        "S"
+      ],
+      "kind": "wheel"
+    },
+    {
+      "id": "python-24",
+      "name": "einops",
+      "version": "0.8.2",
+      "filename": "einops-0.8.2-py3-none-any.whl",
+      "url": "https://files.pythonhosted.org/packages/2a/09/f8d8f8f31e4483c10a906437b4ce31bdf3d6d417b73fe33f1a8b59e34228/einops-0.8.2-py3-none-any.whl",
+      "source": null,
+      "destination": "wheelhouse/einops-0.8.2-py3-none-any.whl",
+      "approx_size": "64.1 KiB",
+      "size": 65638,
+      "sha256": "54058201ac7087911181bfec4af6091bb59380360f069276601256a76af08193",
+      "install": [
+        "S"
+      ],
+      "kind": "wheel"
+    },
+    {
+      "id": "python-25",
+      "name": "facexlib",
+      "version": "0.3.0",
+      "filename": "facexlib-0.3.0-py3-none-any.whl",
+      "url": "https://files.pythonhosted.org/packages/36/7b/2147339dafe1c4800514c9c21ee4444f8b419ce51dfc7695220a8e0069a6/facexlib-0.3.0-py3-none-any.whl",
+      "source": null,
+      "destination": "wheelhouse/facexlib-0.3.0-py3-none-any.whl",
+      "approx_size": "58.2 KiB",
+      "size": 59624,
+      "sha256": "245d58861537b820c616e8b3ef618ccfad2a24724a2d74be2b0542643c01a878",
+      "install": [
+        "S"
+      ],
+      "kind": "wheel"
+    },
+    {
+      "id": "python-26",
+      "name": "fastapi",
+      "version": "0.143.0",
+      "filename": "fastapi-0.143.0-py3-none-any.whl",
+      "url": "https://files.pythonhosted.org/packages/bd/f4/27e386913417ad32aae42bba48b0c0cce40e9ff2fba1a871ca2702c37324/fastapi-0.143.0-py3-none-any.whl",
+      "source": null,
+      "destination": "wheelhouse/fastapi-0.143.0-py3-none-any.whl",
+      "approx_size": "141.3 KiB",
+      "size": 144665,
+      "sha256": "3e9395fd35276425b61b516a31fdd7c77fe2af83e41b4da22e30696fb1304c5d",
+      "install": [
+        "D"
+      ],
+      "kind": "wheel"
+    },
+    {
+      "id": "python-27",
+      "name": "filelock",
+      "version": "4.0.12",
+      "filename": "filelock-4.0.12-py3-none-any.whl",
+      "url": "https://files.pythonhosted.org/packages/da/a1/b047e1c486a2c66283633b7dbb73872ca16ca1ce6a426f70d4d037fc8e1c/filelock-4.0.12-py3-none-any.whl",
+      "source": null,
+      "destination": "wheelhouse/filelock-4.0.12-py3-none-any.whl",
+      "approx_size": "109.1 KiB",
+      "size": 111732,
+      "sha256": "5f17ee83ecee8a6f3e389c75822fb70a1c2f0506b99438a6dffa1d56793588c8",
+      "install": [
+        "S"
+      ],
+      "kind": "wheel"
+    },
+    {
+      "id": "python-28",
+      "name": "filterpy",
+      "version": "1.4.5",
+      "filename": "filterpy-1.4.5.zip",
+      "url": "https://files.pythonhosted.org/packages/f6/1d/ac8914360460fafa1990890259b7fa5ef7ba4cd59014e782e4ab3ab144d8/filterpy-1.4.5.zip",
+      "source": null,
+      "destination": "wheelhouse/filterpy-1.4.5.zip",
+      "approx_size": "173.8 KiB",
+      "size": 177985,
+      "sha256": "4f2a4d39e4ea601b9ab42b2db08b5918a9538c168cff1c6895ae26646f3d73b1",
+      "install": [
+        "S"
+      ],
+      "kind": "sdist"
+    },
+    {
+      "id": "python-29",
+      "name": "fonttools",
+      "version": "4.66.1",
+      "filename": "fonttools-4.66.1-py3-none-any.whl",
+      "url": "https://files.pythonhosted.org/packages/f6/10/d45b74135d5d642cb3a4fb0a957c1613ef93de4c8548671dfc3a5bf38299/fonttools-4.66.1-py3-none-any.whl",
+      "source": null,
+      "destination": "wheelhouse/fonttools-4.66.1-py3-none-any.whl",
+      "approx_size": "1.1 MiB",
+      "size": 1202222,
+      "sha256": "7234ae9e28db64273fbbfa72caebd0a97e3bdba6b05064114741b9539ef339d0",
+      "install": [
+        "S"
+      ],
+      "kind": "wheel"
+    },
+    {
+      "id": "python-30",
+      "name": "frozenlist",
+      "version": "1.8.0",
+      "filename": "frozenlist-1.8.0-cp311-cp311-win_amd64.whl",
+      "url": "https://files.pythonhosted.org/packages/0a/f5/603d0d6a02cfd4c8f2a095a54672b3cf967ad688a60fb9faf04fc4887f65/frozenlist-1.8.0-cp311-cp311-win_amd64.whl",
+      "source": null,
+      "destination": "wheelhouse/frozenlist-1.8.0-cp311-cp311-win_amd64.whl",
+      "approx_size": "43.0 KiB",
+      "size": 44064,
+      "sha256": "ac913f8403b36a2c8610bbfd25b8013488533e71e62b4b4adce9c86c8cea905b",
+      "install": [
+        "S"
+      ],
+      "kind": "wheel"
+    },
+    {
+      "id": "python-31",
+      "name": "fsspec",
+      "version": "2026.7.0",
+      "filename": "fsspec-2026.7.0-py3-none-any.whl",
+      "url": "https://files.pythonhosted.org/packages/fd/3c/6a2bf344106328fd04963664a60b9bb6496fc25df8e962fcdc1367285fb9/fsspec-2026.7.0-py3-none-any.whl",
+      "source": null,
+      "destination": "wheelhouse/fsspec-2026.7.0-py3-none-any.whl",
+      "approx_size": "201.7 KiB",
+      "size": 206583,
+      "sha256": "b57ddbafedfaef7018c1ecab32aa200a9d7ca26b77965f64e48b70061249d279",
+      "install": [
+        "S"
+      ],
+      "kind": "wheel"
+    },
+    {
+      "id": "python-32",
+      "name": "ftfy",
+      "version": "6.3.1",
+      "filename": "ftfy-6.3.1-py3-none-any.whl",
+      "url": "https://files.pythonhosted.org/packages/ab/6e/81d47999aebc1b155f81eca4477a616a70f238a2549848c38983f3c22a82/ftfy-6.3.1-py3-none-any.whl",
+      "source": null,
+      "destination": "wheelhouse/ftfy-6.3.1-py3-none-any.whl",
+      "approx_size": "43.8 KiB",
+      "size": 44821,
+      "sha256": "7c70eb532015cd2f9adb53f101fb6c7945988d023a085d127d1573dc49dd0083",
+      "install": [
+        "S"
+      ],
+      "kind": "wheel"
+    },
+    {
+      "id": "python-33",
+      "name": "future",
+      "version": "1.0.0",
+      "filename": "future-1.0.0-py3-none-any.whl",
+      "url": "https://files.pythonhosted.org/packages/da/71/ae30dadffc90b9006d77af76b393cb9dfbfc9629f339fc1574a1c52e6806/future-1.0.0-py3-none-any.whl",
+      "source": null,
+      "destination": "wheelhouse/future-1.0.0-py3-none-any.whl",
+      "approx_size": "479.8 KiB",
+      "size": 491326,
+      "sha256": "929292d34f5872e70396626ef385ec22355a1fae8ad29e1a734c3e43f9fbc216",
+      "install": [
+        "S"
+      ],
+      "kind": "wheel"
+    },
+    {
+      "id": "python-34",
+      "name": "grpcio",
+      "version": "1.84.0",
+      "filename": "grpcio-1.84.0-cp311-cp311-win_amd64.whl",
+      "url": "https://files.pythonhosted.org/packages/da/1e/da99356b3b573af357d059753a47fba54f1ca1a9c0e4deccd0210cb7f4ba/grpcio-1.84.0-cp311-cp311-win_amd64.whl",
+      "source": null,
+      "destination": "wheelhouse/grpcio-1.84.0-cp311-cp311-win_amd64.whl",
+      "approx_size": "5.0 MiB",
+      "size": 5259900,
+      "sha256": "f9a456bdbed52a01c9ab8423bdebab04a5363c78676edc55ab9b58bd13bdf9e1",
+      "install": [
+        "S"
+      ],
+      "kind": "wheel"
+    },
+    {
+      "id": "python-35",
+      "name": "h11",
+      "version": "0.16.0",
+      "filename": "h11-0.16.0-py3-none-any.whl",
+      "url": "https://files.pythonhosted.org/packages/04/4b/29cac41a4d98d144bf5f6d33995617b185d14b22401f75ca86f384e87ff1/h11-0.16.0-py3-none-any.whl",
+      "source": null,
+      "destination": "wheelhouse/h11-0.16.0-py3-none-any.whl",
+      "approx_size": "36.6 KiB",
+      "size": 37515,
+      "sha256": "63cf8bbe7522de3bf65932fda1d9c2772064ffb3dae62d55932da54b31cb6c86",
+      "install": [
+        "S",
+        "D"
+      ],
+      "kind": "wheel"
+    },
+    {
+      "id": "python-36",
+      "name": "hf-xet",
+      "version": "1.6.0",
+      "filename": "hf_xet-1.6.0-cp38-abi3-win_amd64.whl",
+      "url": "https://files.pythonhosted.org/packages/98/b7/8c59a66d15205024662f1d66968136f13893f96df1ddc5087e2e281fc95f/hf_xet-1.6.0-cp38-abi3-win_amd64.whl",
+      "source": null,
+      "destination": "wheelhouse/hf_xet-1.6.0-cp38-abi3-win_amd64.whl",
+      "approx_size": "3.8 MiB",
+      "size": 4033128,
+      "sha256": "fb4fadde1b2b70bf4c0c14a6dccbe7194b1c28947fefd5bbe3fed9d940676c3b",
+      "install": [
+        "S"
+      ],
+      "kind": "wheel"
+    },
+    {
+      "id": "python-37",
+      "name": "httpcore",
+      "version": "1.0.9",
+      "filename": "httpcore-1.0.9-py3-none-any.whl",
+      "url": "https://files.pythonhosted.org/packages/7e/f5/f66802a942d491edb555dd61e3a9961140fd64c90bce1eafd741609d334d/httpcore-1.0.9-py3-none-any.whl",
+      "source": null,
+      "destination": "wheelhouse/httpcore-1.0.9-py3-none-any.whl",
+      "approx_size": "76.9 KiB",
+      "size": 78784,
+      "sha256": "2d400746a40668fc9dec9810239072b40b4484b640a8c38fd654a024c7a1bf55",
+      "install": [
+        "S"
+      ],
+      "kind": "wheel"
+    },
+    {
+      "id": "python-38",
+      "name": "httpx",
+      "version": "0.28.1",
+      "filename": "httpx-0.28.1-py3-none-any.whl",
+      "url": "https://files.pythonhosted.org/packages/2a/39/e50c7c3a983047577ee07d2a9e53faf5a69493943ec3f6a384bdc792deb2/httpx-0.28.1-py3-none-any.whl",
+      "source": null,
+      "destination": "wheelhouse/httpx-0.28.1-py3-none-any.whl",
+      "approx_size": "71.8 KiB",
+      "size": 73517,
+      "sha256": "d909fcccc110f8c7faf814ca82a9a4d816bc5a6dbfea25d6591d6985b8ba59ad",
+      "install": [
+        "S"
+      ],
+      "kind": "wheel"
+    },
+    {
+      "id": "python-39",
+      "name": "huggingface-hub",
+      "version": "1.33.0",
+      "filename": "huggingface_hub-1.33.0-py3-none-any.whl",
+      "url": "https://files.pythonhosted.org/packages/fc/16/963096d224b80909432dc16561a615fd33d2d13beef3ce4c63fa25e40867/huggingface_hub-1.33.0-py3-none-any.whl",
+      "source": null,
+      "destination": "wheelhouse/huggingface_hub-1.33.0-py3-none-any.whl",
+      "approx_size": "826.6 KiB",
+      "size": 846435,
+      "sha256": "04e434b06e100eddbce9a6e817d72693a7884b10a79bd67ab48080d5c07eb899",
+      "install": [
+        "S"
+      ],
+      "kind": "wheel"
+    },
+    {
+      "id": "python-40",
+      "name": "identify",
+      "version": "2.6.20",
+      "filename": "identify-2.6.20-py2.py3-none-any.whl",
+      "url": "https://files.pythonhosted.org/packages/fa/70/fffc9613501877c0a10a1ef73a165e6ded3e53f6e7502227fef56d973933/identify-2.6.20-py2.py3-none-any.whl",
+      "source": null,
+      "destination": "wheelhouse/identify-2.6.20-py2.py3-none-any.whl",
+      "approx_size": "97.2 KiB",
+      "size": 99506,
+      "sha256": "6a16b69b93187244e0548cbfd25b3e4a6f9a7a2ad784625c3bec2b8d27b81aaa",
+      "install": [
+        "S"
+      ],
+      "kind": "wheel"
+    },
+    {
+      "id": "python-41",
+      "name": "idna",
+      "version": "3.20",
+      "filename": "idna-3.20-py3-none-any.whl",
+      "url": "https://files.pythonhosted.org/packages/58/a2/bb081bab032533a855d44de1d56f8e8426114ff1ba5d1f07a438a0a654f8/idna-3.20-py3-none-any.whl",
+      "source": null,
+      "destination": "wheelhouse/idna-3.20-py3-none-any.whl",
+      "approx_size": "68.0 KiB",
+      "size": 69583,
+      "sha256": "ab7ae7122974553370f0bdb919e1a960b2cd1bc1ef0276416d896db81c14582c",
+      "install": [
+        "S",
+        "D"
+      ],
+      "kind": "wheel"
+    },
+    {
+      "id": "python-42",
+      "name": "imagehash",
+      "version": "4.3.2",
+      "filename": "ImageHash-4.3.2-py2.py3-none-any.whl",
+      "url": "https://files.pythonhosted.org/packages/31/2c/5f0903a53a62029875aaa3884c38070cc388248a2c1b9aa935632669e5a7/ImageHash-4.3.2-py2.py3-none-any.whl",
+      "source": null,
+      "destination": "wheelhouse/ImageHash-4.3.2-py2.py3-none-any.whl",
+      "approx_size": "289.7 KiB",
+      "size": 296657,
+      "sha256": "02b0f965f8c77cd813f61d7d39031ea27d4780e7ebcad56c6cd6a709acc06e5f",
+      "install": [
+        "S"
+      ],
+      "kind": "wheel"
+    },
+    {
+      "id": "python-43",
+      "name": "imageio",
+      "version": "2.38.0",
+      "filename": "imageio-2.38.0-py3-none-any.whl",
+      "url": "https://files.pythonhosted.org/packages/ba/4b/87a794e51d150f62a55715c453c9afbf6103fe24afef6db26a929a8480b7/imageio-2.38.0-py3-none-any.whl",
+      "source": null,
+      "destination": "wheelhouse/imageio-2.38.0-py3-none-any.whl",
+      "approx_size": "320.4 KiB",
+      "size": 328055,
+      "sha256": "474ea3a39e36e0e8e02d81d7f10412aaecec7a2825e5fbc4f44cbcd7bb7cebfc",
+      "install": [
+        "S"
+      ],
+      "kind": "wheel"
+    },
+    {
+      "id": "python-44",
+      "name": "iniconfig",
+      "version": "2.3.0",
+      "filename": "iniconfig-2.3.0-py3-none-any.whl",
+      "url": "https://files.pythonhosted.org/packages/cb/b1/3846dd7f199d53cb17f49cba7e651e9ce294d8497c8c150530ed11865bb8/iniconfig-2.3.0-py3-none-any.whl",
+      "source": null,
+      "destination": "wheelhouse/iniconfig-2.3.0-py3-none-any.whl",
+      "approx_size": "7.3 KiB",
+      "size": 7484,
+      "sha256": "f631c04d2c48c52b84d0d0549c99ff3859c98df65b3101406327ecc7d53fbf12",
+      "install": [
+        "S"
+      ],
+      "kind": "wheel"
+    },
+    {
+      "id": "python-45",
+      "name": "jinja2",
+      "version": "3.1.6",
+      "filename": "jinja2-3.1.6-py3-none-any.whl",
+      "url": "https://files.pythonhosted.org/packages/62/a1/3d680cbfd5f4b8f15abc1d571870c5fc3e594bb582bc3b64ea099db13e56/jinja2-3.1.6-py3-none-any.whl",
+      "source": null,
+      "destination": "wheelhouse/jinja2-3.1.6-py3-none-any.whl",
+      "approx_size": "131.7 KiB",
+      "size": 134899,
+      "sha256": "85ece4451f492d0c13c5dd7c13a64681a86afae63a5f347908daf103ce6d2f67",
+      "install": [
+        "S"
+      ],
+      "kind": "wheel"
+    },
+    {
+      "id": "python-46",
+      "name": "kiwisolver",
+      "version": "1.5.1",
+      "filename": "kiwisolver-1.5.1-cp311-cp311-win_amd64.whl",
+      "url": "https://files.pythonhosted.org/packages/bf/9f/6f9e489c188200e6fb3193935501894811e8c97577c8ffe9033589bf3521/kiwisolver-1.5.1-cp311-cp311-win_amd64.whl",
+      "source": null,
+      "destination": "wheelhouse/kiwisolver-1.5.1-cp311-cp311-win_amd64.whl",
+      "approx_size": "69.1 KiB",
+      "size": 70744,
+      "sha256": "1a7587dc335f2c0f5bd577fd0540bd16c66006bdb60f759a1059f025e6c4f071",
+      "install": [
+        "S"
+      ],
+      "kind": "wheel"
+    },
+    {
+      "id": "python-47",
+      "name": "lazy-loader",
+      "version": "0.6",
+      "filename": "lazy_loader-0.6-py3-none-any.whl",
+      "url": "https://files.pythonhosted.org/packages/23/93/4e45e37f26c820216704b36b8e67cc55c490a7abd287a78a26a2c0e21386/lazy_loader-0.6-py3-none-any.whl",
+      "source": null,
+      "destination": "wheelhouse/lazy_loader-0.6-py3-none-any.whl",
+      "approx_size": "8.6 KiB",
+      "size": 8791,
+      "sha256": "77253be3391b06124a0e16105bd663b6c54470af1a9ca8e1cf026f38d58ed056",
+      "install": [
+        "S"
+      ],
+      "kind": "wheel"
+    },
+    {
+      "id": "python-48",
+      "name": "libtorrent",
+      "version": "2.0.11",
+      "filename": "libtorrent-2.0.11-cp311-cp311-win_amd64.whl",
+      "url": "https://files.pythonhosted.org/packages/aa/5b/30713e1a9bf5768cdfcdb6e22187f670cd39a9c3d42cf0e0efcbc8d9545e/libtorrent-2.0.11-cp311-cp311-win_amd64.whl",
+      "source": null,
+      "destination": "wheelhouse/libtorrent-2.0.11-cp311-cp311-win_amd64.whl",
+      "approx_size": "1.9 MiB",
+      "size": 1969476,
+      "sha256": "1c6520d43593da16aaac7dd49e5778be59a4f975e2566eb571779c5527433b24",
+      "install": [
+        "D"
+      ],
+      "kind": "wheel"
+    },
+    {
+      "id": "python-49",
+      "name": "llvmlite",
+      "version": "0.50.0",
+      "filename": "llvmlite-0.50.0-cp311-cp311-win_amd64.whl",
+      "url": "https://files.pythonhosted.org/packages/6b/15/db28c1cb84314bdc416f7dbe7688aa9565d36d76c8244a1c8fbf6adf37bf/llvmlite-0.50.0-cp311-cp311-win_amd64.whl",
+      "source": null,
+      "destination": "wheelhouse/llvmlite-0.50.0-cp311-cp311-win_amd64.whl",
+      "approx_size": "39.9 MiB",
+      "size": 41865266,
+      "sha256": "ffe46ef508df226e54b5fe1f7bf11122e5297bcdbb3902cc5b670a429d56ff47",
+      "install": [
+        "S"
+      ],
+      "kind": "wheel"
+    },
+    {
+      "id": "python-50",
+      "name": "markdown",
+      "version": "3.11",
+      "filename": "markdown-3.11-py3-none-any.whl",
+      "url": "https://files.pythonhosted.org/packages/ec/1e/32971905a7ab47f8b66866ed949fa48b104ba1c4a6fa57794c4f2c4b2cb8/markdown-3.11-py3-none-any.whl",
+      "source": null,
+      "destination": "wheelhouse/markdown-3.11-py3-none-any.whl",
+      "approx_size": "108.7 KiB",
+      "size": 111296,
+      "sha256": "cd6c89e7eb308c8b332ed673215a52d208a43f8bacc030b1419376129408719e",
+      "install": [
+        "S"
+      ],
+      "kind": "wheel"
+    },
+    {
+      "id": "python-51",
+      "name": "markdown-it-py",
+      "version": "4.2.0",
+      "filename": "markdown_it_py-4.2.0-py3-none-any.whl",
+      "url": "https://files.pythonhosted.org/packages/b3/81/4da04ced5a082363ecfa159c010d200ecbd959ae410c10c0264a38cac0f5/markdown_it_py-4.2.0-py3-none-any.whl",
+      "source": null,
+      "destination": "wheelhouse/markdown_it_py-4.2.0-py3-none-any.whl",
+      "approx_size": "89.5 KiB",
+      "size": 91687,
+      "sha256": "9f7ebbcd14fe59494226453aed97c1070d83f8d24b6fc3a3bcf9a38092641c4a",
+      "install": [
+        "S"
+      ],
+      "kind": "wheel"
+    },
+    {
+      "id": "python-52",
+      "name": "markupsafe",
+      "version": "3.0.4",
+      "filename": "markupsafe-3.0.4-cp311-cp311-win_amd64.whl",
+      "url": "https://files.pythonhosted.org/packages/91/89/f2b509f7bf79352e40117824c1070dbeafd4df67031d3fa98165a3134228/markupsafe-3.0.4-cp311-cp311-win_amd64.whl",
+      "source": null,
+      "destination": "wheelhouse/markupsafe-3.0.4-cp311-cp311-win_amd64.whl",
+      "approx_size": "14.0 KiB",
+      "size": 14328,
+      "sha256": "fdb4ca07ab75ffadab4a8b135ad59cdbb3156b99310f3d565370da74a15d6bd3",
+      "install": [
+        "S"
+      ],
+      "kind": "wheel"
+    },
+    {
+      "id": "python-53",
+      "name": "matplotlib",
+      "version": "3.11.2",
+      "filename": "matplotlib-3.11.2-cp311-cp311-win_amd64.whl",
+      "url": "https://files.pythonhosted.org/packages/66/54/91fe3fdfa29100b4668cbf9721577a10acde6e009694618230e4e7a97527/matplotlib-3.11.2-cp311-cp311-win_amd64.whl",
+      "source": null,
+      "destination": "wheelhouse/matplotlib-3.11.2-cp311-cp311-win_amd64.whl",
+      "approx_size": "8.9 MiB",
+      "size": 9329982,
+      "sha256": "a24d5fd36e4f0e742c3851dcd20810e56a95633a342e4bf6cb591c678e8fe61f",
+      "install": [
+        "S"
+      ],
+      "kind": "wheel"
+    },
+    {
+      "id": "python-54",
+      "name": "mdurl",
+      "version": "0.1.2",
+      "filename": "mdurl-0.1.2-py3-none-any.whl",
+      "url": "https://files.pythonhosted.org/packages/b3/38/89ba8ad64ae25be8de66a6d463314cf1eb366222074cfda9ee839c56a4b4/mdurl-0.1.2-py3-none-any.whl",
+      "source": null,
+      "destination": "wheelhouse/mdurl-0.1.2-py3-none-any.whl",
+      "approx_size": "9.7 KiB",
+      "size": 9979,
+      "sha256": "84008a41e51615a49fc9966191ff91509e3c40b939176e643fd50a5c2196b8f8",
+      "install": [
+        "S"
+      ],
+      "kind": "wheel"
+    },
+    {
+      "id": "python-55",
+      "name": "mpmath",
+      "version": "1.3.0",
+      "filename": "mpmath-1.3.0-py3-none-any.whl",
+      "url": "https://files.pythonhosted.org/packages/43/e3/7d92a15f894aa0c9c4b49b8ee9ac9850d6e63b03c9c32c0367a13ae62209/mpmath-1.3.0-py3-none-any.whl",
+      "source": null,
+      "destination": "wheelhouse/mpmath-1.3.0-py3-none-any.whl",
+      "approx_size": "523.6 KiB",
+      "size": 536198,
+      "sha256": "a0b2b9fe80bbcd81a6647ff13108738cfb482d481d826cc0e02f5b35e5c88d2c",
+      "install": [
+        "S"
+      ],
+      "kind": "wheel"
+    },
+    {
+      "id": "python-56",
+      "name": "multidict",
+      "version": "6.9.1",
+      "filename": "multidict-6.9.1-cp311-cp311-win_amd64.whl",
+      "url": "https://files.pythonhosted.org/packages/91/17/c2064aef64efc007bc89a571f843e5772f27946eb9bc018731bf8016e319/multidict-6.9.1-cp311-cp311-win_amd64.whl",
+      "source": null,
+      "destination": "wheelhouse/multidict-6.9.1-cp311-cp311-win_amd64.whl",
+      "approx_size": "57.8 KiB",
+      "size": 59148,
+      "sha256": "5f89dad732280e7a10b74d40b91364f88e13c3f2c08c2ef83a8cd42f7a61af2e",
+      "install": [
+        "S"
+      ],
+      "kind": "wheel"
+    },
+    {
+      "id": "python-57",
+      "name": "multiprocess",
+      "version": "0.70.19",
+      "filename": "multiprocess-0.70.19-py311-none-any.whl",
+      "url": "https://files.pythonhosted.org/packages/86/c2/dec9722dc3474c164a0b6bcd9a7ed7da542c98af8cabce05374abab35edd/multiprocess-0.70.19-py311-none-any.whl",
+      "source": null,
+      "destination": "wheelhouse/multiprocess-0.70.19-py311-none-any.whl",
+      "approx_size": "141.1 KiB",
+      "size": 144457,
+      "sha256": "928851ae7973aea4ce0eaf330bbdafb2e01398a91518d5c8818802845564f45c",
+      "install": [
+        "S"
+      ],
+      "kind": "wheel"
+    },
+    {
+      "id": "python-58",
+      "name": "networkx",
+      "version": "3.6.1",
+      "filename": "networkx-3.6.1-py3-none-any.whl",
+      "url": "https://files.pythonhosted.org/packages/9e/c9/b2622292ea83fbb4ec318f5b9ab867d0a28ab43c5717bb85b0a5f6b3b0a4/networkx-3.6.1-py3-none-any.whl",
+      "source": null,
+      "destination": "wheelhouse/networkx-3.6.1-py3-none-any.whl",
+      "approx_size": "2.0 MiB",
+      "size": 2068504,
+      "sha256": "d47fbf302e7d9cbbb9e2555a0d267983d2aa476bac30e90dfbe5669bd57f3762",
+      "install": [
+        "S"
+      ],
+      "kind": "wheel"
+    },
+    {
+      "id": "python-59",
+      "name": "nodeenv",
+      "version": "1.11.0",
+      "filename": "nodeenv-1.11.0-py2.py3-none-any.whl",
+      "url": "https://files.pythonhosted.org/packages/54/c8/12811c9b48fde162bb72b6f2e78fada9a247a09d7bb5be2050a5d099c77b/nodeenv-1.11.0-py2.py3-none-any.whl",
+      "source": null,
+      "destination": "wheelhouse/nodeenv-1.11.0-py2.py3-none-any.whl",
+      "approx_size": "33.5 KiB",
+      "size": 34277,
+      "sha256": "edaa16e6c14d7cf395d75d4bbd5a26390f4dc06501a33b4e76282b02cc688a25",
+      "install": [
+        "S"
+      ],
+      "kind": "wheel"
+    },
+    {
+      "id": "python-60",
+      "name": "numba",
+      "version": "0.68.0",
+      "filename": "numba-0.68.0-cp311-cp311-win_amd64.whl",
+      "url": "https://files.pythonhosted.org/packages/41/0e/369fc577564e07820d5f8ddddf9648cf3e31415313c323cbd611f7905101/numba-0.68.0-cp311-cp311-win_amd64.whl",
+      "source": null,
+      "destination": "wheelhouse/numba-0.68.0-cp311-cp311-win_amd64.whl",
+      "approx_size": "2.7 MiB",
+      "size": 2830973,
+      "sha256": "d36f7c6a07c27fa175f5a4683083c6a830f7791fbda592a8676ce47a444965f7",
+      "install": [
+        "S"
+      ],
+      "kind": "wheel"
+    },
+    {
+      "id": "python-61",
+      "name": "numpy",
+      "version": "2.4.6",
+      "filename": "numpy-2.4.6-cp311-cp311-win_amd64.whl",
+      "url": "https://files.pythonhosted.org/packages/c5/31/7fc6239c12bce7e931463251cca4426c465e1876ba3cc785402ef4dd8f4e/numpy-2.4.6-cp311-cp311-win_amd64.whl",
+      "source": null,
+      "destination": "wheelhouse/numpy-2.4.6-cp311-cp311-win_amd64.whl",
+      "approx_size": "12.0 MiB",
+      "size": 12608406,
+      "sha256": "1e254a00cdf42b1e4d5b3d68d33af63268d41340d8885df2ab6470f2e1500147",
+      "install": [
+        "S"
+      ],
+      "kind": "wheel"
+    },
+    {
+      "id": "python-62",
+      "name": "openai-clip",
+      "version": "1.0.1",
+      "filename": "openai-clip-1.0.1.tar.gz",
+      "url": "https://files.pythonhosted.org/packages/3f/81/26d701ef9fface424b4ca808a5c5674df645ac46447720a540143d11c41e/openai-clip-1.0.1.tar.gz",
+      "source": null,
+      "destination": "wheelhouse/openai-clip-1.0.1.tar.gz",
+      "approx_size": "1.3 MiB",
+      "size": 1371625,
+      "sha256": "cd40bf2f205c096c49524fcbff484339f793b52afd6e7ffad80a2fe108151721",
+      "install": [
+        "S"
+      ],
+      "kind": "sdist"
+    },
+    {
+      "id": "python-63",
+      "name": "opentelemetry-api",
+      "version": "1.45.1",
+      "filename": "opentelemetry_api-1.45.1-py3-none-any.whl",
+      "url": "https://files.pythonhosted.org/packages/1e/41/f7dcf80b81ee8e71c1a2b59f14208bc723edbd89ed027a73b175abf6348e/opentelemetry_api-1.45.1-py3-none-any.whl",
+      "source": null,
+      "destination": "wheelhouse/opentelemetry_api-1.45.1-py3-none-any.whl",
+      "approx_size": "58.8 KiB",
+      "size": 60256,
+      "sha256": "b31553efa588ae44bc306f863c785c5333a9ecc091248c6ee68b4b6c87fdedfb",
+      "install": [
+        "D"
+      ],
+      "kind": "wheel"
+    },
+    {
+      "id": "python-64",
+      "name": "packaging",
+      "version": "26.3",
+      "filename": "packaging-26.3-py3-none-any.whl",
+      "url": "https://files.pythonhosted.org/packages/63/34/ba1c580383c9eada3711951fef0795c80b829a078d72188184bcab9dd527/packaging-26.3-py3-none-any.whl",
+      "source": null,
+      "destination": "wheelhouse/packaging-26.3-py3-none-any.whl",
+      "approx_size": "126.9 KiB",
+      "size": 129956,
+      "sha256": "d7193f7c8e4e93f444fde0262bf90af30e16fa0ad0ad44cb553c87339b23cd1c",
+      "install": [
+        "S"
+      ],
+      "kind": "wheel"
+    },
+    {
+      "id": "python-65",
+      "name": "pandas",
+      "version": "3.0.6",
+      "filename": "pandas-3.0.6-cp311-cp311-win_amd64.whl",
+      "url": "https://files.pythonhosted.org/packages/d3/dc/d2df02854aec5d47659acfb2be352eecc691845b2f86e99c84f1010a8671/pandas-3.0.6-cp311-cp311-win_amd64.whl",
+      "source": null,
+      "destination": "wheelhouse/pandas-3.0.6-cp311-cp311-win_amd64.whl",
+      "approx_size": "9.4 MiB",
+      "size": 9859246,
+      "sha256": "2e5fa32ff162dfdbc280157d664f44d23049ae414725af9676df339c501d82cd",
+      "install": [
+        "S"
+      ],
+      "kind": "wheel"
+    },
+    {
+      "id": "python-66",
+      "name": "pillow",
+      "version": "12.3.0",
+      "filename": "pillow-12.3.0-cp311-cp311-win_amd64.whl",
+      "url": "https://files.pythonhosted.org/packages/63/c6/4bad1b18d132a50b27e1365e1ab163616f7a5bb56d330f66f9d1d9d4f9d4/pillow-12.3.0-cp311-cp311-win_amd64.whl",
+      "source": null,
+      "destination": "wheelhouse/pillow-12.3.0-cp311-cp311-win_amd64.whl",
+      "approx_size": "6.9 MiB",
+      "size": 7233653,
+      "sha256": "8e95e1385e4998ae9694eeaa4730ba5457ff61185b3a55e2e7bea0880aef452a",
+      "install": [
+        "S"
+      ],
+      "kind": "wheel"
+    },
+    {
+      "id": "python-67",
+      "name": "pip",
+      "version": "26.2.1",
+      "filename": "pip-26.2.1-py3-none-any.whl",
+      "url": "https://files.pythonhosted.org/packages/f3/6e/1736e5b4ae2b778ef2f81c47d797de9f891d4d8acb047a24ca37a60294dd/pip-26.2.1-py3-none-any.whl",
+      "source": null,
+      "destination": "wheelhouse/pip-26.2.1-py3-none-any.whl",
+      "approx_size": "1.7 MiB",
+      "size": 1816632,
+      "sha256": "71138adf1f4ca900cdb7d289c21b7494329f2332b6d85f0e1c42108c0384ed3e",
+      "install": [
+        "S",
+        "D"
+      ],
+      "kind": "wheel"
+    },
+    {
+      "id": "python-68",
+      "name": "platformdirs",
+      "version": "4.12.3",
+      "filename": "platformdirs-4.12.3-py3-none-any.whl",
+      "url": "https://files.pythonhosted.org/packages/c5/9b/6ce1ead737fe496611bda600c263b9a11ae7bd8f41bb13f9bd7e0a2c37a4/platformdirs-4.12.3-py3-none-any.whl",
+      "source": null,
+      "destination": "wheelhouse/platformdirs-4.12.3-py3-none-any.whl",
+      "approx_size": "31.7 KiB",
+      "size": 32493,
+      "sha256": "080f3b39423b5abfca9a23d84c4e9795f54d395cd8459867a8ded44084fcd5f8",
+      "install": [
+        "S"
+      ],
+      "kind": "wheel"
+    },
+    {
+      "id": "python-69",
+      "name": "pluggy",
+      "version": "1.6.0",
+      "filename": "pluggy-1.6.0-py3-none-any.whl",
+      "url": "https://files.pythonhosted.org/packages/54/20/4d324d65cc6d9205fabedc306948156824eb9f0ee1633355a8f7ec5c66bf/pluggy-1.6.0-py3-none-any.whl",
+      "source": null,
+      "destination": "wheelhouse/pluggy-1.6.0-py3-none-any.whl",
+      "approx_size": "20.1 KiB",
+      "size": 20538,
+      "sha256": "e920276dd6813095e9377c0bc5566d94c932c33b27a3e3945d8389c374dd4746",
+      "install": [
+        "S"
+      ],
+      "kind": "wheel"
+    },
+    {
+      "id": "python-70",
+      "name": "pre-commit",
+      "version": "4.6.2",
+      "filename": "pre_commit-4.6.2-py2.py3-none-any.whl",
+      "url": "https://files.pythonhosted.org/packages/45/e2/bbb7129c9e7999a6b8ee9cca3b66486c25c423ab5a75f34071798b74ce94/pre_commit-4.6.2-py2.py3-none-any.whl",
+      "source": null,
+      "destination": "wheelhouse/pre_commit-4.6.2-py2.py3-none-any.whl",
+      "approx_size": "220.9 KiB",
+      "size": 226202,
+      "sha256": "e2dde9a75d3bce11bd3831c26d134df00a2803c1d818be6a0383c3dcda25dc4e",
+      "install": [
+        "S"
+      ],
+      "kind": "wheel"
+    },
+    {
+      "id": "python-71",
+      "name": "propcache",
+      "version": "0.5.4",
+      "filename": "propcache-0.5.4-cp311-cp311-win_amd64.whl",
+      "url": "https://files.pythonhosted.org/packages/0a/8a/3db6a3543d8101263b4c52978b6276a04ead2caff2c5ab880d934f47bd89/propcache-0.5.4-cp311-cp311-win_amd64.whl",
+      "source": null,
+      "destination": "wheelhouse/propcache-0.5.4-cp311-cp311-win_amd64.whl",
+      "approx_size": "45.2 KiB",
+      "size": 46268,
+      "sha256": "e904d4d01f36bd6e197590be1533c44e06058771e0746dd073a8ebb3ef880858",
+      "install": [
+        "S"
+      ],
+      "kind": "wheel"
+    },
+    {
+      "id": "python-72",
+      "name": "protobuf",
+      "version": "7.36.2",
+      "filename": "protobuf-7.36.2-py3-none-any.whl",
+      "url": "https://files.pythonhosted.org/packages/e4/04/d52c7016b04b6c5108f26691f9d33ec82a9b65d041f1a9c771137693d618/protobuf-7.36.2-py3-none-any.whl",
+      "source": null,
+      "destination": "wheelhouse/protobuf-7.36.2-py3-none-any.whl",
+      "approx_size": "175.6 KiB",
+      "size": 179806,
+      "sha256": "bdb3a345d48db958e6ce1f18e508beb0cc981d64f24088427549c866cd039f1e",
+      "install": [
+        "S"
+      ],
+      "kind": "wheel"
+    },
+    {
+      "id": "python-73",
+      "name": "psutil",
+      "version": "7.2.2",
+      "filename": "psutil-7.2.2-cp37-abi3-win_amd64.whl",
+      "url": "https://files.pythonhosted.org/packages/b4/90/e2159492b5426be0c1fef7acba807a03511f97c5f86b3caeda6ad92351a7/psutil-7.2.2-cp37-abi3-win_amd64.whl",
+      "source": null,
+      "destination": "wheelhouse/psutil-7.2.2-cp37-abi3-win_amd64.whl",
+      "approx_size": "134.5 KiB",
+      "size": 137737,
+      "sha256": "eb7e81434c8d223ec4a219b5fc1c47d0417b12be7ea866e24fb5ad6e84b3d988",
+      "install": [
+        "S"
+      ],
+      "kind": "wheel"
+    },
+    {
+      "id": "python-74",
+      "name": "pyarrow",
+      "version": "25.0.1",
+      "filename": "pyarrow-25.0.1-cp311-cp311-win_amd64.whl",
+      "url": "https://files.pythonhosted.org/packages/8e/1c/5236033550633c9b7377b2a53660b2bbb06cb06dc09c4356332d67643ca1/pyarrow-25.0.1-cp311-cp311-win_amd64.whl",
+      "source": null,
+      "destination": "wheelhouse/pyarrow-25.0.1-cp311-cp311-win_amd64.whl",
+      "approx_size": "26.6 MiB",
+      "size": 27857263,
+      "sha256": "62cd0d785b8aa6675ee355f9fc02252a340f4441257c42674937826fd7594325",
+      "install": [
+        "S"
+      ],
+      "kind": "wheel"
+    },
+    {
+      "id": "python-75",
+      "name": "pydantic",
+      "version": "2.14.0",
+      "filename": "pydantic-2.14.0-py3-none-any.whl",
+      "url": "https://files.pythonhosted.org/packages/2d/eb/9146591cc819d040475bf7f2be786710c7f7eb8083693bf859728da2ca9c/pydantic-2.14.0-py3-none-any.whl",
+      "source": null,
+      "destination": "wheelhouse/pydantic-2.14.0-py3-none-any.whl",
+      "approx_size": "475.7 KiB",
+      "size": 487109,
+      "sha256": "15fab1bea6f1dc5003b54fc2ecab230c1fd1dbade2acd4addc52d81e32416d4b",
+      "install": [
+        "D"
+      ],
+      "kind": "wheel"
+    },
+    {
+      "id": "python-76",
+      "name": "pydantic-core",
+      "version": "2.50.0",
+      "filename": "pydantic_core-2.50.0-cp311-cp311-win_amd64.whl",
+      "url": "https://files.pythonhosted.org/packages/c4/1f/89184f13b9ebaf6d8710cd0d1cfb466d7dc829de23468ab471b543dd07eb/pydantic_core-2.50.0-cp311-cp311-win_amd64.whl",
+      "source": null,
+      "destination": "wheelhouse/pydantic_core-2.50.0-cp311-cp311-win_amd64.whl",
+      "approx_size": "2.1 MiB",
+      "size": 2176278,
+      "sha256": "90874428bc6678b26434336c77931c9734ecebedf50132c179205e5a9908761d",
+      "install": [
+        "D"
+      ],
+      "kind": "wheel"
+    },
+    {
+      "id": "python-77",
+      "name": "pygments",
+      "version": "2.21.0",
+      "filename": "pygments-2.21.0-py3-none-any.whl",
+      "url": "https://files.pythonhosted.org/packages/71/46/17f022dd3e953bf20a04a028a21ec746d942f8d2af30fa0f124fa0e6a684/pygments-2.21.0-py3-none-any.whl",
+      "source": null,
+      "destination": "wheelhouse/pygments-2.21.0-py3-none-any.whl",
+      "approx_size": "1.2 MiB",
+      "size": 1250147,
+      "sha256": "2363c69b61c4a97c838da3b130dcd6468f4848992b21a82f2a63ec34377137d9",
+      "install": [
+        "S"
+      ],
+      "kind": "wheel"
+    },
+    {
+      "id": "python-78",
+      "name": "pyiqa",
+      "version": "0.1.16",
+      "filename": "pyiqa-0.1.16-py3-none-any.whl",
+      "url": "https://files.pythonhosted.org/packages/36/2b/6f3ab1fd66bc3f7e64c1cad31d6a9134a5a097657c3345d15080ded811fb/pyiqa-0.1.16-py3-none-any.whl",
+      "source": null,
+      "destination": "wheelhouse/pyiqa-0.1.16-py3-none-any.whl",
+      "approx_size": "7.4 MiB",
+      "size": 7797924,
+      "sha256": "42bbcf1c274a8b53f040a3ec5ec304a15b7725afb5a85b81050e9cc7e6d09ed4",
+      "install": [
+        "S"
+      ],
+      "kind": "wheel"
+    },
+    {
+      "id": "python-79",
+      "name": "pymediainfo",
+      "version": "7.0.1",
+      "filename": "pymediainfo-7.0.1-py3-none-win_amd64.whl",
+      "url": "https://files.pythonhosted.org/packages/e7/26/9d50c2a330541bc36c0ea7ce29eeff5b0c35c2624139660df8bcfa9ae3ce/pymediainfo-7.0.1-py3-none-win_amd64.whl",
+      "source": null,
+      "destination": "wheelhouse/pymediainfo-7.0.1-py3-none-win_amd64.whl",
+      "approx_size": "3.1 MiB",
+      "size": 3271232,
+      "sha256": "13224fa7590e198763b8baf072e704ea81d334e71aa32a469091460e243893c7",
+      "install": [
+        "S"
+      ],
+      "kind": "wheel"
+    },
+    {
+      "id": "python-80",
+      "name": "pyparsing",
+      "version": "3.3.3",
+      "filename": "pyparsing-3.3.3-py3-none-any.whl",
+      "url": "https://files.pythonhosted.org/packages/38/bb/d215ee7c73b61497b28a5503f9f53523f294fcc936762b7caf90e0c1c2b5/pyparsing-3.3.3-py3-none-any.whl",
+      "source": null,
+      "destination": "wheelhouse/pyparsing-3.3.3-py3-none-any.whl",
+      "approx_size": "123.5 KiB",
+      "size": 126420,
+      "sha256": "ece8c00a69cf01b45d0b1dedabb469c90d8caf996d4fda40f147627a122849a4",
+      "install": [
+        "S"
+      ],
+      "kind": "wheel"
+    },
+    {
+      "id": "python-81",
+      "name": "pytest",
+      "version": "9.1.1",
+      "filename": "pytest-9.1.1-py3-none-any.whl",
+      "url": "https://files.pythonhosted.org/packages/24/25/1de2678b631f5a49215c6c96fff41ba892b0a34df68d6d80292b1b48aa7f/pytest-9.1.1-py3-none-any.whl",
+      "source": null,
+      "destination": "wheelhouse/pytest-9.1.1-py3-none-any.whl",
+      "approx_size": "377.5 KiB",
+      "size": 386536,
+      "sha256": "37a86b45efb9a47a61a36449063e8e18d0cab3161329fc099eb21783169c4f0c",
+      "install": [
+        "S"
+      ],
+      "kind": "wheel"
+    },
+    {
+      "id": "python-82",
+      "name": "python-dateutil",
+      "version": "2.9.0.post0",
+      "filename": "python_dateutil-2.9.0.post0-py2.py3-none-any.whl",
+      "url": "https://files.pythonhosted.org/packages/ec/57/56b9bcc3c9c6a792fcbaf139543cee77261f3651ca9da0c93f5c1221264b/python_dateutil-2.9.0.post0-py2.py3-none-any.whl",
+      "source": null,
+      "destination": "wheelhouse/python_dateutil-2.9.0.post0-py2.py3-none-any.whl",
+      "approx_size": "224.5 KiB",
+      "size": 229892,
+      "sha256": "a8b2bc7bffae282281c8140a97d3aa9c14da0b136dfe83f850eea9a5f7470427",
+      "install": [
+        "S"
+      ],
+      "kind": "wheel"
+    },
+    {
+      "id": "python-83",
+      "name": "python-discovery",
+      "version": "1.6.1",
+      "filename": "python_discovery-1.6.1-py3-none-any.whl",
+      "url": "https://files.pythonhosted.org/packages/16/7d/e9ffbadfbf89c93848412d04594135c4ae8c1d37d9e053b9c3ed718fabc4/python_discovery-1.6.1-py3-none-any.whl",
+      "source": null,
+      "destination": "wheelhouse/python_discovery-1.6.1-py3-none-any.whl",
+      "approx_size": "37.8 KiB",
+      "size": 38664,
+      "sha256": "d43fcdef879fe795352bd13ccf8d185ba5a9f86f36cfcd00529f596e737442b3",
+      "install": [
+        "S"
+      ],
+      "kind": "wheel"
+    },
+    {
+      "id": "python-84",
+      "name": "python-multipart",
+      "version": "0.0.32",
+      "filename": "python_multipart-0.0.32-py3-none-any.whl",
+      "url": "https://files.pythonhosted.org/packages/e1/04/e8135ebd1ad02c56ec633277529b2602ff99ff634be76cdba5744cf554fd/python_multipart-0.0.32-py3-none-any.whl",
+      "source": null,
+      "destination": "wheelhouse/python_multipart-0.0.32-py3-none-any.whl",
+      "approx_size": "29.3 KiB",
+      "size": 30042,
+      "sha256": "ff6d3f776f16878c894e52e107296ffc890e913c611b1a4ec6c44e2821fe2e23",
+      "install": [
+        "D"
+      ],
+      "kind": "wheel"
+    },
+    {
+      "id": "python-85",
+      "name": "pytorch-msssim",
+      "version": "1.0.0",
+      "filename": "pytorch_msssim-1.0.0-py3-none-any.whl",
+      "url": "https://files.pythonhosted.org/packages/e2/8c/856047f955acc30179e9255fdc488059ca22f0938519523d53494f7cfee8/pytorch_msssim-1.0.0-py3-none-any.whl",
+      "source": null,
+      "destination": "wheelhouse/pytorch_msssim-1.0.0-py3-none-any.whl",
+      "approx_size": "7.6 KiB",
+      "size": 7744,
+      "sha256": "0b4b7bbf7035fe9dc8084244237aac13b1f104852c45b63a7e9fab4363bede54",
+      "install": [
+        "S"
+      ],
+      "kind": "wheel"
+    },
+    {
+      "id": "python-86",
+      "name": "pywavelets",
+      "version": "1.9.0",
+      "filename": "pywavelets-1.9.0-cp311-cp311-win_amd64.whl",
+      "url": "https://files.pythonhosted.org/packages/fd/33/62dbb4aea86ec9d79b283127c42cc896f4d4ff265a9aeb1337a7836dd550/pywavelets-1.9.0-cp311-cp311-win_amd64.whl",
+      "source": null,
+      "destination": "wheelhouse/pywavelets-1.9.0-cp311-cp311-win_amd64.whl",
+      "approx_size": "4.0 MiB",
+      "size": 4228321,
+      "sha256": "ed10959a17df294ef55948dcc76367d59ec7b6aad67e38dd4e313d2fe3ad47b2",
+      "install": [
+        "S"
+      ],
+      "kind": "wheel"
+    },
+    {
+      "id": "python-87",
+      "name": "pyyaml",
+      "version": "6.0.3",
+      "filename": "pyyaml-6.0.3-cp311-cp311-win_amd64.whl",
+      "url": "https://files.pythonhosted.org/packages/da/e3/ea007450a105ae919a72393cb06f122f288ef60bba2dc64b26e2646fa315/pyyaml-6.0.3-cp311-cp311-win_amd64.whl",
+      "source": null,
+      "destination": "wheelhouse/pyyaml-6.0.3-cp311-cp311-win_amd64.whl",
+      "approx_size": "155.0 KiB",
+      "size": 158763,
+      "sha256": "9f3bfb4965eb874431221a3ff3fdcddc7e74e3b07799e0e84ca4a0f867d449bf",
+      "install": [
+        "S"
+      ],
+      "kind": "wheel"
+    },
+    {
+      "id": "python-88",
+      "name": "regex",
+      "version": "2026.9.29",
+      "filename": "regex-2026.9.29-cp311-cp311-win_amd64.whl",
+      "url": "https://files.pythonhosted.org/packages/4d/4a/aab232183c70fdcf77bcf0c51819da02ec522e393e6a0bf00bcf2142e21f/regex-2026.9.29-cp311-cp311-win_amd64.whl",
+      "source": null,
+      "destination": "wheelhouse/regex-2026.9.29-cp311-cp311-win_amd64.whl",
+      "approx_size": "274.1 KiB",
+      "size": 280641,
+      "sha256": "1043aedf5917caa861bcb25a9c11460049656bdf0017a90a309fa8f255467725",
+      "install": [
+        "S"
+      ],
+      "kind": "wheel"
+    },
+    {
+      "id": "python-89",
+      "name": "requests",
+      "version": "2.34.2",
+      "filename": "requests-2.34.2-py3-none-any.whl",
+      "url": "https://files.pythonhosted.org/packages/a0/f4/c67b0b3f1b9245e8d266f0f112c500d50e5b4e83cb6f3b71b6528104182a/requests-2.34.2-py3-none-any.whl",
+      "source": null,
+      "destination": "wheelhouse/requests-2.34.2-py3-none-any.whl",
+      "approx_size": "71.4 KiB",
+      "size": 73075,
+      "sha256": "2a0d60c172f83ac6ab31e4554906c0f3b3588d37b5cb939b1c061f4907e278e0",
+      "install": [
+        "S"
+      ],
+      "kind": "wheel"
+    },
+    {
+      "id": "python-90",
+      "name": "rich",
+      "version": "15.0.0",
+      "filename": "rich-15.0.0-py3-none-any.whl",
+      "url": "https://files.pythonhosted.org/packages/82/3b/64d4899d73f91ba49a8c18a8ff3f0ea8f1c1d75481760df8c68ef5235bf5/rich-15.0.0-py3-none-any.whl",
+      "source": null,
+      "destination": "wheelhouse/rich-15.0.0-py3-none-any.whl",
+      "approx_size": "303.4 KiB",
+      "size": 310654,
+      "sha256": "33bd4ef74232fb73fe9279a257718407f169c09b78a87ad3d296f548e27de0bb",
+      "install": [
+        "S"
+      ],
+      "kind": "wheel"
+    },
+    {
+      "id": "python-91",
+      "name": "ruff",
+      "version": "0.16.10",
+      "filename": "ruff-0.16.10-py3-none-win_amd64.whl",
+      "url": "https://files.pythonhosted.org/packages/99/29/cfb0df9448d4d4ad48c2de029ada9ebd71baa6da983a6c77ee6c6cd0fe82/ruff-0.16.10-py3-none-win_amd64.whl",
+      "source": null,
+      "destination": "wheelhouse/ruff-0.16.10-py3-none-win_amd64.whl",
+      "approx_size": "10.1 MiB",
+      "size": 10584734,
+      "sha256": "97f2015c92aa97105b0eab19eb5d224884399281cfc5da86a92db4ab5e7fb2ca",
+      "install": [
+        "S"
+      ],
+      "kind": "wheel"
+    },
+    {
+      "id": "python-92",
+      "name": "safetensors",
+      "version": "0.8.0",
+      "filename": "safetensors-0.8.0-cp310-abi3-win_amd64.whl",
+      "url": "https://files.pythonhosted.org/packages/1b/6d/3fba214c1e5e0f69991677ec3bc17023f0421776975e1de0c682dca475e2/safetensors-0.8.0-cp310-abi3-win_amd64.whl",
+      "source": null,
+      "destination": "wheelhouse/safetensors-0.8.0-cp310-abi3-win_amd64.whl",
+      "approx_size": "347.2 KiB",
+      "size": 355540,
+      "sha256": "096ec1a98435df7beb08853bb5aa9081a84f23d0adc67ed1a0a10550f608373f",
+      "install": [
+        "S"
+      ],
+      "kind": "wheel"
+    },
+    {
+      "id": "python-93",
+      "name": "scikit-image",
+      "version": "0.26.0",
+      "filename": "scikit_image-0.26.0-cp311-cp311-win_amd64.whl",
+      "url": "https://files.pythonhosted.org/packages/d3/c6/2eeacf173da041a9e388975f54e5c49df750757fcfc3ee293cdbbae1ea0a/scikit_image-0.26.0-cp311-cp311-win_amd64.whl",
+      "source": null,
+      "destination": "wheelhouse/scikit_image-0.26.0-cp311-cp311-win_amd64.whl",
+      "approx_size": "11.3 MiB",
+      "size": 11878486,
+      "sha256": "9490360c8d3f9a7e85c8de87daf7c0c66507960cf4947bb9610d1751928721c7",
+      "install": [
+        "S"
+      ],
+      "kind": "wheel"
+    },
+    {
+      "id": "python-94",
+      "name": "scipy",
+      "version": "1.17.1",
+      "filename": "scipy-1.17.1-cp311-cp311-win_amd64.whl",
+      "url": "https://files.pythonhosted.org/packages/95/da/0d1df507cf574b3f224ccc3d45244c9a1d732c81dcb26b1e8a766ae271a8/scipy-1.17.1-cp311-cp311-win_amd64.whl",
+      "source": null,
+      "destination": "wheelhouse/scipy-1.17.1-cp311-cp311-win_amd64.whl",
+      "approx_size": "34.9 MiB",
+      "size": 36607512,
+      "sha256": "d30e57c72013c2a4fe441c2fcb8e77b14e152ad48b5464858e07e2ad9fbfceff",
+      "install": [
+        "S"
+      ],
+      "kind": "wheel"
+    },
+    {
+      "id": "python-95",
+      "name": "sentencepiece",
+      "version": "0.2.2",
+      "filename": "sentencepiece-0.2.2-cp311-cp311-win_amd64.whl",
+      "url": "https://files.pythonhosted.org/packages/ab/62/9e2569867e3dcff7ad6d89642a9615b9801b5cd698abe7df3b490361f66e/sentencepiece-0.2.2-cp311-cp311-win_amd64.whl",
+      "source": null,
+      "destination": "wheelhouse/sentencepiece-0.2.2-cp311-cp311-win_amd64.whl",
+      "approx_size": "1.2 MiB",
+      "size": 1246268,
+      "sha256": "70d4ca6f4d06df7f0ccab6fe4f49c8a712c8c8b6847b4f0af9a0e1dbb0e0337e",
+      "install": [
+        "S"
+      ],
+      "kind": "wheel"
+    },
+    {
+      "id": "python-96",
+      "name": "setuptools",
+      "version": "81.0.0",
+      "filename": "setuptools-81.0.0-py3-none-any.whl",
+      "url": "https://files.pythonhosted.org/packages/e1/e3/c164c88b2e5ce7b24d667b9bd83589cf4f3520d97cad01534cd3c4f55fdb/setuptools-81.0.0-py3-none-any.whl",
+      "source": null,
+      "destination": "wheelhouse/setuptools-81.0.0-py3-none-any.whl",
+      "approx_size": "1.0 MiB",
+      "size": 1062021,
+      "sha256": "fdd925d5c5d9f62e4b74b30d6dd7828ce236fd6ed998a08d81de62ce5a6310d6",
+      "install": [
+        "S",
+        "D"
+      ],
+      "kind": "wheel"
+    },
+    {
+      "id": "python-97",
+      "name": "shellingham",
+      "version": "1.5.4",
+      "filename": "shellingham-1.5.4-py2.py3-none-any.whl",
+      "url": "https://files.pythonhosted.org/packages/e0/f9/0595336914c5619e5f28a1fb793285925a8cd4b432c9da0a987836c7f822/shellingham-1.5.4-py2.py3-none-any.whl",
+      "source": null,
+      "destination": "wheelhouse/shellingham-1.5.4-py2.py3-none-any.whl",
+      "approx_size": "9.5 KiB",
+      "size": 9755,
+      "sha256": "7ecfff8f2fd72616f7481040475a65b2bf8af90a56c89140852d1120324e8686",
+      "install": [
+        "S"
+      ],
+      "kind": "wheel"
+    },
+    {
+      "id": "python-98",
+      "name": "six",
+      "version": "1.17.0",
+      "filename": "six-1.17.0-py2.py3-none-any.whl",
+      "url": "https://files.pythonhosted.org/packages/b7/ce/149a00dd41f10bc29e5921b496af8b574d8413afcd5e30dfa0ed46c2cc5e/six-1.17.0-py2.py3-none-any.whl",
+      "source": null,
+      "destination": "wheelhouse/six-1.17.0-py2.py3-none-any.whl",
+      "approx_size": "10.8 KiB",
+      "size": 11050,
+      "sha256": "4721f391ed90541fddacab5acf947aa0d3dc7d27b2e1e8eda2be8970586c3274",
+      "install": [
+        "S"
+      ],
+      "kind": "wheel"
+    },
+    {
+      "id": "python-99",
+      "name": "starlette",
+      "version": "1.7.0",
+      "filename": "starlette-1.7.0-py3-none-any.whl",
+      "url": "https://files.pythonhosted.org/packages/4e/d6/1ec1b290f9e0fb067899b61e1d37a30c923068bad260b216dbe37a7d2967/starlette-1.7.0-py3-none-any.whl",
+      "source": null,
+      "destination": "wheelhouse/starlette-1.7.0-py3-none-any.whl",
+      "approx_size": "77.1 KiB",
+      "size": 78980,
+      "sha256": "67f8e99895493dd2911a03f11314af6ceebeae4e704bb9f43dfc6a9db151c93e",
+      "install": [
+        "D"
+      ],
+      "kind": "wheel"
+    },
+    {
+      "id": "python-100",
+      "name": "sympy",
+      "version": "1.14.0",
+      "filename": "sympy-1.14.0-py3-none-any.whl",
+      "url": "https://files.pythonhosted.org/packages/a2/09/77d55d46fd61b4a135c444fc97158ef34a095e5681d0a6c10b75bf356191/sympy-1.14.0-py3-none-any.whl",
+      "source": null,
+      "destination": "wheelhouse/sympy-1.14.0-py3-none-any.whl",
+      "approx_size": "6.0 MiB",
+      "size": 6299353,
+      "sha256": "e091cc3e99d2141a0ba2847328f5479b05d94a6635cb96148ccb3f34671bd8f5",
+      "install": [
+        "S"
+      ],
+      "kind": "wheel"
+    },
+    {
+      "id": "python-101",
+      "name": "tensorboard",
+      "version": "2.21.0",
+      "filename": "tensorboard-2.21.0-py3-none-any.whl",
+      "url": "https://files.pythonhosted.org/packages/37/4b/cd2eec9642781a8f5b2fb9994e3933a7b259ab18e9d49aeede9b5acf6311/tensorboard-2.21.0-py3-none-any.whl",
+      "source": null,
+      "destination": "wheelhouse/tensorboard-2.21.0-py3-none-any.whl",
+      "approx_size": "5.3 MiB",
+      "size": 5516204,
+      "sha256": "7279316dcb6bd5bc391d623dea841531299cde1887310e8133bc34a996d32255",
+      "install": [
+        "S"
+      ],
+      "kind": "wheel"
+    },
+    {
+      "id": "python-102",
+      "name": "tensorboard-data-server",
+      "version": "0.7.2",
+      "filename": "tensorboard_data_server-0.7.2-py3-none-any.whl",
+      "url": "https://files.pythonhosted.org/packages/7a/13/e503968fefabd4c6b2650af21e110aa8466fe21432cd7c43a84577a89438/tensorboard_data_server-0.7.2-py3-none-any.whl",
+      "source": null,
+      "destination": "wheelhouse/tensorboard_data_server-0.7.2-py3-none-any.whl",
+      "approx_size": "2.3 KiB",
+      "size": 2356,
+      "sha256": "7e0610d205889588983836ec05dc098e80f97b7e7bbff7e994ebb78f578d0ddb",
+      "install": [
+        "S"
+      ],
+      "kind": "wheel"
+    },
+    {
+      "id": "python-103",
+      "name": "tifffile",
+      "version": "2026.3.3",
+      "filename": "tifffile-2026.3.3-py3-none-any.whl",
+      "url": "https://files.pythonhosted.org/packages/1a/e4/e804505f87627cd8cdae9c010c47c4485fd8c1ce31a7dd0ab7fcc4707377/tifffile-2026.3.3-py3-none-any.whl",
+      "source": null,
+      "destination": "wheelhouse/tifffile-2026.3.3-py3-none-any.whl",
+      "approx_size": "238.2 KiB",
+      "size": 243960,
+      "sha256": "e8be15c94273113d31ecb7aa3a39822189dd11c4967e3cc88c178f1ad2fd1170",
+      "install": [
+        "S"
+      ],
+      "kind": "wheel"
+    },
+    {
+      "id": "python-104",
+      "name": "timm",
+      "version": "1.0.30",
+      "filename": "timm-1.0.30-py3-none-any.whl",
+      "url": "https://files.pythonhosted.org/packages/f5/85/b897716d0fa016af23b11e6526f5ef76d2013e8bc36b9c7ce15d9200e456/timm-1.0.30-py3-none-any.whl",
+      "source": null,
+      "destination": "wheelhouse/timm-1.0.30-py3-none-any.whl",
+      "approx_size": "2.5 MiB",
+      "size": 2668917,
+      "sha256": "c8e27adf6801a2fdfb570dbbdd171f2f084756eefc673df8cfaab06bd14864f3",
+      "install": [
+        "S"
+      ],
+      "kind": "wheel"
+    },
+    {
+      "id": "python-105",
+      "name": "tokenizers",
+      "version": "0.23.2",
+      "filename": "tokenizers-0.23.2-cp310-abi3-win_amd64.whl",
+      "url": "https://files.pythonhosted.org/packages/db/f7/0a69ac6b82dbccf3f71add938a161c497952749294b8dd6dfe03a819dc40/tokenizers-0.23.2-cp310-abi3-win_amd64.whl",
+      "source": null,
+      "destination": "wheelhouse/tokenizers-0.23.2-cp310-abi3-win_amd64.whl",
+      "approx_size": "2.7 MiB",
+      "size": 2863236,
+      "sha256": "2e96f5699d5249c9c64aa8412e044f727aae3a4098cf830f9901ec1afc361cde",
+      "install": [
+        "S"
+      ],
+      "kind": "wheel"
+    },
+    {
+      "id": "python-106",
+      "name": "torch",
+      "version": "2.11.0+cu126",
+      "filename": "torch-2.11.0+cu126-cp311-cp311-win_amd64.whl",
+      "url": "https://download-r2.pytorch.org/whl/cu126/torch-2.11.0%2Bcu126-cp311-cp311-win_amd64.whl",
+      "source": null,
+      "destination": "wheelhouse/torch-2.11.0+cu126-cp311-cp311-win_amd64.whl",
+      "approx_size": "2476.1 MiB",
+      "size": 2596413186,
+      "sha256": "ce9aeead7950ae8eb48891568f9314a9a4130996b55e797c75e0c0d2846714ae",
+      "install": [
+        "S"
+      ],
+      "kind": "wheel"
+    },
+    {
+      "id": "python-107",
+      "name": "torchvision",
+      "version": "0.26.0+cu126",
+      "filename": "torchvision-0.26.0+cu126-cp311-cp311-win_amd64.whl",
+      "url": "https://download-r2.pytorch.org/whl/cu126/torchvision-0.26.0%2Bcu126-cp311-cp311-win_amd64.whl",
+      "source": null,
+      "destination": "wheelhouse/torchvision-0.26.0+cu126-cp311-cp311-win_amd64.whl",
+      "approx_size": "8.1 MiB",
+      "size": 8474493,
+      "sha256": "67eb5dab7ae058e4a7ce44c682db8dbf28a9b381a658c7f778f08029d37574d4",
+      "install": [
+        "S"
+      ],
+      "kind": "wheel"
+    },
+    {
+      "id": "python-108",
+      "name": "tqdm",
+      "version": "4.70.1",
+      "filename": "tqdm-4.70.1-py3-none-any.whl",
+      "url": "https://files.pythonhosted.org/packages/a7/03/921a3d3c75785aca9ebfbfcabfbc3a1be12e2ab5265deb026d55a5a3f83e/tqdm-4.70.1-py3-none-any.whl",
+      "source": null,
+      "destination": "wheelhouse/tqdm-4.70.1-py3-none-any.whl",
+      "approx_size": "78.3 KiB",
+      "size": 80199,
+      "sha256": "c293e525e6fef9c20e8728fd4612df02a0aa31bb5fe91ecd93e123b1b7bffa73",
+      "install": [
+        "S"
+      ],
+      "kind": "wheel"
+    },
+    {
+      "id": "python-109",
+      "name": "transformers",
+      "version": "5.18.0",
+      "filename": "transformers-5.18.0-py3-none-any.whl",
+      "url": "https://files.pythonhosted.org/packages/2d/3b/f84d7d12886147c5267216ed6c57d1163e68d24a89b2ad29d835a7089463/transformers-5.18.0-py3-none-any.whl",
+      "source": null,
+      "destination": "wheelhouse/transformers-5.18.0-py3-none-any.whl",
+      "approx_size": "12.0 MiB",
+      "size": 12579646,
+      "sha256": "d79e5a515a572ee3deb33eb0d578be47d91e70c75d54cf21bf6eede6edef14a9",
+      "install": [
+        "S"
+      ],
+      "kind": "wheel"
+    },
+    {
+      "id": "python-110",
+      "name": "typer",
+      "version": "0.27.2",
+      "filename": "typer-0.27.2-py3-none-any.whl",
+      "url": "https://files.pythonhosted.org/packages/dc/bf/205d0004930ede8f542fb58f601526fccf4ae7626075ca1e6c4de5d3d652/typer-0.27.2-py3-none-any.whl",
+      "source": null,
+      "destination": "wheelhouse/typer-0.27.2-py3-none-any.whl",
+      "approx_size": "120.2 KiB",
+      "size": 123130,
+      "sha256": "b3a5fc4342d5fc8fda8fc3010b1cf117e9249aab7fae800c2eff62fd3842d97d",
+      "install": [
+        "S"
+      ],
+      "kind": "wheel"
+    },
+    {
+      "id": "python-111",
+      "name": "typing-extensions",
+      "version": "4.16.0",
+      "filename": "typing_extensions-4.16.0-py3-none-any.whl",
+      "url": "https://files.pythonhosted.org/packages/49/d3/b8441a820a491ddfc024b0b0cf0393375b75ea13866d9c66727e54c2fc80/typing_extensions-4.16.0-py3-none-any.whl",
+      "source": null,
+      "destination": "wheelhouse/typing_extensions-4.16.0-py3-none-any.whl",
+      "approx_size": "44.5 KiB",
+      "size": 45571,
+      "sha256": "481caa481374e813c1b176ada14e97f1f67a4539ce9cfeb3f350d78d6370c2e8",
+      "install": [
+        "S",
+        "D"
+      ],
+      "kind": "wheel"
+    },
+    {
+      "id": "python-112",
+      "name": "typing-inspection",
+      "version": "0.4.4",
+      "filename": "typing_inspection-0.4.4-py3-none-any.whl",
+      "url": "https://files.pythonhosted.org/packages/67/81/4add07e5172b7ac40d8ed5ff580409a7801a4fe26d529bdd915401dabfbe/typing_inspection-0.4.4-py3-none-any.whl",
+      "source": null,
+      "destination": "wheelhouse/typing_inspection-0.4.4-py3-none-any.whl",
+      "approx_size": "14.4 KiB",
+      "size": 14750,
+      "sha256": "65b8397ba37ccbce054456aaccddfc91e6e3083c92824df348d96ca832f3f147",
+      "install": [
+        "D"
+      ],
+      "kind": "wheel"
+    },
+    {
+      "id": "python-113",
+      "name": "tzdata",
+      "version": "2026.5",
+      "filename": "tzdata-2026.5-py2.py3-none-any.whl",
+      "url": "https://files.pythonhosted.org/packages/94/21/1e5995a1c920cce14e4bffae20c665ec10e7ed03ab25e006cd741092b718/tzdata-2026.5-py2.py3-none-any.whl",
+      "source": null,
+      "destination": "wheelhouse/tzdata-2026.5-py2.py3-none-any.whl",
+      "approx_size": "339.8 KiB",
+      "size": 347996,
+      "sha256": "b683bd1b6659ddcd810ff02ad09ba821d4bf1065072805063eb35c49617905ac",
+      "install": [
+        "S"
+      ],
+      "kind": "wheel"
+    },
+    {
+      "id": "python-114",
+      "name": "urllib3",
+      "version": "2.8.0",
+      "filename": "urllib3-2.8.0-py3-none-any.whl",
+      "url": "https://files.pythonhosted.org/packages/92/9d/c4e665119135114480843e7ab388fa94d8480650450e6f8e26b70d323a4c/urllib3-2.8.0-py3-none-any.whl",
+      "source": null,
+      "destination": "wheelhouse/urllib3-2.8.0-py3-none-any.whl",
+      "approx_size": "132.5 KiB",
+      "size": 135717,
+      "sha256": "0cf3cae568d36aa9576b28dfb35f11328f1cb974ca7647d9475ebb86c75ac6e3",
+      "install": [
+        "S"
+      ],
+      "kind": "wheel"
+    },
+    {
+      "id": "python-115",
+      "name": "uvicorn",
+      "version": "0.54.0",
+      "filename": "uvicorn-0.54.0-py3-none-any.whl",
+      "url": "https://files.pythonhosted.org/packages/38/0c/b54a4fdd7f90a3af8b02ebc9ce6712c2c208b7926a2f7bad95c33ebbe943/uvicorn-0.54.0-py3-none-any.whl",
+      "source": null,
+      "destination": "wheelhouse/uvicorn-0.54.0-py3-none-any.whl",
+      "approx_size": "85.4 KiB",
+      "size": 87427,
+      "sha256": "505bdb0f318731d45f1f712071fc781a8981f6847a31c902c9f5e652d4f67faf",
+      "install": [
+        "D"
+      ],
+      "kind": "wheel"
+    },
+    {
+      "id": "python-116",
+      "name": "virtualenv",
+      "version": "21.14.5",
+      "filename": "virtualenv-21.14.5-py3-none-any.whl",
+      "url": "https://files.pythonhosted.org/packages/df/93/084f10ebbecdedf7902ed68fbecc903f0e9c5742155bfffb05eccbc071da/virtualenv-21.14.5-py3-none-any.whl",
+      "source": null,
+      "destination": "wheelhouse/virtualenv-21.14.5-py3-none-any.whl",
+      "approx_size": "5.2 MiB",
+      "size": 5487482,
+      "sha256": "b0651e0174982bba17cc6f0aaa2ef496730cb85a3f35eb5d1119d1c904f7d1da",
+      "install": [
+        "S"
+      ],
+      "kind": "wheel"
+    },
+    {
+      "id": "python-117",
+      "name": "wcwidth",
+      "version": "0.9.2",
+      "filename": "wcwidth-0.9.2-py3-none-any.whl",
+      "url": "https://files.pythonhosted.org/packages/9c/b4/0bfa065af506540d9d558e3e5548cff00bc1f9b24e6e2a8512498e8628de/wcwidth-0.9.2-py3-none-any.whl",
+      "source": null,
+      "destination": "wheelhouse/wcwidth-0.9.2-py3-none-any.whl",
+      "approx_size": "294.6 KiB",
+      "size": 301667,
+      "sha256": "89ca642c5bf0101157a09366be69fad0379db1f700ae39a920e103234573670e",
+      "install": [
+        "S"
+      ],
+      "kind": "wheel"
+    },
+    {
+      "id": "python-118",
+      "name": "werkzeug",
+      "version": "3.1.9",
+      "filename": "werkzeug-3.1.9-py3-none-any.whl",
+      "url": "https://files.pythonhosted.org/packages/a1/38/df03f564f43cec2684823f3cccae1a652ee7face1cbaa76fb223096e64d7/werkzeug-3.1.9-py3-none-any.whl",
+      "source": null,
+      "destination": "wheelhouse/werkzeug-3.1.9-py3-none-any.whl",
+      "approx_size": "223.3 KiB",
+      "size": 228700,
+      "sha256": "6392e50c78460ba618e5b21f08a71f59c99ce99cdc6cf6e3dd7e6ccca8754fab",
+      "install": [
+        "S"
+      ],
+      "kind": "wheel"
+    },
+    {
+      "id": "python-119",
+      "name": "wheel",
+      "version": "0.48.0",
+      "filename": "wheel-0.48.0-py3-none-any.whl",
+      "url": "https://files.pythonhosted.org/packages/2e/29/69cfbb602cd91690c55d38ba9fe53e6a7e76a6fa647bf38f19c138d25449/wheel-0.48.0-py3-none-any.whl",
+      "source": null,
+      "destination": "wheelhouse/wheel-0.48.0-py3-none-any.whl",
+      "approx_size": "32.5 KiB",
+      "size": 33320,
+      "sha256": "3217dcc807155e45db462d7ef2431f5ddda0d7273b700d05a67b271ceb1287ab",
+      "install": [
+        "S"
+      ],
+      "kind": "wheel"
+    },
+    {
+      "id": "python-120",
+      "name": "xxhash",
+      "version": "4.0.1",
+      "filename": "xxhash-4.0.1-cp311-cp311-win_amd64.whl",
+      "url": "https://files.pythonhosted.org/packages/d9/58/60d2170e8cda0891aab25dcaa74797b420c3c6cde8a5bc8372f17b30c0cf/xxhash-4.0.1-cp311-cp311-win_amd64.whl",
+      "source": null,
+      "destination": "wheelhouse/xxhash-4.0.1-cp311-cp311-win_amd64.whl",
+      "approx_size": "36.1 KiB",
+      "size": 36992,
+      "sha256": "ac0f291ab6485bd71f33941f9b92771318332a05d505460b41e893a549caadc0",
+      "install": [
+        "S"
+      ],
+      "kind": "wheel"
+    },
+    {
+      "id": "python-121",
+      "name": "yapf",
+      "version": "0.43.0",
+      "filename": "yapf-0.43.0-py3-none-any.whl",
+      "url": "https://files.pythonhosted.org/packages/37/81/6acd6601f61e31cfb8729d3da6d5df966f80f374b78eff83760714487338/yapf-0.43.0-py3-none-any.whl",
+      "source": null,
+      "destination": "wheelhouse/yapf-0.43.0-py3-none-any.whl",
+      "approx_size": "250.2 KiB",
+      "size": 256158,
+      "sha256": "224faffbc39c428cb095818cf6ef5511fdab6f7430a10783fdfb292ccf2852ca",
+      "install": [
+        "S"
+      ],
+      "kind": "wheel"
+    },
+    {
+      "id": "python-122",
+      "name": "yarl",
+      "version": "1.25.1",
+      "filename": "yarl-1.25.1-cp311-cp311-win_amd64.whl",
+      "url": "https://files.pythonhosted.org/packages/aa/9d/8cdceec66a9b940700cb45931741403f045b162afd79bcb93c41cadd0972/yarl-1.25.1-cp311-cp311-win_amd64.whl",
+      "source": null,
+      "destination": "wheelhouse/yarl-1.25.1-cp311-cp311-win_amd64.whl",
+      "approx_size": "100.5 KiB",
+      "size": 102894,
+      "sha256": "d7306dee25b8a0e737363f347362b875094b4dc4e367311470656ae420fdbf8e",
+      "install": [
+        "S"
+      ],
+      "kind": "wheel"
+    },
+    {
+      "id": "local-python",
+      "name": "cpython",
+      "version": "3.11.9",
+      "filename": "python-3.11.9-amd64.exe",
+      "url": null,
+      "source": "D:\\backups\\Video Comparizer\\build-payload\\python-3.11.9-amd64.exe",
+      "destination": "python-3.11.9-amd64.exe",
+      "size": 26216840,
+      "sha256": "5ee42c4eee1e6b4464bb23722f90b45303f79442df63083f05322f1785f5fdde",
+      "install": [],
+      "kind": "local",
+      "signature": {
+        "kind": "embedded-authenticode-table",
+        "sha256": "3c2aa0adf382d8b142fe7558c23e5eeb180d2cf51ca3435ea858026f8f834560",
+        "size": 12056,
+        "trust_verification": "not-performed-offline"
+      }
+    },
+    {
+      "id": "local-opencv",
+      "name": "opencv-cuda",
+      "version": "4.10.0+cu126.sm86",
+      "filename": "opencv_cuda-4.10.0+cu126.sm86-cp311-cp311-win_amd64.whl",
+      "url": null,
+      "source": "D:\\backups\\Video Comparizer\\wheelhouse\\opencv_cuda-4.10.0+cu126.sm86-cp311-cp311-win_amd64.whl",
+      "destination": "wheelhouse/opencv_cuda-4.10.0+cu126.sm86-cp311-cp311-win_amd64.whl",
+      "size": 100405260,
+      "sha256": "5d8aad700b181bf43aae05747b1657a9775a151f53e39e2558ed429997efca68",
+      "install": [
+        "S"
+      ],
+      "kind": "wheel",
+      "signature": null
+    },
+    {
+      "id": "local-brisque-model",
+      "name": "brisque-model",
+      "version": "opencv-contrib-4.10.0",
+      "filename": "brisque_model_live.yml",
+      "url": null,
+      "source": "D:\\VideoComparatorPro\\models\\brisque_model_live.yml",
+      "destination": "models/brisque_model_live.yml",
+      "size": 567815,
+      "sha256": "4c44c7eec9e5139830c0bb0e4a044c9cd351ba5bbc9e3798beca3243e2782ff4",
+      "install": [],
+      "kind": "local",
+      "signature": null
+    },
+    {
+      "id": "local-brisque-range",
+      "name": "brisque-range",
+      "version": "opencv-contrib-4.10.0",
+      "filename": "brisque_range_live.yml",
+      "url": null,
+      "source": "D:\\VideoComparatorPro\\models\\brisque_range_live.yml",
+      "destination": "models/brisque_range_live.yml",
+      "size": 1356,
+      "sha256": "a18427f4f7ad087524bd0d63389649a3899b51ca6d44a4d5f8d8171f1f914a9c",
+      "install": [],
+      "kind": "local",
+      "signature": null
+    },
+    {
+      "id": "local-nima",
+      "name": "nima",
+      "version": "b0c77c00c789565be8e6af96c1641bbad716c1592bff1cdc749c6006b95bd34e",
+      "filename": "NIMA_InceptionV2_ava-b0c77c00.pth",
+      "url": null,
+      "source": "C:\\Users\\naman\\.cache\\torch\\hub\\pyiqa\\NIMA_InceptionV2_ava-b0c77c00.pth",
+      "destination": "models/torch/hub/pyiqa/NIMA_InceptionV2_ava-b0c77c00.pth",
+      "size": 218027161,
+      "sha256": "b0c77c00c789565be8e6af96c1641bbad716c1592bff1cdc749c6006b95bd34e",
+      "install": [],
+      "kind": "local",
+      "signature": null
+    },
+    {
+      "id": "local-timm-blob",
+      "name": "timm-inception-resnet-v2",
+      "version": "836b07d7d599da247de92f148c7a07fda18afced",
+      "filename": "dbea26b13a5fc8351919fed6a94222c0577ce324b2765fd081a798f837ca9d72",
+      "url": null,
+      "source": "C:\\Users\\naman\\.cache\\huggingface\\hub\\models--timm--inception_resnet_v2.tf_in1k\\blobs\\dbea26b13a5fc8351919fed6a94222c0577ce324b2765fd081a798f837ca9d72",
+      "destination": "models/huggingface/hub/models--timm--inception_resnet_v2.tf_in1k/blobs/dbea26b13a5fc8351919fed6a94222c0577ce324b2765fd081a798f837ca9d72",
+      "size": 223748230,
+      "sha256": "dbea26b13a5fc8351919fed6a94222c0577ce324b2765fd081a798f837ca9d72",
+      "install": [],
+      "kind": "local",
+      "signature": null
+    },
+    {
+      "id": "local-timm-snapshot",
+      "name": "timm-inception-resnet-v2",
+      "version": "836b07d7d599da247de92f148c7a07fda18afced",
+      "filename": "model.safetensors",
+      "url": null,
+      "source": "C:\\Users\\naman\\.cache\\huggingface\\hub\\models--timm--inception_resnet_v2.tf_in1k\\blobs\\dbea26b13a5fc8351919fed6a94222c0577ce324b2765fd081a798f837ca9d72",
+      "destination": "models/huggingface/hub/models--timm--inception_resnet_v2.tf_in1k/snapshots/836b07d7d599da247de92f148c7a07fda18afced/model.safetensors",
+      "size": 223748230,
+      "sha256": "dbea26b13a5fc8351919fed6a94222c0577ce324b2765fd081a798f837ca9d72",
+      "install": [],
+      "kind": "local",
+      "signature": null
+    },
+    {
+      "id": "local-timm-ref",
+      "name": "timm-inception-resnet-v2",
+      "version": "836b07d7d599da247de92f148c7a07fda18afced",
+      "filename": "main",
+      "url": null,
+      "source": "C:\\Users\\naman\\.cache\\huggingface\\hub\\models--timm--inception_resnet_v2.tf_in1k\\refs\\main",
+      "destination": "models/huggingface/hub/models--timm--inception_resnet_v2.tf_in1k/refs/main",
+      "size": 40,
+      "sha256": "57c705c28bf1ad783165da499c352d6de5384a5d087b8ac232086e924d54d24c",
+      "install": [],
+      "kind": "local",
+      "signature": null
+    },
+    {
+      "id": "local-clip",
+      "name": "clip-vit-b-32",
+      "version": "40d365715913c9da98579312b702a82c18be219cc2a73407c4526f58eba950af",
+      "filename": "ViT-B-32.pt",
+      "url": null,
+      "source": "C:\\Users\\naman\\.cache\\clip\\ViT-B-32.pt",
+      "destination": "models/clip/ViT-B-32.pt",
+      "size": 353976522,
+      "sha256": "40d365715913c9da98579312b702a82c18be219cc2a73407c4526f58eba950af",
+      "install": [],
+      "kind": "local",
+      "signature": null
+    },
+    {
+      "id": "local-ffmpeg-avcodec-62.dll",
+      "name": "ffmpeg-build",
+      "version": "N-120361-g829680f96a-20250723",
+      "filename": "avcodec-62.dll",
+      "url": null,
+      "source": "C:\\ffmpeg-master-latest-win64-gpl-shared\\bin\\avcodec-62.dll",
+      "destination": "tools/ffmpeg/bin/avcodec-62.dll",
+      "size": 102440448,
+      "sha256": "d8036b65e4c77271a51ae9745fd5c21e3c93ca916e1d5b5dc76c9fcc3724cec6",
+      "install": [],
+      "kind": "local",
+      "signature": null
+    },
+    {
+      "id": "local-ffmpeg-avdevice-62.dll",
+      "name": "ffmpeg-build",
+      "version": "N-120361-g829680f96a-20250723",
+      "filename": "avdevice-62.dll",
+      "url": null,
+      "source": "C:\\ffmpeg-master-latest-win64-gpl-shared\\bin\\avdevice-62.dll",
+      "destination": "tools/ffmpeg/bin/avdevice-62.dll",
+      "size": 3118080,
+      "sha256": "085aad40b19d9519e61fad7294047773264db8b861d60cd702bdfafaa359e3ab",
+      "install": [],
+      "kind": "local",
+      "signature": null
+    },
+    {
+      "id": "local-ffmpeg-avfilter-11.dll",
+      "name": "ffmpeg-build",
+      "version": "N-120361-g829680f96a-20250723",
+      "filename": "avfilter-11.dll",
+      "url": null,
+      "source": "C:\\ffmpeg-master-latest-win64-gpl-shared\\bin\\avfilter-11.dll",
+      "destination": "tools/ffmpeg/bin/avfilter-11.dll",
+      "size": 29306880,
+      "sha256": "07b5a8b5dc6312d853bb0a36d5c39ffe9f849f1b8f45bc405ba80dfeb8255593",
+      "install": [],
+      "kind": "local",
+      "signature": null
+    },
+    {
+      "id": "local-ffmpeg-avformat-62.dll",
+      "name": "ffmpeg-build",
+      "version": "N-120361-g829680f96a-20250723",
+      "filename": "avformat-62.dll",
+      "url": null,
+      "source": "C:\\ffmpeg-master-latest-win64-gpl-shared\\bin\\avformat-62.dll",
+      "destination": "tools/ffmpeg/bin/avformat-62.dll",
+      "size": 21351936,
+      "sha256": "c52685ef13a2aae3177824d8d6b0ed278bf892024f8e7b801c9312767201f469",
+      "install": [],
+      "kind": "local",
+      "signature": null
+    },
+    {
+      "id": "local-ffmpeg-avutil-60.dll",
+      "name": "ffmpeg-build",
+      "version": "N-120361-g829680f96a-20250723",
+      "filename": "avutil-60.dll",
+      "url": null,
+      "source": "C:\\ffmpeg-master-latest-win64-gpl-shared\\bin\\avutil-60.dll",
+      "destination": "tools/ffmpeg/bin/avutil-60.dll",
+      "size": 2886144,
+      "sha256": "f1799b846ca54578488ecb24547f5251a173a053b8d7d63b48d66f38dfe97238",
+      "install": [],
+      "kind": "local",
+      "signature": null
+    },
+    {
+      "id": "local-ffmpeg-ffmpeg.exe",
+      "name": "ffmpeg-build",
+      "version": "N-120361-g829680f96a-20250723",
+      "filename": "ffmpeg.exe",
+      "url": null,
+      "source": "C:\\ffmpeg-master-latest-win64-gpl-shared\\bin\\ffmpeg.exe",
+      "destination": "tools/ffmpeg/bin/ffmpeg.exe",
+      "size": 525312,
+      "sha256": "6d6a365edd0215ca0f155f4bf9f72e32e48f07dd2deb27dbb153addc3a2aa5aa",
+      "install": [],
+      "kind": "local",
+      "signature": null
+    },
+    {
+      "id": "local-ffmpeg-ffplay.exe",
+      "name": "ffmpeg-build",
+      "version": "N-120361-g829680f96a-20250723",
+      "filename": "ffplay.exe",
+      "url": null,
+      "source": "C:\\ffmpeg-master-latest-win64-gpl-shared\\bin\\ffplay.exe",
+      "destination": "tools/ffmpeg/bin/ffplay.exe",
+      "size": 12975104,
+      "sha256": "a05ee84f84a959432aca199e6dd5cced228d3ef5bc5648acbdd13bfabb52b0d1",
+      "install": [],
+      "kind": "local",
+      "signature": null
+    },
+    {
+      "id": "local-ffmpeg-ffprobe.exe",
+      "name": "ffmpeg-build",
+      "version": "N-120361-g829680f96a-20250723",
+      "filename": "ffprobe.exe",
+      "url": null,
+      "source": "C:\\ffmpeg-master-latest-win64-gpl-shared\\bin\\ffprobe.exe",
+      "destination": "tools/ffmpeg/bin/ffprobe.exe",
+      "size": 225280,
+      "sha256": "4dca60d6cfbc03af94ce268939b663e721bc8972d0fb881ef175199e94e1ba22",
+      "install": [],
+      "kind": "local",
+      "signature": null
+    },
+    {
+      "id": "local-ffmpeg-swresample-6.dll",
+      "name": "ffmpeg-build",
+      "version": "N-120361-g829680f96a-20250723",
+      "filename": "swresample-6.dll",
+      "url": null,
+      "source": "C:\\ffmpeg-master-latest-win64-gpl-shared\\bin\\swresample-6.dll",
+      "destination": "tools/ffmpeg/bin/swresample-6.dll",
+      "size": 668672,
+      "sha256": "375dd57c1cc5f3d051c66175b827e0b663811adfdd72d147baeb9cae2c3d6f2a",
+      "install": [],
+      "kind": "local",
+      "signature": null
+    },
+    {
+      "id": "local-ffmpeg-swscale-9.dll",
+      "name": "ffmpeg-build",
+      "version": "N-120361-g829680f96a-20250723",
+      "filename": "swscale-9.dll",
+      "url": null,
+      "source": "C:\\ffmpeg-master-latest-win64-gpl-shared\\bin\\swscale-9.dll",
+      "destination": "tools/ffmpeg/bin/swscale-9.dll",
+      "size": 832000,
+      "sha256": "1ff151a9accbf059fc404da47d89accad21c41dd58bd530518d0508f20a54fec",
+      "install": [],
+      "kind": "local",
+      "signature": null
+    },
+    {
+      "id": "local-ffmpeg-license",
+      "name": "ffmpeg-license",
+      "version": "N-120361-g829680f96a-20250723",
+      "filename": "LICENSE.txt",
+      "url": null,
+      "source": "C:\\ffmpeg-master-latest-win64-gpl-shared\\LICENSE.txt",
+      "destination": "tools/ffmpeg/LICENSE.txt",
+      "size": 35147,
+      "sha256": "8ceb4b9ee5adedde47b31e975c1d90c73ad27b6b165a1dcd80c7c545eb65b903",
+      "install": [],
+      "kind": "local",
+      "signature": null
+    },
+    {
+      "id": "local-dovi",
+      "name": "dovi-tool",
+      "version": "2.3.1",
+      "filename": "dovi_tool.exe",
+      "url": null,
+      "source": "C:\\dovi_tool\\dovi_tool.exe",
+      "destination": "tools/dovi_tool.exe",
+      "size": 4919296,
+      "sha256": "b8f4c53f92c97952f5f51cf59e9e609de2642ae8266c9ef8f7b4fb1b404570d9",
+      "install": [],
+      "kind": "local",
+      "signature": null
+    },
+    {
+      "id": "local-mediainfo-MediaInfo.exe",
+      "name": "mediainfo-cli",
+      "version": "25.10",
+      "filename": "MediaInfo.exe",
+      "url": null,
+      "source": "C:\\Program Files\\MediaInfoCLI\\MediaInfo.exe",
+      "destination": "tools/mediainfo/MediaInfo.exe",
+      "size": 9169216,
+      "sha256": "14444c927b941db848bc83b7e9911abd775d6c8f801f5d720e467bebfbe3fb28",
+      "install": [],
+      "kind": "local",
+      "signature": {
+        "kind": "embedded-authenticode-table",
+        "sha256": "3315207476ee850644137ffd448a36fce90c4599c8a60b6f6768dfed5bdfff1a",
+        "size": 10560,
+        "trust_verification": "not-performed-offline"
+      }
+    },
+    {
+      "id": "local-mediainfo-LIBCURL.DLL",
+      "name": "mediainfo-cli",
+      "version": "25.10",
+      "filename": "LIBCURL.DLL",
+      "url": null,
+      "source": "C:\\Program Files\\MediaInfoCLI\\LIBCURL.DLL",
+      "destination": "tools/mediainfo/LIBCURL.DLL",
+      "size": 817664,
+      "sha256": "22b972f008ab8bb5bc225889a8be60683b2bf7546b8e0d699b5b4186bdbb7cc1",
+      "install": [],
+      "kind": "local",
+      "signature": null
+    },
+    {
+      "id": "local-mediainfo-LICENSE",
+      "name": "mediainfo-cli",
+      "version": "25.10",
+      "filename": "LICENSE",
+      "url": null,
+      "source": "C:\\Program Files\\MediaInfoCLI\\LICENSE",
+      "destination": "tools/mediainfo/LICENSE",
+      "size": 1328,
+      "sha256": "a8f0db97f62dbcff8e30edd5cac0f48a4b702bfa55f52b71214f9639133358af",
+      "install": [],
+      "kind": "local",
+      "signature": null
+    },
+    {
+      "id": "local-mediainfo-License.html",
+      "name": "mediainfo-cli",
+      "version": "25.10",
+      "filename": "License.html",
+      "url": null,
+      "source": "C:\\Program Files\\MediaInfoCLI\\License.html",
+      "destination": "tools/mediainfo/License.html",
+      "size": 4729,
+      "sha256": "d68413f8d2002897e0b5d1be77490b14cfbfb6a47544093e20ebced0e8beed18",
+      "install": [],
+      "kind": "local",
+      "signature": null
+    },
+    {
+      "id": "local-vcruntime-msvcp140.dll",
+      "name": "vc-runtime",
+      "version": "14.50.35719.0",
+      "filename": "msvcp140.dll",
+      "url": null,
+      "source": "C:\\Windows\\System32\\msvcp140.dll",
+      "destination": "tools/vc-runtime/msvcp140.dll",
+      "size": 553552,
+      "sha256": "def46aa6a8f72f27bafac0c43334419486a4d1dcdb6c479a8ef7034b3e1fa4cb",
+      "install": [],
+      "kind": "local",
+      "signature": {
+        "kind": "embedded-authenticode-table",
+        "sha256": "be222d99318db24d30d3419f441e1b31a7d812ed2a7b6ef487b9f727e3b86c61",
+        "size": 20560,
+        "trust_verification": "not-performed-offline"
+      }
+    },
+    {
+      "id": "local-vcruntime-vcruntime140.dll",
+      "name": "vc-runtime",
+      "version": "14.50.35719.0",
+      "filename": "vcruntime140.dll",
+      "url": null,
+      "source": "C:\\Windows\\System32\\vcruntime140.dll",
+      "destination": "tools/vc-runtime/vcruntime140.dll",
+      "size": 123472,
+      "sha256": "184146852727a9db4eea06178716bec3cdbb1015c911f6b0f915b184ad7775b2",
+      "install": [],
+      "kind": "local",
+      "signature": {
+        "kind": "embedded-authenticode-table",
+        "sha256": "73261c30b194d2cae7701f8019743aa350d48f71d6b50ce6940a5369ac25aea4",
+        "size": 20560,
+        "trust_verification": "not-performed-offline"
+      }
+    },
+    {
+      "id": "local-vcruntime-vcruntime140_1.dll",
+      "name": "vc-runtime",
+      "version": "14.50.35719.0",
+      "filename": "vcruntime140_1.dll",
+      "url": null,
+      "source": "C:\\Windows\\System32\\vcruntime140_1.dll",
+      "destination": "tools/vc-runtime/vcruntime140_1.dll",
+      "size": 47264,
+      "sha256": "e6bfb3662ab4b1969a73441dbe35c96d51441b6bff8cf1fe7430bd5b246ca605",
+      "install": [],
+      "kind": "local",
+      "signature": {
+        "kind": "embedded-authenticode-table",
+        "sha256": "175e90a1f36f2d176525efe275ddf2e1cb551c9fafadba424bde02a9fa227aa9",
+        "size": 20640,
+        "trust_verification": "not-performed-offline"
+      }
+    },
+    {
+      "id": "built-filterpy",
+      "name": "filterpy",
+      "version": "1.4.5",
+      "filename": "filterpy-1.4.5-py3-none-any.whl",
+      "url": null,
+      "source": "D:\\Video Comparizer\\installer\\payload\\plan4b\\wheelhouse\\filterpy-1.4.5-py3-none-any.whl",
+      "destination": "wheelhouse/filterpy-1.4.5-py3-none-any.whl",
+      "size": 110629,
+      "sha256": "9bb9d13b5f37de3a3e9b948860b58fadf60c585464fc7fd7a50070937a726494",
+      "install": [
+        "S"
+      ],
+      "kind": "built-wheel",
+      "parent_id": "python-28"
+    },
+    {
+      "id": "built-openai-clip",
+      "name": "openai-clip",
+      "version": "1.0.1",
+      "filename": "openai_clip-1.0.1-py3-none-any.whl",
+      "url": null,
+      "source": "D:\\Video Comparizer\\installer\\payload\\plan4b\\wheelhouse\\openai_clip-1.0.1-py3-none-any.whl",
+      "destination": "wheelhouse/openai_clip-1.0.1-py3-none-any.whl",
+      "size": 1368635,
+      "sha256": "20b1b90a4fe0da483a2ef8ec535fcfdda7b2fd6e424e045ffef9251e6dda4471",
+      "install": [
+        "S"
+      ],
+      "kind": "built-wheel",
+      "parent_id": "python-62"
+    }
+  ],
+  "existing_prerequisites": [
+    {
+      "name": "libcrypto-1_1-x64.dll",
+      "path": "C:\\WINDOWS\\SYSTEM32\\libcrypto-1_1-x64.dll",
+      "size": 3015592,
+      "sha256": "ba485625776661186e664cc1fb5b5b460a96406fe05ac2f17ead060eabdd7f84",
+      "scope": "magnet-support-only",
+      "action": "pre-existing-system-prerequisite; never copy/acquire/bundle",
+      "destination": null,
+      "missing_message": "Magnet links are unavailable on this PC (OpenSSL 1.1 files not found); file comparison still works",
+      "ruling": "Controller 2026-10-18; owner-confirmed list amendment required before bundling."
+    },
+    {
+      "name": "libssl-1_1-x64.dll",
+      "path": "C:\\WINDOWS\\SYSTEM32\\libssl-1_1-x64.dll",
+      "size": 804776,
+      "sha256": "a2a8ca61ed7490251332e9792f797e76fbcd3afda51d8fed6cc8e7165faae295",
+      "scope": "magnet-support-only",
+      "action": "pre-existing-system-prerequisite; never copy/acquire/bundle",
+      "destination": null,
+      "missing_message": "Magnet links are unavailable on this PC (OpenSSL 1.1 files not found); file comparison still works",
+      "ruling": "Controller 2026-10-18; owner-confirmed list amendment required before bundling."
+    }
+  ]
+}

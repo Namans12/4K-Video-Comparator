@@ -1,0 +1,146 @@
+[build-system]
+requires = ["setuptools>=61", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "video-comparator"
+version = "0.1.0"
+description = "HDR / Dolby Vision aware video quality comparison tool"
+readme = "README.md"
+requires-python = ">=3.9"
+authors = [{ name = "Naman Shrimal" }]
+license = { text = "Proprietary" }
+keywords = ["video", "quality", "vmaf", "hdr", "dolby-vision", "ffmpeg"]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3 :: Only",
+    "Programming Language :: Python :: 3.9",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Operating System :: OS Independent",
+    "Topic :: Multimedia :: Video",
+]
+
+# Runtime dependencies = CORE only (CLI + GUI, CPU). Keep in sync with requirements.txt.
+#
+# OpenCV NOTE: opencv-python / -headless / -contrib-python / -contrib-python-headless
+# and the custom CUDA wheel all install the same `cv2/` package. Exactly one may be
+# installed. The code needs the CONTRIB modules (cv2.quality). If you use the CUDA
+# wheel, install it with `pip install --no-deps` AFTER everything else, then
+# `pip uninstall opencv-contrib-python` first or use setup/setup_windows.ps1 which
+# enforces this (see ENVIRONMENT_SETUP.md).
+dependencies = [
+    "opencv-contrib-python>=4.8.0,<5",
+    "numpy>=1.24.0,<3",
+    "scipy>=1.10.0,<2",
+    "scikit-image>=0.21.0,<1",
+    "pillow>=10.0.0,<13",
+    "imagehash>=4.3.0,<5",
+    "pyyaml>=6.0,<7",
+    "pymediainfo>=6.0.0,<8",
+    "requests>=2.31.0,<3",
+]
+
+[project.optional-dependencies]
+# Keep these in sync with requirements-*.txt. Pip extras cannot carry an extra
+# index URL, so for the CUDA 12.6 torch build use `pip install -r requirements-gpu.txt`
+# (or setup/setup_windows.ps1) instead of `.[gpu]` on Windows.
+gpu = [
+    "torch>=2.11,<3",
+    "torchvision>=0.26,<1",
+    "cupy-cuda12x>=14.0,<15",
+]
+# pyiqa depends on opencv-python-headless, which clobbers cv2 -> re-enforce OpenCV
+# after installing this extra (ENVIRONMENT_SETUP.md, "OpenCV rules").
+neural = [
+    "torch>=2.11,<3",
+    "torchvision>=0.26,<1",
+    "pyiqa>=0.1.10,<1",
+    "pytorch-msssim>=1.0,<2",
+    "openai-clip>=1.0.1,<2",
+    "ftfy>=6.0,<7",
+    "regex>=2023.0.0",
+]
+server = [
+    "fastapi>=0.110.0,<1",
+    "uvicorn>=0.27.0,<1",
+    "pydantic>=2.0,<3",
+    "python-multipart>=0.0.9,<1",
+]
+# Torrent-streaming (server/torrent_stream.py). Opt-in: no wheels on some platforms.
+torrent = ["libtorrent>=2.0,<3"]
+dev = [
+    "pytest>=8.0,<10",
+    "pytest-cov>=4.1,<8",
+    "httpx>=0.27,<1",
+    "pefile>=2023.2.7",
+]
+
+[project.urls]
+Repository = "https://github.com/Namans12/4K-Videolyzer-2"
+
+# This project is a flat collection of top-level modules (no src/ layout, no
+# single package directory). Tell setuptools to discover only the modules we
+# ship and skip dev/test/vendored directories.
+[tool.setuptools]
+py-modules = [
+    "advanced_metrics",
+    "audio_analyzer",
+    "axis_math_smoke",
+    "axis_scoring",
+    "bounded_subprocess",
+    "brightness_bands",
+    "check",
+    "check_installation",
+    "color_analysis",
+    "config",
+    "config_manager",
+    "decision_engine",
+    "dolby_vision_analyzer",
+    "enhanced_comparator",
+    "error_handler",
+    "exceptions",
+    "fast_comparator",
+    "ffmpeg_locator",
+    "frame_cache",
+    "frame_extractor",
+    "gpu_accelerator",
+    "grain_analyzer",
+    "halo_detector",
+    "hdr_implementation",
+    "html_report_generator",
+    "logging_config",
+    "motion_integrity",
+    "neural_iqa",
+    "nriqa_metrics",
+    "nway_runtime",
+    "preflight",
+    "reference_runner",
+    "remux_planner",
+    "report_regenerator",
+    "runtime_bootstrap",
+    "smart_sampler",
+    "streaming_processor",
+    "sync_viewer",
+    "texture_analyzer",
+    "utils",
+    "validation_runner",
+    "video_comparator",
+    "video_comparator_gui",
+    "vmaf_calculator",
+]
+# Local packages (rl/ has no __init__.py; listed explicitly so it is shipped).
+# videosuite includes offline_runtime.py; fixed model bytes live in the release payload,
+# not in this wheel or its dependency resolver.
+packages = ["server", "rl", "videosuite", "videosuite.calibration"]
+
+[tool.setuptools.package-data]
+videosuite = ["devices/*.json", "calibration/*.json"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-ra"
+filterwarnings = [
+    "ignore::DeprecationWarning",
+]

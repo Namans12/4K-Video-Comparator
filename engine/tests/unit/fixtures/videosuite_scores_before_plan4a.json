@@ -1,0 +1,4049 @@
+{
+ "inputs": [
+  {
+   "audio": [
+    {
+     "bitrate_kbps": 640,
+     "channels": 6,
+     "codec": "ac3",
+     "default": true,
+     "index": 1,
+     "lang": "eng",
+     "lossless": false,
+     "measured": {},
+     "object_audio": "none",
+     "profile": ""
+    }
+   ],
+   "claims": {
+    "claimed_audio": [],
+    "claimed_hdr": [],
+    "claimed_resolution": null,
+    "claimed_resolution_weak": false,
+    "release_name": null,
+    "source_class": "unknown",
+    "source_class_spec": "unknown"
+   },
+   "container": {
+    "duration_s": 7200.0,
+    "format": "matroska",
+    "overall_bitrate_kbps": 5965,
+    "size_bytes": 5368709120
+   },
+   "facts_version": 2,
+   "hdr": {
+    "dolby_vision": {
+     "base_layer": null,
+     "el_present": null,
+     "el_type": "unknown",
+     "profile": null,
+     "status": "no_dv",
+     "sub_profile": null
+    },
+    "formats": [],
+    "hdr10plus": {
+     "coverage": 0.0,
+     "status": "not_scanned"
+    },
+    "mastering": null,
+    "max_cll": null,
+    "max_fall": null,
+    "realism": {
+     "sustained_peak_nits": null,
+     "verdict": "not_measured"
+    }
+   },
+   "id": "d92a1d1ba6784040873d689619a3592df72e16ce",
+   "pixel_results": [],
+   "playback": {},
+   "schema": "media-record/1",
+   "source": {
+    "magnet": null,
+    "path": "X:\\fixture\\sdr_h264_ac3",
+    "probe_coverage": "full",
+    "tools": {}
+   },
+   "subtitles": [
+    {
+     "default": false,
+     "forced": false,
+     "format": "subrip",
+     "index": 2,
+     "lang": "eng"
+    }
+   ],
+   "verification": {
+    "flags": [],
+    "trust_score": 100,
+    "vetoes": []
+   },
+   "video": {
+    "bit_depth": 8,
+    "bitrate_kbps": 5000,
+    "bitrate_source": null,
+    "codec": "h264",
+    "fps": 23.976,
+    "height": 1080,
+    "level": 41,
+    "picture_height": null,
+    "picture_width": null,
+    "profile": "High",
+    "width": 1920
+   }
+  },
+  {
+   "audio": [
+    {
+     "bitrate_kbps": 640,
+     "channels": 6,
+     "codec": "eac3",
+     "default": true,
+     "index": 1,
+     "lang": "eng",
+     "lossless": false,
+     "measured": {},
+     "object_audio": "atmos",
+     "profile": "Dolby Digital Plus + Dolby Atmos"
+    },
+    {
+     "bitrate_kbps": 640,
+     "channels": 6,
+     "codec": "eac3",
+     "default": false,
+     "index": 2,
+     "lang": "eng",
+     "lossless": false,
+     "measured": {},
+     "object_audio": "none",
+     "profile": ""
+    }
+   ],
+   "claims": {
+    "claimed_audio": [],
+    "claimed_hdr": [],
+    "claimed_resolution": null,
+    "claimed_resolution_weak": false,
+    "release_name": null,
+    "source_class": "unknown",
+    "source_class_spec": "unknown"
+   },
+   "container": {
+    "duration_s": 7200.0,
+    "format": "mp4",
+    "overall_bitrate_kbps": 31019,
+    "size_bytes": 27917287424
+   },
+   "facts_version": 2,
+   "hdr": {
+    "dolby_vision": {
+     "base_layer": "hdr10",
+     "el_present": false,
+     "el_type": "none",
+     "profile": 8,
+     "status": "ok",
+     "sub_profile": "8.1"
+    },
+    "formats": [
+     "hdr10"
+    ],
+    "hdr10plus": {
+     "coverage": 0.0,
+     "status": "not_scanned"
+    },
+    "mastering": null,
+    "max_cll": null,
+    "max_fall": null,
+    "realism": {
+     "sustained_peak_nits": null,
+     "verdict": "not_measured"
+    }
+   },
+   "id": "86b71e97529a73bbdffe50d3e64fc640bce5e4ec",
+   "pixel_results": [],
+   "playback": {},
+   "schema": "media-record/1",
+   "source": {
+    "magnet": null,
+    "path": "X:\\fixture\\dv81_mp4_ddp_atmos",
+    "probe_coverage": "full",
+    "tools": {}
+   },
+   "subtitles": [
+    {
+     "default": false,
+     "forced": false,
+     "format": "mov_text",
+     "index": 3,
+     "lang": "eng"
+    }
+   ],
+   "verification": {
+    "flags": [],
+    "trust_score": 100,
+    "vetoes": []
+   },
+   "video": {
+    "bit_depth": 10,
+    "bitrate_kbps": 20000,
+    "bitrate_source": null,
+    "codec": "hevc",
+    "fps": 23.976,
+    "height": 2160,
+    "level": 150,
+    "picture_height": null,
+    "picture_width": null,
+    "profile": "Main 10",
+    "width": 3840
+   }
+  },
+  {
+   "audio": [
+    {
+     "bitrate_kbps": 640,
+     "channels": 8,
+     "codec": "truehd",
+     "default": true,
+     "index": 1,
+     "lang": "eng",
+     "lossless": true,
+     "measured": {},
+     "object_audio": "atmos",
+     "profile": "Dolby TrueHD + Dolby Atmos"
+    },
+    {
+     "bitrate_kbps": 640,
+     "channels": 6,
+     "codec": "ac3",
+     "default": false,
+     "index": 2,
+     "lang": "eng",
+     "lossless": false,
+     "measured": {},
+     "object_audio": "none",
+     "profile": ""
+    }
+   ],
+   "claims": {
+    "claimed_audio": [],
+    "claimed_hdr": [],
+    "claimed_resolution": null,
+    "claimed_resolution_weak": false,
+    "release_name": null,
+    "source_class": "unknown",
+    "source_class_spec": "unknown"
+   },
+   "container": {
+    "duration_s": 7200.0,
+    "format": "matroska",
+    "overall_bitrate_kbps": 94250,
+    "size_bytes": 84825604096
+   },
+   "facts_version": 2,
+   "hdr": {
+    "dolby_vision": {
+     "base_layer": "hdr10",
+     "el_present": true,
+     "el_type": "unknown",
+     "profile": 7,
+     "status": "ok",
+     "sub_profile": "7.6"
+    },
+    "formats": [
+     "hdr10"
+    ],
+    "hdr10plus": {
+     "coverage": 0.0,
+     "status": "not_scanned"
+    },
+    "mastering": null,
+    "max_cll": null,
+    "max_fall": null,
+    "realism": {
+     "sustained_peak_nits": null,
+     "verdict": "not_measured"
+    }
+   },
+   "id": "70a7dad23fcf0fb66fcc41bcdc19f4d9a1e18141",
+   "pixel_results": [],
+   "playback": {},
+   "schema": "media-record/1",
+   "source": {
+    "magnet": null,
+    "path": "X:\\fixture\\dv7_truehd_compat",
+    "probe_coverage": "full",
+    "tools": {}
+   },
+   "subtitles": [
+    {
+     "default": false,
+     "forced": false,
+     "format": "hdmv_pgs_subtitle",
+     "index": 3,
+     "lang": "eng"
+    },
+    {
+     "default": false,
+     "forced": false,
+     "format": "subrip",
+     "index": 4,
+     "lang": "eng"
+    }
+   ],
+   "verification": {
+    "flags": [],
+    "trust_score": 100,
+    "vetoes": []
+   },
+   "video": {
+    "bit_depth": 10,
+    "bitrate_kbps": 20000,
+    "bitrate_source": null,
+    "codec": "hevc",
+    "fps": 23.976,
+    "height": 2160,
+    "level": 150,
+    "picture_height": null,
+    "picture_width": null,
+    "profile": "Main 10",
+    "width": 3840
+   }
+  },
+  {
+   "audio": [
+    {
+     "bitrate_kbps": 640,
+     "channels": 6,
+     "codec": "opus",
+     "default": true,
+     "index": 1,
+     "lang": "eng",
+     "lossless": false,
+     "measured": {},
+     "object_audio": "none",
+     "profile": ""
+    }
+   ],
+   "claims": {
+    "claimed_audio": [],
+    "claimed_hdr": [],
+    "claimed_resolution": null,
+    "claimed_resolution_weak": false,
+    "release_name": null,
+    "source_class": "unknown",
+    "source_class_spec": "unknown"
+   },
+   "container": {
+    "duration_s": 7200.0,
+    "format": "matroska",
+    "overall_bitrate_kbps": 5488,
+    "size_bytes": 4939212390
+   },
+   "facts_version": 2,
+   "hdr": {
+    "dolby_vision": {
+     "base_layer": null,
+     "el_present": null,
+     "el_type": "unknown",
+     "profile": null,
+     "status": "no_dv",
+     "sub_profile": null
+    },
+    "formats": [],
+    "hdr10plus": {
+     "coverage": 0.0,
+     "status": "not_scanned"
+    },
+    "mastering": null,
+    "max_cll": null,
+    "max_fall": null,
+    "realism": {
+     "sustained_peak_nits": null,
+     "verdict": "not_measured"
+    }
+   },
+   "id": "e70106356d17e2edd7ab4ec16cfe0d6387fbd91d",
+   "pixel_results": [],
+   "playback": {},
+   "schema": "media-record/1",
+   "source": {
+    "magnet": null,
+    "path": "X:\\fixture\\av1_opus",
+    "probe_coverage": "full",
+    "tools": {}
+   },
+   "subtitles": [
+    {
+     "default": false,
+     "forced": false,
+     "format": "hdmv_pgs_subtitle",
+     "index": 2,
+     "lang": "eng"
+    }
+   ],
+   "verification": {
+    "flags": [],
+    "trust_score": 100,
+    "vetoes": []
+   },
+   "video": {
+    "bit_depth": 10,
+    "bitrate_kbps": 3400,
+    "bitrate_source": null,
+    "codec": "av1",
+    "fps": 23.976,
+    "height": 792,
+    "level": null,
+    "picture_height": null,
+    "picture_width": null,
+    "profile": "Main",
+    "width": 1920
+   }
+  },
+  {
+   "audio": [
+    {
+     "bitrate_kbps": 640,
+     "channels": 6,
+     "codec": "pcm_s16le",
+     "default": true,
+     "index": 1,
+     "lang": "eng",
+     "lossless": true,
+     "measured": {},
+     "object_audio": "none",
+     "profile": ""
+    }
+   ],
+   "claims": {
+    "claimed_audio": [],
+    "claimed_hdr": [],
+    "claimed_resolution": null,
+    "claimed_resolution_weak": false,
+    "release_name": null,
+    "source_class": "unknown",
+    "source_class_spec": "unknown"
+   },
+   "container": {
+    "duration_s": 7200.0,
+    "format": "matroska",
+    "overall_bitrate_kbps": 40563,
+    "size_bytes": 36507222016
+   },
+   "facts_version": 2,
+   "hdr": {
+    "dolby_vision": {
+     "base_layer": null,
+     "el_present": null,
+     "el_type": "unknown",
+     "profile": null,
+     "status": "no_dv",
+     "sub_profile": null
+    },
+    "formats": [
+     "hdr10"
+    ],
+    "hdr10plus": {
+     "coverage": 0.0,
+     "status": "not_scanned"
+    },
+    "mastering": null,
+    "max_cll": null,
+    "max_fall": null,
+    "realism": {
+     "sustained_peak_nits": null,
+     "verdict": "not_measured"
+    }
+   },
+   "id": "76df79cd465959a130b31e25888fe2fcea379485",
+   "pixel_results": [],
+   "playback": {},
+   "schema": "media-record/1",
+   "source": {
+    "magnet": null,
+    "path": "X:\\fixture\\lpcm_only",
+    "probe_coverage": "full",
+    "tools": {}
+   },
+   "subtitles": [],
+   "verification": {
+    "flags": [],
+    "trust_score": 100,
+    "vetoes": []
+   },
+   "video": {
+    "bit_depth": 10,
+    "bitrate_kbps": 20000,
+    "bitrate_source": null,
+    "codec": "hevc",
+    "fps": 23.976,
+    "height": 2160,
+    "level": 150,
+    "picture_height": null,
+    "picture_width": null,
+    "profile": "Main 10",
+    "width": 3840
+   }
+  },
+  {
+   "audio": [
+    {
+     "bitrate_kbps": 640,
+     "channels": 6,
+     "codec": "eac3",
+     "default": true,
+     "index": 1,
+     "lang": "eng",
+     "lossless": false,
+     "measured": {},
+     "object_audio": "none",
+     "profile": ""
+    }
+   ],
+   "claims": {
+    "claimed_audio": [],
+    "claimed_hdr": [],
+    "claimed_resolution": null,
+    "claimed_resolution_weak": false,
+    "release_name": null,
+    "source_class": "unknown",
+    "source_class_spec": "unknown"
+   },
+   "container": {
+    "duration_s": 7200.0,
+    "format": "matroska",
+    "overall_bitrate_kbps": 14316,
+    "size_bytes": 12884901888
+   },
+   "facts_version": 2,
+   "hdr": {
+    "dolby_vision": {
+     "base_layer": null,
+     "el_present": null,
+     "el_type": "unknown",
+     "profile": null,
+     "status": "no_dv",
+     "sub_profile": null
+    },
+    "formats": [
+     "hdr10"
+    ],
+    "hdr10plus": {
+     "coverage": 0.0,
+     "status": "not_scanned"
+    },
+    "mastering": null,
+    "max_cll": null,
+    "max_fall": null,
+    "realism": {
+     "sustained_peak_nits": null,
+     "verdict": "not_measured"
+    }
+   },
+   "id": "54b5f06699306e0bc13bc30fb4649409a7c26b6e",
+   "pixel_results": [],
+   "playback": {},
+   "schema": "media-record/1",
+   "source": {
+    "magnet": null,
+    "path": "X:\\fixture\\pgs_only_subs",
+    "probe_coverage": "full",
+    "tools": {}
+   },
+   "subtitles": [
+    {
+     "default": false,
+     "forced": false,
+     "format": "hdmv_pgs_subtitle",
+     "index": 2,
+     "lang": "eng"
+    }
+   ],
+   "verification": {
+    "flags": [],
+    "trust_score": 100,
+    "vetoes": []
+   },
+   "video": {
+    "bit_depth": 10,
+    "bitrate_kbps": 20000,
+    "bitrate_source": null,
+    "codec": "hevc",
+    "fps": 23.976,
+    "height": 2160,
+    "level": 150,
+    "picture_height": null,
+    "picture_width": null,
+    "profile": "Main 10",
+    "width": 3840
+   }
+  },
+  {
+   "audio": [],
+   "claims": {
+    "claimed_audio": [],
+    "claimed_hdr": [],
+    "claimed_resolution": null,
+    "claimed_resolution_weak": false,
+    "release_name": null,
+    "source_class": "unknown",
+    "source_class_spec": "unknown"
+   },
+   "container": {
+    "duration_s": 7200.0,
+    "format": "matroska",
+    "overall_bitrate_kbps": 3579,
+    "size_bytes": 3221225472
+   },
+   "facts_version": 2,
+   "hdr": {
+    "dolby_vision": {
+     "base_layer": null,
+     "el_present": null,
+     "el_type": "unknown",
+     "profile": null,
+     "status": "no_dv",
+     "sub_profile": null
+    },
+    "formats": [],
+    "hdr10plus": {
+     "coverage": 0.0,
+     "status": "not_scanned"
+    },
+    "mastering": null,
+    "max_cll": null,
+    "max_fall": null,
+    "realism": {
+     "sustained_peak_nits": null,
+     "verdict": "not_measured"
+    }
+   },
+   "id": "4735a7a0919d44b4b3f753ee113959246f20b872",
+   "pixel_results": [],
+   "playback": {},
+   "schema": "media-record/1",
+   "source": {
+    "magnet": null,
+    "path": "X:\\fixture\\no_audio",
+    "probe_coverage": "full",
+    "tools": {}
+   },
+   "subtitles": [],
+   "verification": {
+    "flags": [],
+    "trust_score": 100,
+    "vetoes": []
+   },
+   "video": {
+    "bit_depth": 8,
+    "bitrate_kbps": 5000,
+    "bitrate_source": null,
+    "codec": "h264",
+    "fps": 24.0,
+    "height": 1080,
+    "level": 41,
+    "picture_height": null,
+    "picture_width": null,
+    "profile": "High",
+    "width": 1920
+   }
+  },
+  {
+   "audio": [
+    {
+     "bitrate_kbps": 640,
+     "channels": 6,
+     "codec": "eac3",
+     "default": true,
+     "index": 1,
+     "lang": "eng",
+     "lossless": false,
+     "measured": {},
+     "object_audio": "none",
+     "profile": ""
+    }
+   ],
+   "claims": {
+    "claimed_audio": [],
+    "claimed_hdr": [],
+    "claimed_resolution": null,
+    "claimed_resolution_weak": false,
+    "release_name": null,
+    "source_class": "unknown",
+    "source_class_spec": "unknown"
+   },
+   "container": {
+    "duration_s": 7200.0,
+    "format": "matroska",
+    "overall_bitrate_kbps": 9544,
+    "size_bytes": 8589934592
+   },
+   "facts_version": 2,
+   "hdr": {
+    "dolby_vision": {
+     "base_layer": null,
+     "el_present": null,
+     "el_type": "unknown",
+     "profile": null,
+     "status": "no_dv",
+     "sub_profile": null
+    },
+    "formats": [
+     "hdr10"
+    ],
+    "hdr10plus": {
+     "coverage": 0.0,
+     "status": "not_scanned"
+    },
+    "mastering": null,
+    "max_cll": null,
+    "max_fall": null,
+    "realism": {
+     "sustained_peak_nits": null,
+     "verdict": "not_measured"
+    }
+   },
+   "id": "938c5bcc92cb21b041ee709309ffaeb6b9e6c59d",
+   "pixel_results": [],
+   "playback": {},
+   "schema": "media-record/1",
+   "source": {
+    "magnet": null,
+    "path": "X:\\fixture\\many_subs",
+    "probe_coverage": "full",
+    "tools": {}
+   },
+   "subtitles": [
+    {
+     "default": false,
+     "forced": false,
+     "format": "subrip",
+     "index": 2,
+     "lang": "eng"
+    },
+    {
+     "default": false,
+     "forced": false,
+     "format": "subrip",
+     "index": 3,
+     "lang": "eng"
+    },
+    {
+     "default": false,
+     "forced": false,
+     "format": "subrip",
+     "index": 4,
+     "lang": "eng"
+    },
+    {
+     "default": false,
+     "forced": false,
+     "format": "subrip",
+     "index": 5,
+     "lang": "eng"
+    },
+    {
+     "default": false,
+     "forced": false,
+     "format": "subrip",
+     "index": 6,
+     "lang": "eng"
+    },
+    {
+     "default": false,
+     "forced": false,
+     "format": "subrip",
+     "index": 7,
+     "lang": "eng"
+    },
+    {
+     "default": false,
+     "forced": false,
+     "format": "subrip",
+     "index": 8,
+     "lang": "eng"
+    },
+    {
+     "default": false,
+     "forced": false,
+     "format": "subrip",
+     "index": 9,
+     "lang": "eng"
+    },
+    {
+     "default": false,
+     "forced": false,
+     "format": "subrip",
+     "index": 10,
+     "lang": "eng"
+    },
+    {
+     "default": false,
+     "forced": false,
+     "format": "subrip",
+     "index": 11,
+     "lang": "eng"
+    },
+    {
+     "default": false,
+     "forced": false,
+     "format": "subrip",
+     "index": 12,
+     "lang": "eng"
+    },
+    {
+     "default": false,
+     "forced": false,
+     "format": "subrip",
+     "index": 13,
+     "lang": "eng"
+    },
+    {
+     "default": false,
+     "forced": false,
+     "format": "subrip",
+     "index": 14,
+     "lang": "eng"
+    },
+    {
+     "default": false,
+     "forced": false,
+     "format": "subrip",
+     "index": 15,
+     "lang": "eng"
+    },
+    {
+     "default": false,
+     "forced": false,
+     "format": "subrip",
+     "index": 16,
+     "lang": "eng"
+    },
+    {
+     "default": false,
+     "forced": false,
+     "format": "subrip",
+     "index": 17,
+     "lang": "eng"
+    },
+    {
+     "default": false,
+     "forced": false,
+     "format": "subrip",
+     "index": 18,
+     "lang": "eng"
+    },
+    {
+     "default": false,
+     "forced": false,
+     "format": "subrip",
+     "index": 19,
+     "lang": "eng"
+    },
+    {
+     "default": false,
+     "forced": false,
+     "format": "subrip",
+     "index": 20,
+     "lang": "eng"
+    },
+    {
+     "default": false,
+     "forced": false,
+     "format": "subrip",
+     "index": 21,
+     "lang": "eng"
+    },
+    {
+     "default": false,
+     "forced": false,
+     "format": "subrip",
+     "index": 22,
+     "lang": "eng"
+    },
+    {
+     "default": false,
+     "forced": false,
+     "format": "subrip",
+     "index": 23,
+     "lang": "eng"
+    },
+    {
+     "default": false,
+     "forced": false,
+     "format": "subrip",
+     "index": 24,
+     "lang": "eng"
+    },
+    {
+     "default": false,
+     "forced": false,
+     "format": "subrip",
+     "index": 25,
+     "lang": "eng"
+    },
+    {
+     "default": false,
+     "forced": false,
+     "format": "subrip",
+     "index": 26,
+     "lang": "eng"
+    },
+    {
+     "default": false,
+     "forced": false,
+     "format": "subrip",
+     "index": 27,
+     "lang": "eng"
+    },
+    {
+     "default": false,
+     "forced": false,
+     "format": "subrip",
+     "index": 28,
+     "lang": "eng"
+    },
+    {
+     "default": false,
+     "forced": false,
+     "format": "subrip",
+     "index": 29,
+     "lang": "eng"
+    },
+    {
+     "default": false,
+     "forced": false,
+     "format": "subrip",
+     "index": 30,
+     "lang": "eng"
+    },
+    {
+     "default": false,
+     "forced": false,
+     "format": "subrip",
+     "index": 31,
+     "lang": "eng"
+    },
+    {
+     "default": false,
+     "forced": false,
+     "format": "subrip",
+     "index": 32,
+     "lang": "eng"
+    },
+    {
+     "default": false,
+     "forced": false,
+     "format": "subrip",
+     "index": 33,
+     "lang": "eng"
+    },
+    {
+     "default": false,
+     "forced": false,
+     "format": "subrip",
+     "index": 34,
+     "lang": "eng"
+    },
+    {
+     "default": false,
+     "forced": false,
+     "format": "subrip",
+     "index": 35,
+     "lang": "eng"
+    },
+    {
+     "default": false,
+     "forced": false,
+     "format": "subrip",
+     "index": 36,
+     "lang": "eng"
+    },
+    {
+     "default": false,
+     "forced": false,
+     "format": "subrip",
+     "index": 37,
+     "lang": "eng"
+    },
+    {
+     "default": false,
+     "forced": false,
+     "format": "subrip",
+     "index": 38,
+     "lang": "eng"
+    },
+    {
+     "default": false,
+     "forced": false,
+     "format": "subrip",
+     "index": 39,
+     "lang": "eng"
+    }
+   ],
+   "verification": {
+    "flags": [],
+    "trust_score": 100,
+    "vetoes": []
+   },
+   "video": {
+    "bit_depth": 10,
+    "bitrate_kbps": 20000,
+    "bitrate_source": null,
+    "codec": "hevc",
+    "fps": 23.976,
+    "height": 2160,
+    "level": 150,
+    "picture_height": null,
+    "picture_width": null,
+    "profile": "Main 10",
+    "width": 3840
+   }
+  }
+ ],
+ "provenance": {
+  "generator_sha256": "129affb08b1890e50a7f094ca9019605e3c402b30a23a31fb8b4f0373d61d4ee",
+  "git_head": "eecc8743228f25fca94dde7b52ac896d84ac67a5",
+  "note": "Frozen before Plan 4A (2026-10-17); never regenerate.",
+  "profile_sha256": {
+   "galaxy_tab_s9_ultra.json": "1abe740126c9935602550aea0916a62a300ea7b4f3c662c71751c4dd6c8de93c",
+   "sony_bravia_8_ii.json": "65842bc98b0942529e0c969b525b61c65353773a89cc4de256543986e8759383",
+   "vivobook_pro_16x.json": "80e5a54950ff0c9670e389b8fff791191d01a2227e40da84fbff45e9c8465bd7"
+  }
+ },
+ "rows": [
+  {
+   "device": "galaxy_tab_s9_ultra",
+   "fixture": "X:\\fixture\\sdr_h264_ac3",
+   "player": "vlc",
+   "result": {
+    "audio_language": "eng",
+    "device": "galaxy_tab_s9_ultra",
+    "effective_audio": "AC3 6ch",
+    "effective_hdr": "SDR",
+    "effective_hdr_class": "sdr",
+    "evidence": "inferred",
+    "hints": [],
+    "issues": [
+     {
+      "code": "video_codec_note",
+      "confidence": "reviewed",
+      "message": "video codec h264: hardware decode on the Snapdragon 8 Gen 2",
+      "rule": "video_codecs.h264",
+      "severity": "info"
+     },
+     {
+      "code": "container_note",
+      "confidence": "reviewed",
+      "message": "container matroska: Samsung lists MKV among the tablet's playable containers",
+      "rule": "containers.matroska",
+      "severity": "info"
+     },
+     {
+      "code": "unverified_path",
+      "confidence": "inferred",
+      "message": "the least certain rule used is audio.ac3 (inferred), so the score is a range",
+      "rule": "audio.ac3",
+      "severity": "info"
+     }
+    ],
+    "player": "vlc",
+    "score": 82.0,
+    "score_range": [
+     67.0,
+     97.0
+    ],
+    "subtitle_choice": "subrip",
+    "verdict": "PLAYS_WELL"
+   }
+  },
+  {
+   "device": "galaxy_tab_s9_ultra",
+   "fixture": "X:\\fixture\\sdr_h264_ac3",
+   "player": "samsung_video",
+   "result": {
+    "audio_language": "eng",
+    "device": "galaxy_tab_s9_ultra",
+    "effective_audio": "AC3 6ch (unverified)",
+    "effective_hdr": "SDR",
+    "effective_hdr_class": "sdr",
+    "evidence": "inferred",
+    "hints": [],
+    "issues": [
+     {
+      "code": "video_codec_note",
+      "confidence": "inferred",
+      "message": "video codec h264: Samsung's player uses the hardware decoders",
+      "rule": "video_codecs.h264",
+      "severity": "info"
+     },
+     {
+      "code": "container_note",
+      "confidence": "reviewed",
+      "message": "container matroska: Samsung lists MKV among the tablet's playable containers",
+      "rule": "containers.matroska",
+      "severity": "info"
+     },
+     {
+      "code": "hdr_uncertain",
+      "confidence": "inferred",
+      "message": "the picture path rests on inferred evidence only: not tested",
+      "rule": "hdr_map.sdr",
+      "severity": "info"
+     },
+     {
+      "code": "audio_unverified",
+      "confidence": "forum",
+      "message": "whether this player decodes ac3 is unverified; it may be silent",
+      "rule": "audio.ac3",
+      "severity": "risk"
+     },
+     {
+      "code": "unverified_path",
+      "confidence": "inferred",
+      "message": "the least certain rule used is video_codecs.h264 (inferred), so the score is a range",
+      "rule": "video_codecs.h264",
+      "severity": "info"
+     }
+    ],
+    "player": "samsung_video",
+    "score": 70.0,
+    "score_range": [
+     55.0,
+     85.0
+    ],
+    "subtitle_choice": "subrip",
+    "verdict": "RISKY"
+   }
+  },
+  {
+   "device": "sony_bravia_8_ii",
+   "fixture": "X:\\fixture\\sdr_h264_ac3",
+   "player": "builtin_usb",
+   "result": {
+    "audio_language": "eng",
+    "device": "sony_bravia_8_ii",
+    "effective_audio": "AC3 6ch",
+    "effective_hdr": "SDR",
+    "effective_hdr_class": "sdr",
+    "evidence": "reviewed",
+    "hints": [],
+    "issues": [
+     {
+      "code": "video_codec_note",
+      "confidence": "official",
+      "message": "video codec h264: H.264 up to 4K@60 (Sony help guide)",
+      "rule": "video_codecs.h264",
+      "severity": "info"
+     },
+     {
+      "code": "container_note",
+      "confidence": "official",
+      "message": "container matroska: MKV with internal and external subtitles (Sony help guide)",
+      "rule": "containers.matroska",
+      "severity": "info"
+     }
+    ],
+    "player": "builtin_usb",
+    "score": 82.0,
+    "score_range": [
+     82.0,
+     82.0
+    ],
+    "subtitle_choice": "subrip",
+    "verdict": "PLAYS_WELL"
+   }
+  },
+  {
+   "device": "sony_bravia_8_ii",
+   "fixture": "X:\\fixture\\sdr_h264_ac3",
+   "player": "kodi",
+   "result": {
+    "audio_language": "eng",
+    "device": "sony_bravia_8_ii",
+    "effective_audio": "AC3 6ch",
+    "effective_hdr": "SDR",
+    "effective_hdr_class": "sdr",
+    "evidence": "inferred",
+    "hints": [],
+    "issues": [
+     {
+      "code": "video_codec_note",
+      "confidence": "inferred",
+      "message": "video codec h264: not tested on this TV",
+      "rule": "video_codecs.h264",
+      "severity": "info"
+     },
+     {
+      "code": "container_note",
+      "confidence": "forum",
+      "message": "container matroska: MKV plays in Kodi on a BRAVIA 9 (same platform family)",
+      "rule": "containers.matroska",
+      "severity": "info"
+     },
+     {
+      "code": "hdr_uncertain",
+      "confidence": "inferred",
+      "message": "the picture path rests on inferred evidence only: not tested on this TV",
+      "rule": "hdr_map.sdr",
+      "severity": "info"
+     },
+     {
+      "code": "unverified_path",
+      "confidence": "inferred",
+      "message": "the least certain rule used is video_codecs.h264 (inferred), so the score is a range",
+      "rule": "video_codecs.h264",
+      "severity": "info"
+     }
+    ],
+    "player": "kodi",
+    "score": 82.0,
+    "score_range": [
+     67.0,
+     97.0
+    ],
+    "subtitle_choice": "subrip",
+    "verdict": "PLAYS_WELL"
+   }
+  },
+  {
+   "device": "sony_bravia_8_ii",
+   "fixture": "X:\\fixture\\sdr_h264_ac3",
+   "player": "just_player",
+   "result": {
+    "audio_language": "eng",
+    "device": "sony_bravia_8_ii",
+    "effective_audio": "AC3 6ch",
+    "effective_hdr": "SDR",
+    "effective_hdr_class": "sdr",
+    "evidence": "inferred",
+    "hints": [],
+    "issues": [
+     {
+      "code": "video_codec_note",
+      "confidence": "inferred",
+      "message": "video codec h264: the TV's hardware decoders; not tested on this TV",
+      "rule": "video_codecs.h264",
+      "severity": "info"
+     },
+     {
+      "code": "container_note",
+      "confidence": "forum",
+      "message": "container matroska: MKV plays in Just Player on a BRAVIA 9",
+      "rule": "containers.matroska",
+      "severity": "info"
+     },
+     {
+      "code": "hdr_uncertain",
+      "confidence": "inferred",
+      "message": "the picture path rests on inferred evidence only: not tested on this TV",
+      "rule": "hdr_map.sdr",
+      "severity": "info"
+     },
+     {
+      "code": "unverified_path",
+      "confidence": "inferred",
+      "message": "the least certain rule used is video_codecs.h264 (inferred), so the score is a range",
+      "rule": "video_codecs.h264",
+      "severity": "info"
+     }
+    ],
+    "player": "just_player",
+    "score": 82.0,
+    "score_range": [
+     67.0,
+     97.0
+    ],
+    "subtitle_choice": "subrip",
+    "verdict": "PLAYS_WELL"
+   }
+  },
+  {
+   "device": "vivobook_pro_16x",
+   "fixture": "X:\\fixture\\sdr_h264_ac3",
+   "player": "vlc",
+   "result": {
+    "audio_language": "eng",
+    "device": "vivobook_pro_16x",
+    "effective_audio": "AC3 6ch",
+    "effective_hdr": "SDR",
+    "effective_hdr_class": "sdr",
+    "evidence": "inferred",
+    "hints": [],
+    "issues": [
+     {
+      "code": "video_codec_note",
+      "confidence": "reviewed",
+      "message": "video codec h264: hardware decode on the AMD iGPU",
+      "rule": "video_codecs.h264",
+      "severity": "info"
+     },
+     {
+      "code": "container_note",
+      "confidence": "inferred",
+      "message": "container matroska: VLC plays it; no source for this exact build",
+      "rule": "containers.matroska",
+      "severity": "info"
+     },
+     {
+      "code": "hdr_uncertain",
+      "confidence": "inferred",
+      "message": "the picture path rests on inferred evidence only: SDR plays on any display",
+      "rule": "hdr_map.sdr",
+      "severity": "info"
+     },
+     {
+      "code": "unverified_path",
+      "confidence": "inferred",
+      "message": "the least certain rule used is containers.matroska (inferred), so the score is a range",
+      "rule": "containers.matroska",
+      "severity": "info"
+     }
+    ],
+    "player": "vlc",
+    "score": 82.0,
+    "score_range": [
+     67.0,
+     97.0
+    ],
+    "subtitle_choice": "subrip",
+    "verdict": "PLAYS_WELL"
+   }
+  },
+  {
+   "device": "vivobook_pro_16x",
+   "fixture": "X:\\fixture\\sdr_h264_ac3",
+   "player": "windows_player",
+   "result": {
+    "audio_language": "eng",
+    "device": "vivobook_pro_16x",
+    "effective_audio": "AC3 6ch (unverified)",
+    "effective_hdr": "SDR",
+    "effective_hdr_class": "sdr",
+    "evidence": "unknown",
+    "hints": [],
+    "issues": [
+     {
+      "code": "video_codec_note",
+      "confidence": "inferred",
+      "message": "video codec h264: built into Windows",
+      "rule": "video_codecs.h264",
+      "severity": "info"
+     },
+     {
+      "code": "container_note",
+      "confidence": "inferred",
+      "message": "container matroska: plays MKV; no source for this exact build",
+      "rule": "containers.matroska",
+      "severity": "info"
+     },
+     {
+      "code": "hdr_uncertain",
+      "confidence": "inferred",
+      "message": "the picture path rests on inferred evidence only: SDR plays on any display",
+      "rule": "hdr_map.sdr",
+      "severity": "info"
+     },
+     {
+      "code": "audio_unverified",
+      "confidence": "forum",
+      "message": "whether this player decodes ac3 is unverified; it may be silent",
+      "rule": "audio.ac3",
+      "severity": "risk"
+     },
+     {
+      "code": "unverified_path",
+      "confidence": "unknown",
+      "message": "the least certain rule used is subtitles.subrip (unknown), so the score is a range",
+      "rule": "subtitles.subrip",
+      "severity": "info"
+     }
+    ],
+    "player": "windows_player",
+    "score": 65.0,
+    "score_range": [
+     50.0,
+     80.0
+    ],
+    "subtitle_choice": "subrip",
+    "verdict": "RISKY"
+   }
+  },
+  {
+   "device": "galaxy_tab_s9_ultra",
+   "fixture": "X:\\fixture\\dv81_mp4_ddp_atmos",
+   "player": "vlc",
+   "result": {
+    "audio_language": "eng",
+    "device": "galaxy_tab_s9_ultra",
+    "effective_audio": "EAC3 6ch (Atmos bed only)",
+    "effective_hdr": "HDR10 (no Dolby Vision on this display)",
+    "effective_hdr_class": "hdr10",
+    "evidence": "inferred",
+    "hints": [],
+    "issues": [
+     {
+      "code": "video_codec_note",
+      "confidence": "reviewed",
+      "message": "video codec hevc: hardware decode on the Snapdragon 8 Gen 2",
+      "rule": "video_codecs.hevc",
+      "severity": "info"
+     },
+     {
+      "code": "container_note",
+      "confidence": "reviewed",
+      "message": "container mp4: Samsung lists MP4 among the tablet's playable containers",
+      "rule": "containers.mp4",
+      "severity": "info"
+     },
+     {
+      "code": "hdr_display_limit",
+      "confidence": "inferred",
+      "message": "this display has no Dolby Vision; the file is shown as HDR10 (no Dolby Vision on this display), the best this display can do. no Dolby Vision on this panel; the HDR10 base layer is shown, which is the best this display can do (a profile 8.1 base layer is HDR10 by specification)",
+      "rule": "hdr_map.dv_p8_1",
+      "severity": "info"
+     },
+     {
+      "code": "unverified_path",
+      "confidence": "inferred",
+      "message": "the least certain rule used is hdr_map.dv_p8_1 (inferred), so the score is a range",
+      "rule": "hdr_map.dv_p8_1",
+      "severity": "info"
+     }
+    ],
+    "player": "vlc",
+    "score": 88.0,
+    "score_range": [
+     73.0,
+     100.0
+    ],
+    "subtitle_choice": "mov_text",
+    "verdict": "PLAYS_WELL"
+   }
+  },
+  {
+   "device": "galaxy_tab_s9_ultra",
+   "fixture": "X:\\fixture\\dv81_mp4_ddp_atmos",
+   "player": "samsung_video",
+   "result": {
+    "audio_language": "eng",
+    "device": "galaxy_tab_s9_ultra",
+    "effective_audio": "EAC3 6ch (unverified)",
+    "effective_hdr": "HDR10 (no Dolby Vision on this display)",
+    "effective_hdr_class": "hdr10",
+    "evidence": "unknown",
+    "hints": [],
+    "issues": [
+     {
+      "code": "video_codec_note",
+      "confidence": "inferred",
+      "message": "video codec hevc: Samsung's player uses the hardware decoders",
+      "rule": "video_codecs.hevc",
+      "severity": "info"
+     },
+     {
+      "code": "container_note",
+      "confidence": "reviewed",
+      "message": "container mp4: Samsung lists MP4 among the tablet's playable containers",
+      "rule": "containers.mp4",
+      "severity": "info"
+     },
+     {
+      "code": "hdr_display_limit",
+      "confidence": "inferred",
+      "message": "this display has no Dolby Vision; the file is shown as HDR10 (no Dolby Vision on this display), the best this display can do. no Dolby Vision on this panel; the HDR10 base layer is shown, which is the best this display can do (a profile 8.1 base layer is HDR10 by specification)",
+      "rule": "hdr_map.dv_p8_1",
+      "severity": "info"
+     },
+     {
+      "code": "audio_unverified",
+      "confidence": "unknown",
+      "message": "whether this player decodes eac3 is unverified; it may be silent",
+      "rule": "audio.eac3",
+      "severity": "risk"
+     },
+     {
+      "code": "unverified_path",
+      "confidence": "unknown",
+      "message": "the least certain rule used is audio.eac3 (unknown), so the score is a range",
+      "rule": "audio.eac3",
+      "severity": "info"
+     }
+    ],
+    "player": "samsung_video",
+    "score": 76.0,
+    "score_range": [
+     61.0,
+     91.0
+    ],
+    "subtitle_choice": "mov_text",
+    "verdict": "RISKY"
+   }
+  },
+  {
+   "device": "sony_bravia_8_ii",
+   "fixture": "X:\\fixture\\dv81_mp4_ddp_atmos",
+   "player": "builtin_usb",
+   "result": {
+    "audio_language": "eng",
+    "device": "sony_bravia_8_ii",
+    "effective_audio": "EAC3 6ch (Atmos bed only)",
+    "effective_hdr": "Dolby Vision",
+    "effective_hdr_class": "dolby_vision",
+    "evidence": "forum",
+    "hints": [],
+    "issues": [
+     {
+      "code": "video_codec_note",
+      "confidence": "official",
+      "message": "video codec hevc: HEVC Main/Main10 up to 4K@60 in MKV and MP4 (Sony help guide)",
+      "rule": "video_codecs.hevc",
+      "severity": "info"
+     },
+     {
+      "code": "container_note",
+      "confidence": "official",
+      "message": "container mp4: Sony: MP4 shows external subtitles only",
+      "rule": "containers.mp4",
+      "severity": "info"
+     },
+     {
+      "code": "hdr_uncertain",
+      "confidence": "forum",
+      "message": "the picture path rests on forum evidence only: profile 8.1 in MP4 is expected to trigger Dolby Vision (reports from older Sony models); if it is not engaged you get its HDR10 base layer",
+      "rule": "hdr_map.dv_p8_1",
+      "severity": "info"
+     },
+     {
+      "code": "no_usable_subtitles",
+      "confidence": "official",
+      "message": "the embedded subtitles (mov_text) will not show on this player",
+      "rule": "subtitles.mov_text",
+      "severity": "warn"
+     },
+     {
+      "code": "unverified_path",
+      "confidence": "forum",
+      "message": "the least certain rule used is hdr_map.dv_p8_1 (forum), so the score is a range",
+      "rule": "hdr_map.dv_p8_1",
+      "severity": "info"
+     }
+    ],
+    "player": "builtin_usb",
+    "score": 94.0,
+    "score_range": [
+     79.0,
+     100.0
+    ],
+    "subtitle_choice": null,
+    "verdict": "PLAYS_WELL"
+   }
+  },
+  {
+   "device": "sony_bravia_8_ii",
+   "fixture": "X:\\fixture\\dv81_mp4_ddp_atmos",
+   "player": "kodi",
+   "result": {
+    "audio_language": "eng",
+    "device": "sony_bravia_8_ii",
+    "effective_audio": "EAC3 6ch (Atmos bed only)",
+    "effective_hdr": "Dolby Vision",
+    "effective_hdr_class": "dolby_vision",
+    "evidence": "inferred",
+    "hints": [],
+    "issues": [
+     {
+      "code": "video_codec_note",
+      "confidence": "forum",
+      "message": "video codec hevc: Kodi 21.1 plays Dolby Vision HEVC MKV on a BRAVIA 9 (same platform family)",
+      "rule": "video_codecs.hevc",
+      "severity": "info"
+     },
+     {
+      "code": "container_note",
+      "confidence": "inferred",
+      "message": "container mp4: not tested on this TV",
+      "rule": "containers.mp4",
+      "severity": "info"
+     },
+     {
+      "code": "hdr_uncertain",
+      "confidence": "forum",
+      "message": "the picture path rests on forum evidence only: plays Dolby Vision in compatibility mode",
+      "rule": "hdr_map.dv_p8_1",
+      "severity": "info"
+     },
+     {
+      "code": "unverified_path",
+      "confidence": "inferred",
+      "message": "the least certain rule used is containers.mp4 (inferred), so the score is a range",
+      "rule": "containers.mp4",
+      "severity": "info"
+     }
+    ],
+    "player": "kodi",
+    "score": 94.0,
+    "score_range": [
+     79.0,
+     100.0
+    ],
+    "subtitle_choice": "mov_text",
+    "verdict": "PLAYS_WELL"
+   }
+  },
+  {
+   "device": "sony_bravia_8_ii",
+   "fixture": "X:\\fixture\\dv81_mp4_ddp_atmos",
+   "player": "just_player",
+   "result": {
+    "audio_language": "eng",
+    "device": "sony_bravia_8_ii",
+    "effective_audio": "EAC3 6ch (Atmos bed only)",
+    "effective_hdr": "Dolby Vision",
+    "effective_hdr_class": "dolby_vision",
+    "evidence": "inferred",
+    "hints": [],
+    "issues": [
+     {
+      "code": "video_codec_note",
+      "confidence": "forum",
+      "message": "video codec hevc: Just Player plays HEVC Dolby Vision MKV on a BRAVIA 9 (same platform family)",
+      "rule": "video_codecs.hevc",
+      "severity": "info"
+     },
+     {
+      "code": "container_note",
+      "confidence": "inferred",
+      "message": "container mp4: not tested on this TV",
+      "rule": "containers.mp4",
+      "severity": "info"
+     },
+     {
+      "code": "hdr_uncertain",
+      "confidence": "inferred",
+      "message": "the picture path rests on inferred evidence only: the TV's decoder is expected to show profile 8.1 as Dolby Vision; not tested in Just Player on this TV; if it is not engaged you get HDR10",
+      "rule": "hdr_map.dv_p8_1",
+      "severity": "info"
+     },
+     {
+      "code": "unverified_path",
+      "confidence": "inferred",
+      "message": "the least certain rule used is containers.mp4 (inferred), so the score is a range",
+      "rule": "containers.mp4",
+      "severity": "info"
+     }
+    ],
+    "player": "just_player",
+    "score": 84.0,
+    "score_range": [
+     69.0,
+     99.0
+    ],
+    "subtitle_choice": "mov_text",
+    "verdict": "PLAYS_WELL"
+   }
+  },
+  {
+   "device": "vivobook_pro_16x",
+   "fixture": "X:\\fixture\\dv81_mp4_ddp_atmos",
+   "player": "vlc",
+   "result": {
+    "audio_language": "eng",
+    "device": "vivobook_pro_16x",
+    "effective_audio": "EAC3 6ch (Atmos bed only)",
+    "effective_hdr": "SDR (tone-mapped)",
+    "effective_hdr_class": "sdr",
+    "evidence": "inferred",
+    "hints": [],
+    "issues": [
+     {
+      "code": "video_codec_note",
+      "confidence": "reviewed",
+      "message": "video codec hevc: hardware decode on the AMD iGPU (HEVC 8/10-bit)",
+      "rule": "video_codecs.hevc",
+      "severity": "info"
+     },
+     {
+      "code": "container_note",
+      "confidence": "inferred",
+      "message": "container mp4: VLC plays it; no source for this exact build",
+      "rule": "containers.mp4",
+      "severity": "info"
+     },
+     {
+      "code": "hdr_display_limit",
+      "confidence": "inferred",
+      "message": "this display has no Dolby Vision; the file is shown as SDR (tone-mapped), the best this display can do. VLC tone-maps the HDR10 base layer to SDR on an SDR desktop, exactly as for an HDR10 file; whether Windows HDR is available on this panel is unconfirmed",
+      "rule": "hdr_map.dv_p8_1",
+      "severity": "info"
+     },
+     {
+      "code": "unverified_path",
+      "confidence": "inferred",
+      "message": "the least certain rule used is containers.mp4 (inferred), so the score is a range",
+      "rule": "containers.mp4",
+      "severity": "info"
+     }
+    ],
+    "player": "vlc",
+    "score": 76.0,
+    "score_range": [
+     61.0,
+     91.0
+    ],
+    "subtitle_choice": "mov_text",
+    "verdict": "PLAYS_WELL"
+   }
+  },
+  {
+   "device": "vivobook_pro_16x",
+   "fixture": "X:\\fixture\\dv81_mp4_ddp_atmos",
+   "player": "windows_player",
+   "result": {
+    "audio_language": "eng",
+    "device": "vivobook_pro_16x",
+    "effective_audio": "EAC3 6ch (unverified)",
+    "effective_hdr": "SDR (tone-mapped)",
+    "effective_hdr_class": "sdr",
+    "evidence": "unknown",
+    "hints": [],
+    "issues": [
+     {
+      "code": "video_codecs_risky",
+      "confidence": "reviewed",
+      "message": "video codec hevc may not play: needs the paid HEVC Video Extensions from the Microsoft Store",
+      "rule": "video_codecs.hevc",
+      "severity": "risk"
+     },
+     {
+      "code": "container_note",
+      "confidence": "inferred",
+      "message": "container mp4: plays MP4; no source for this exact build",
+      "rule": "containers.mp4",
+      "severity": "info"
+     },
+     {
+      "code": "hdr_display_limit",
+      "confidence": "inferred",
+      "message": "this display has no Dolby Vision; the file is shown as SDR (tone-mapped), the best this display can do. Dolby Vision needs a Dolby Vision display; the HDR10 base layer is tone-mapped to SDR as for an HDR10 file unless Windows HDR is on",
+      "rule": "hdr_map.dv_p8_1",
+      "severity": "info"
+     },
+     {
+      "code": "audio_unverified",
+      "confidence": "unknown",
+      "message": "whether this player decodes eac3 is unverified; it may be silent",
+      "rule": "audio.eac3",
+      "severity": "risk"
+     },
+     {
+      "code": "unverified_path",
+      "confidence": "unknown",
+      "message": "the least certain rule used is audio.eac3 (unknown), so the score is a range",
+      "rule": "audio.eac3",
+      "severity": "info"
+     }
+    ],
+    "player": "windows_player",
+    "score": 55.2,
+    "score_range": [
+     40.2,
+     70.2
+    ],
+    "subtitle_choice": "mov_text",
+    "verdict": "RISKY"
+   }
+  },
+  {
+   "device": "galaxy_tab_s9_ultra",
+   "fixture": "X:\\fixture\\dv7_truehd_compat",
+   "player": "vlc",
+   "result": {
+    "audio_language": "eng",
+    "device": "galaxy_tab_s9_ultra",
+    "effective_audio": "AC3 6ch",
+    "effective_hdr": "HDR10 (no Dolby Vision on this display)",
+    "effective_hdr_class": "hdr10",
+    "evidence": "inferred",
+    "hints": [
+     "dovi_tool mode 2 converts Dolby Vision profile 7 to profile 8.1 (the enhancement layer is dropped); a profile 8.1 or HDR10 release plays more predictably"
+    ],
+    "issues": [
+     {
+      "code": "video_codec_note",
+      "confidence": "reviewed",
+      "message": "video codec hevc: hardware decode on the Snapdragon 8 Gen 2",
+      "rule": "video_codecs.hevc",
+      "severity": "info"
+     },
+     {
+      "code": "container_note",
+      "confidence": "reviewed",
+      "message": "container matroska: Samsung lists MKV among the tablet's playable containers",
+      "rule": "containers.matroska",
+      "severity": "info"
+     },
+     {
+      "code": "hdr_display_limit",
+      "confidence": "inferred",
+      "message": "this display has no Dolby Vision; the file is shown as HDR10 (no Dolby Vision on this display), the best this display can do. base layer only; deduced from reports on other devices",
+      "rule": "hdr_map.dv_p7_fel",
+      "severity": "info"
+     },
+     {
+      "code": "lossless_not_used",
+      "confidence": "inferred",
+      "message": "a lossless track is present but this player cannot use it; another track is used",
+      "rule": "audio.ac3",
+      "severity": "info"
+     },
+     {
+      "code": "unverified_path",
+      "confidence": "inferred",
+      "message": "the least certain rule used is hdr_map.dv_p7_fel (inferred), so the score is a range",
+      "rule": "hdr_map.dv_p7_fel",
+      "severity": "info"
+     }
+    ],
+    "player": "vlc",
+    "score": 84.0,
+    "score_range": [
+     69.0,
+     99.0
+    ],
+    "subtitle_choice": "subrip",
+    "verdict": "PLAYS_WELL"
+   }
+  },
+  {
+   "device": "galaxy_tab_s9_ultra",
+   "fixture": "X:\\fixture\\dv7_truehd_compat",
+   "player": "samsung_video",
+   "result": {
+    "audio_language": "eng",
+    "device": "galaxy_tab_s9_ultra",
+    "effective_audio": "TRUEHD 8ch (unverified)",
+    "effective_hdr": "HDR10 (no Dolby Vision on this display)",
+    "effective_hdr_class": "hdr10",
+    "evidence": "unknown",
+    "hints": [
+     "dovi_tool mode 2 converts Dolby Vision profile 7 to profile 8.1 (the enhancement layer is dropped); a profile 8.1 or HDR10 release plays more predictably"
+    ],
+    "issues": [
+     {
+      "code": "video_codec_note",
+      "confidence": "inferred",
+      "message": "video codec hevc: Samsung's player uses the hardware decoders",
+      "rule": "video_codecs.hevc",
+      "severity": "info"
+     },
+     {
+      "code": "container_note",
+      "confidence": "reviewed",
+      "message": "container matroska: Samsung lists MKV among the tablet's playable containers",
+      "rule": "containers.matroska",
+      "severity": "info"
+     },
+     {
+      "code": "hdr_display_limit",
+      "confidence": "inferred",
+      "message": "this display has no Dolby Vision; the file is shown as HDR10 (no Dolby Vision on this display), the best this display can do. base layer only",
+      "rule": "hdr_map.dv_p7_fel",
+      "severity": "info"
+     },
+     {
+      "code": "audio_unverified",
+      "confidence": "unknown",
+      "message": "whether this player decodes truehd is unverified; it may be silent",
+      "rule": "audio.truehd",
+      "severity": "risk"
+     },
+     {
+      "code": "unverified_path",
+      "confidence": "unknown",
+      "message": "the least certain rule used is audio.truehd (unknown), so the score is a range",
+      "rule": "audio.truehd",
+      "severity": "info"
+     }
+    ],
+    "player": "samsung_video",
+    "score": 72.0,
+    "score_range": [
+     57.0,
+     87.0
+    ],
+    "subtitle_choice": "subrip",
+    "verdict": "RISKY"
+   }
+  },
+  {
+   "device": "sony_bravia_8_ii",
+   "fixture": "X:\\fixture\\dv7_truehd_compat",
+   "player": "builtin_usb",
+   "result": {
+    "audio_language": "eng",
+    "device": "sony_bravia_8_ii",
+    "effective_audio": "AC3 6ch",
+    "effective_hdr": "HDR10 (Dolby Vision layer ignored)",
+    "effective_hdr_class": "hdr10",
+    "evidence": "forum",
+    "hints": [
+     "dovi_tool mode 2 converts Dolby Vision profile 7 to profile 8.1 (the enhancement layer is dropped); a profile 8.1 or HDR10 release plays more predictably"
+    ],
+    "issues": [
+     {
+      "code": "video_codec_note",
+      "confidence": "official",
+      "message": "video codec hevc: HEVC Main/Main10 up to 4K@60 in MKV and MP4 (Sony help guide)",
+      "rule": "video_codecs.hevc",
+      "severity": "info"
+     },
+     {
+      "code": "container_note",
+      "confidence": "official",
+      "message": "container matroska: MKV with internal and external subtitles (Sony help guide)",
+      "rule": "containers.matroska",
+      "severity": "info"
+     },
+     {
+      "code": "hdr_downgrade",
+      "confidence": "forum",
+      "message": "Dolby Vision is not used on this player: HDR10 (Dolby Vision layer ignored). plays as HDR10, the enhancement layer is never rendered; some third-party apps hang (BRAVIA 9 report)",
+      "rule": "hdr_map.dv_p7_fel",
+      "severity": "warn"
+     },
+     {
+      "code": "lossless_not_used",
+      "confidence": "official",
+      "message": "a lossless track is present but this player cannot use it; another track is used",
+      "rule": "audio.ac3",
+      "severity": "info"
+     },
+     {
+      "code": "unverified_path",
+      "confidence": "forum",
+      "message": "the least certain rule used is hdr_map.dv_p7_fel (forum), so the score is a range",
+      "rule": "hdr_map.dv_p7_fel",
+      "severity": "info"
+     }
+    ],
+    "player": "builtin_usb",
+    "score": 78.0,
+    "score_range": [
+     63.0,
+     93.0
+    ],
+    "subtitle_choice": "subrip",
+    "verdict": "PLAYS_DEGRADED"
+   }
+  },
+  {
+   "device": "sony_bravia_8_ii",
+   "fixture": "X:\\fixture\\dv7_truehd_compat",
+   "player": "kodi",
+   "result": {
+    "audio_language": "eng",
+    "device": "sony_bravia_8_ii",
+    "effective_audio": "AC3 6ch",
+    "effective_hdr": "Dolby Vision",
+    "effective_hdr_class": "dolby_vision",
+    "evidence": "inferred",
+    "hints": [],
+    "issues": [
+     {
+      "code": "video_codec_note",
+      "confidence": "forum",
+      "message": "video codec hevc: Kodi 21.1 plays Dolby Vision HEVC MKV on a BRAVIA 9 (same platform family)",
+      "rule": "video_codecs.hevc",
+      "severity": "info"
+     },
+     {
+      "code": "container_note",
+      "confidence": "forum",
+      "message": "container matroska: MKV plays in Kodi on a BRAVIA 9 (same platform family)",
+      "rule": "containers.matroska",
+      "severity": "info"
+     },
+     {
+      "code": "hdr_uncertain",
+      "confidence": "forum",
+      "message": "the picture path rests on forum evidence only: base layer + RPU only; the enhancement layer is not rendered",
+      "rule": "hdr_map.dv_p7_fel",
+      "severity": "info"
+     },
+     {
+      "code": "lossless_not_used",
+      "confidence": "inferred",
+      "message": "a lossless track is present but this player cannot use it; another track is used",
+      "rule": "audio.ac3",
+      "severity": "info"
+     },
+     {
+      "code": "unverified_path",
+      "confidence": "inferred",
+      "message": "the least certain rule used is audio.ac3 (inferred), so the score is a range",
+      "rule": "audio.ac3",
+      "severity": "info"
+     }
+    ],
+    "player": "kodi",
+    "score": 88.0,
+    "score_range": [
+     73.0,
+     100.0
+    ],
+    "subtitle_choice": "hdmv_pgs_subtitle",
+    "verdict": "PLAYS_WELL"
+   }
+  },
+  {
+   "device": "sony_bravia_8_ii",
+   "fixture": "X:\\fixture\\dv7_truehd_compat",
+   "player": "just_player",
+   "result": {
+    "audio_language": "eng",
+    "device": "sony_bravia_8_ii",
+    "effective_audio": "TRUEHD 8ch (Atmos bed only)",
+    "effective_hdr": "HDR10 (Dolby Vision layer ignored)",
+    "effective_hdr_class": "hdr10",
+    "evidence": "forum",
+    "hints": [
+     "dovi_tool mode 2 converts Dolby Vision profile 7 to profile 8.1 (the enhancement layer is dropped); a profile 8.1 or HDR10 release plays more predictably"
+    ],
+    "issues": [
+     {
+      "code": "video_codec_note",
+      "confidence": "forum",
+      "message": "video codec hevc: Just Player plays HEVC Dolby Vision MKV on a BRAVIA 9 (same platform family)",
+      "rule": "video_codecs.hevc",
+      "severity": "info"
+     },
+     {
+      "code": "container_note",
+      "confidence": "forum",
+      "message": "container matroska: MKV plays in Just Player on a BRAVIA 9",
+      "rule": "containers.matroska",
+      "severity": "info"
+     },
+     {
+      "code": "hdr_downgrade",
+      "confidence": "forum",
+      "message": "Dolby Vision is not used on this player: HDR10 (Dolby Vision layer ignored). profile 7 files spin or fail to start in Just Player on a BRAVIA 9",
+      "rule": "hdr_map.dv_p7_fel",
+      "severity": "warn"
+     },
+     {
+      "code": "hang_risk",
+      "confidence": "forum",
+      "message": "playback may hang",
+      "rule": "hdr_map.dv_p7_fel",
+      "severity": "risk"
+     },
+     {
+      "code": "unverified_path",
+      "confidence": "forum",
+      "message": "the least certain rule used is video_codecs.hevc (forum), so the score is a range",
+      "rule": "video_codecs.hevc",
+      "severity": "info"
+     }
+    ],
+    "player": "just_player",
+    "score": 84.0,
+    "score_range": [
+     69.0,
+     99.0
+    ],
+    "subtitle_choice": "subrip",
+    "verdict": "RISKY"
+   }
+  },
+  {
+   "device": "vivobook_pro_16x",
+   "fixture": "X:\\fixture\\dv7_truehd_compat",
+   "player": "vlc",
+   "result": {
+    "audio_language": "eng",
+    "device": "vivobook_pro_16x",
+    "effective_audio": "TRUEHD 8ch (Atmos bed only)",
+    "effective_hdr": "SDR (tone-mapped)",
+    "effective_hdr_class": "sdr",
+    "evidence": "inferred",
+    "hints": [
+     "dovi_tool mode 2 converts Dolby Vision profile 7 to profile 8.1 (the enhancement layer is dropped); a profile 8.1 or HDR10 release plays more predictably"
+    ],
+    "issues": [
+     {
+      "code": "video_codec_note",
+      "confidence": "reviewed",
+      "message": "video codec hevc: hardware decode on the AMD iGPU (HEVC 8/10-bit)",
+      "rule": "video_codecs.hevc",
+      "severity": "info"
+     },
+     {
+      "code": "container_note",
+      "confidence": "inferred",
+      "message": "container matroska: VLC plays it; no source for this exact build",
+      "rule": "containers.matroska",
+      "severity": "info"
+     },
+     {
+      "code": "hdr_display_limit",
+      "confidence": "inferred",
+      "message": "this display has no Dolby Vision; the file is shown as SDR (tone-mapped), the best this display can do. VLC tone-maps to SDR on an SDR desktop; the enhancement layer is ignored",
+      "rule": "hdr_map.dv_p7_fel",
+      "severity": "info"
+     },
+     {
+      "code": "unverified_path",
+      "confidence": "inferred",
+      "message": "the least certain rule used is containers.matroska (inferred), so the score is a range",
+      "rule": "containers.matroska",
+      "severity": "info"
+     }
+    ],
+    "player": "vlc",
+    "score": 80.0,
+    "score_range": [
+     65.0,
+     95.0
+    ],
+    "subtitle_choice": "hdmv_pgs_subtitle",
+    "verdict": "PLAYS_WELL"
+   }
+  },
+  {
+   "device": "vivobook_pro_16x",
+   "fixture": "X:\\fixture\\dv7_truehd_compat",
+   "player": "windows_player",
+   "result": {
+    "audio_language": "eng",
+    "device": "vivobook_pro_16x",
+    "effective_audio": "TRUEHD 8ch (unverified)",
+    "effective_hdr": "SDR (tone-mapped)",
+    "effective_hdr_class": "sdr",
+    "evidence": "unknown",
+    "hints": [
+     "dovi_tool mode 2 converts Dolby Vision profile 7 to profile 8.1 (the enhancement layer is dropped); a profile 8.1 or HDR10 release plays more predictably"
+    ],
+    "issues": [
+     {
+      "code": "video_codecs_risky",
+      "confidence": "reviewed",
+      "message": "video codec hevc may not play: needs the paid HEVC Video Extensions from the Microsoft Store",
+      "rule": "video_codecs.hevc",
+      "severity": "risk"
+     },
+     {
+      "code": "container_note",
+      "confidence": "inferred",
+      "message": "container matroska: plays MKV; no source for this exact build",
+      "rule": "containers.matroska",
+      "severity": "info"
+     },
+     {
+      "code": "hdr_display_limit",
+      "confidence": "inferred",
+      "message": "this display has no Dolby Vision; the file is shown as SDR (tone-mapped), the best this display can do. profile 7 is not handled by the Dolby Vision extension; SDR output unless Windows HDR is on",
+      "rule": "hdr_map.dv_p7_fel",
+      "severity": "info"
+     },
+     {
+      "code": "audio_unverified",
+      "confidence": "unknown",
+      "message": "whether this player decodes truehd is unverified; it may be silent",
+      "rule": "audio.truehd",
+      "severity": "risk"
+     },
+     {
+      "code": "unverified_path",
+      "confidence": "unknown",
+      "message": "the least certain rule used is audio.truehd (unknown), so the score is a range",
+      "rule": "audio.truehd",
+      "severity": "info"
+     }
+    ],
+    "player": "windows_player",
+    "score": 49.0,
+    "score_range": [
+     34.0,
+     64.0
+    ],
+    "subtitle_choice": "hdmv_pgs_subtitle",
+    "verdict": "RISKY"
+   }
+  },
+  {
+   "device": "galaxy_tab_s9_ultra",
+   "fixture": "X:\\fixture\\av1_opus",
+   "player": "vlc",
+   "result": {
+    "audio_language": "eng",
+    "device": "galaxy_tab_s9_ultra",
+    "effective_audio": "OPUS 6ch",
+    "effective_hdr": "SDR",
+    "effective_hdr_class": "sdr",
+    "evidence": "unknown",
+    "hints": [],
+    "issues": [
+     {
+      "code": "video_codec_note",
+      "confidence": "inferred",
+      "message": "video codec av1: hardware AV1 on the Snapdragon 8 Gen 2; 10-bit AV1 decode is implied, not stated",
+      "rule": "video_codecs.av1",
+      "severity": "info"
+     },
+     {
+      "code": "container_note",
+      "confidence": "reviewed",
+      "message": "container matroska: Samsung lists MKV among the tablet's playable containers",
+      "rule": "containers.matroska",
+      "severity": "info"
+     },
+     {
+      "code": "unverified_path",
+      "confidence": "unknown",
+      "message": "the least certain rule used is subtitles.hdmv_pgs_subtitle (unknown), so the score is a range",
+      "rule": "subtitles.hdmv_pgs_subtitle",
+      "severity": "info"
+     }
+    ],
+    "player": "vlc",
+    "score": 77.0,
+    "score_range": [
+     62.0,
+     92.0
+    ],
+    "subtitle_choice": "hdmv_pgs_subtitle",
+    "verdict": "PLAYS_WELL"
+   }
+  },
+  {
+   "device": "galaxy_tab_s9_ultra",
+   "fixture": "X:\\fixture\\av1_opus",
+   "player": "samsung_video",
+   "result": {
+    "audio_language": "eng",
+    "device": "galaxy_tab_s9_ultra",
+    "effective_audio": "OPUS 6ch",
+    "effective_hdr": "SDR",
+    "effective_hdr_class": "sdr",
+    "evidence": "unknown",
+    "hints": [],
+    "issues": [
+     {
+      "code": "video_codecs_risky",
+      "confidence": "unknown",
+      "message": "video codec av1 may not play: AV1 in Samsung Video is unverified",
+      "rule": "video_codecs.av1",
+      "severity": "risk"
+     },
+     {
+      "code": "container_note",
+      "confidence": "reviewed",
+      "message": "container matroska: Samsung lists MKV among the tablet's playable containers",
+      "rule": "containers.matroska",
+      "severity": "info"
+     },
+     {
+      "code": "hdr_uncertain",
+      "confidence": "inferred",
+      "message": "the picture path rests on inferred evidence only: not tested",
+      "rule": "hdr_map.sdr",
+      "severity": "info"
+     },
+     {
+      "code": "unverified_path",
+      "confidence": "unknown",
+      "message": "the least certain rule used is video_codecs.av1 (unknown), so the score is a range",
+      "rule": "video_codecs.av1",
+      "severity": "info"
+     }
+    ],
+    "player": "samsung_video",
+    "score": 65.8,
+    "score_range": [
+     50.8,
+     80.8
+    ],
+    "subtitle_choice": "hdmv_pgs_subtitle",
+    "verdict": "RISKY"
+   }
+  },
+  {
+   "device": "sony_bravia_8_ii",
+   "fixture": "X:\\fixture\\av1_opus",
+   "player": "builtin_usb",
+   "result": {
+    "audio_language": "eng",
+    "device": "sony_bravia_8_ii",
+    "effective_audio": "OPUS 6ch (unverified)",
+    "effective_hdr": "SDR",
+    "effective_hdr_class": "sdr",
+    "evidence": "unknown",
+    "hints": [
+     "PGS (picture) subtitles: convert them to SRT (for example with Subtitle Edit's OCR) or use a player that shows PGS"
+    ],
+    "issues": [
+     {
+      "code": "video_codecs_risky",
+      "confidence": "reviewed",
+      "message": "video codec av1 may not play: AV1 is not in Sony's USB format table; Sony said in 2021 that AV1 hardware decode is for streaming apps only",
+      "rule": "video_codecs.av1",
+      "severity": "risk"
+     },
+     {
+      "code": "container_note",
+      "confidence": "official",
+      "message": "container matroska: MKV with internal and external subtitles (Sony help guide)",
+      "rule": "containers.matroska",
+      "severity": "info"
+     },
+     {
+      "code": "audio_unverified",
+      "confidence": "unknown",
+      "message": "whether this player decodes opus is unverified; it may be silent",
+      "rule": "audio.opus",
+      "severity": "risk"
+     },
+     {
+      "code": "no_usable_subtitles",
+      "confidence": "inferred",
+      "message": "the embedded subtitles (hdmv_pgs_subtitle) will not show on this player",
+      "rule": "subtitles.hdmv_pgs_subtitle",
+      "severity": "warn"
+     },
+     {
+      "code": "unverified_path",
+      "confidence": "unknown",
+      "message": "the least certain rule used is audio.opus (unknown), so the score is a range",
+      "rule": "audio.opus",
+      "severity": "info"
+     }
+    ],
+    "player": "builtin_usb",
+    "score": 58.8,
+    "score_range": [
+     43.8,
+     73.8
+    ],
+    "subtitle_choice": null,
+    "verdict": "RISKY"
+   }
+  },
+  {
+   "device": "sony_bravia_8_ii",
+   "fixture": "X:\\fixture\\av1_opus",
+   "player": "kodi",
+   "result": {
+    "audio_language": "eng",
+    "device": "sony_bravia_8_ii",
+    "effective_audio": "OPUS 6ch",
+    "effective_hdr": "SDR",
+    "effective_hdr_class": "sdr",
+    "evidence": "unknown",
+    "hints": [],
+    "issues": [
+     {
+      "code": "video_codecs_risky",
+      "confidence": "unknown",
+      "message": "video codec av1 may not play: AV1 in third-party apps on this TV is unverified",
+      "rule": "video_codecs.av1",
+      "severity": "risk"
+     },
+     {
+      "code": "container_note",
+      "confidence": "forum",
+      "message": "container matroska: MKV plays in Kodi on a BRAVIA 9 (same platform family)",
+      "rule": "containers.matroska",
+      "severity": "info"
+     },
+     {
+      "code": "hdr_uncertain",
+      "confidence": "inferred",
+      "message": "the picture path rests on inferred evidence only: not tested on this TV",
+      "rule": "hdr_map.sdr",
+      "severity": "info"
+     },
+     {
+      "code": "unverified_path",
+      "confidence": "unknown",
+      "message": "the least certain rule used is video_codecs.av1 (unknown), so the score is a range",
+      "rule": "video_codecs.av1",
+      "severity": "info"
+     }
+    ],
+    "player": "kodi",
+    "score": 70.8,
+    "score_range": [
+     55.8,
+     85.8
+    ],
+    "subtitle_choice": "hdmv_pgs_subtitle",
+    "verdict": "RISKY"
+   }
+  },
+  {
+   "device": "sony_bravia_8_ii",
+   "fixture": "X:\\fixture\\av1_opus",
+   "player": "just_player",
+   "result": {
+    "audio_language": "eng",
+    "device": "sony_bravia_8_ii",
+    "effective_audio": "OPUS 6ch",
+    "effective_hdr": "SDR",
+    "effective_hdr_class": "sdr",
+    "evidence": "unknown",
+    "hints": [],
+    "issues": [
+     {
+      "code": "video_codecs_risky",
+      "confidence": "unknown",
+      "message": "video codec av1 may not play: AV1 in third-party apps on this TV is unverified",
+      "rule": "video_codecs.av1",
+      "severity": "risk"
+     },
+     {
+      "code": "container_note",
+      "confidence": "forum",
+      "message": "container matroska: MKV plays in Just Player on a BRAVIA 9",
+      "rule": "containers.matroska",
+      "severity": "info"
+     },
+     {
+      "code": "hdr_uncertain",
+      "confidence": "inferred",
+      "message": "the picture path rests on inferred evidence only: not tested on this TV",
+      "rule": "hdr_map.sdr",
+      "severity": "info"
+     },
+     {
+      "code": "unverified_path",
+      "confidence": "unknown",
+      "message": "the least certain rule used is video_codecs.av1 (unknown), so the score is a range",
+      "rule": "video_codecs.av1",
+      "severity": "info"
+     }
+    ],
+    "player": "just_player",
+    "score": 65.8,
+    "score_range": [
+     50.8,
+     80.8
+    ],
+    "subtitle_choice": "hdmv_pgs_subtitle",
+    "verdict": "RISKY"
+   }
+  },
+  {
+   "device": "vivobook_pro_16x",
+   "fixture": "X:\\fixture\\av1_opus",
+   "player": "vlc",
+   "result": {
+    "audio_language": "eng",
+    "device": "vivobook_pro_16x",
+    "effective_audio": "OPUS 6ch",
+    "effective_hdr": "SDR",
+    "effective_hdr_class": "sdr",
+    "evidence": "inferred",
+    "hints": [],
+    "issues": [
+     {
+      "code": "video_codec_note",
+      "confidence": "inferred",
+      "message": "video codec av1: software decode unless VLC is pinned to the NVIDIA GPU (which decodes AV1 in hardware); CPU headroom for 10-bit high bitrates is unknown",
+      "rule": "video_codecs.av1",
+      "severity": "info"
+     },
+     {
+      "code": "container_note",
+      "confidence": "inferred",
+      "message": "container matroska: VLC plays it; no source for this exact build",
+      "rule": "containers.matroska",
+      "severity": "info"
+     },
+     {
+      "code": "hdr_uncertain",
+      "confidence": "inferred",
+      "message": "the picture path rests on inferred evidence only: SDR plays on any display",
+      "rule": "hdr_map.sdr",
+      "severity": "info"
+     },
+     {
+      "code": "unverified_path",
+      "confidence": "inferred",
+      "message": "the least certain rule used is video_codecs.av1 (inferred), so the score is a range",
+      "rule": "video_codecs.av1",
+      "severity": "info"
+     }
+    ],
+    "player": "vlc",
+    "score": 82.0,
+    "score_range": [
+     67.0,
+     97.0
+    ],
+    "subtitle_choice": "hdmv_pgs_subtitle",
+    "verdict": "PLAYS_WELL"
+   }
+  },
+  {
+   "device": "vivobook_pro_16x",
+   "fixture": "X:\\fixture\\av1_opus",
+   "player": "windows_player",
+   "result": {
+    "audio_language": "eng",
+    "device": "vivobook_pro_16x",
+    "effective_audio": "OPUS 6ch (unverified)",
+    "effective_hdr": "SDR",
+    "effective_hdr_class": "sdr",
+    "evidence": "unknown",
+    "hints": [],
+    "issues": [
+     {
+      "code": "video_codecs_risky",
+      "confidence": "inferred",
+      "message": "video codec av1 may not play: needs the AV1 Video Extension from the Microsoft Store",
+      "rule": "video_codecs.av1",
+      "severity": "risk"
+     },
+     {
+      "code": "container_note",
+      "confidence": "inferred",
+      "message": "container matroska: plays MKV; no source for this exact build",
+      "rule": "containers.matroska",
+      "severity": "info"
+     },
+     {
+      "code": "hdr_uncertain",
+      "confidence": "inferred",
+      "message": "the picture path rests on inferred evidence only: SDR plays on any display",
+      "rule": "hdr_map.sdr",
+      "severity": "info"
+     },
+     {
+      "code": "audio_unverified",
+      "confidence": "unknown",
+      "message": "whether this player decodes opus is unverified; it may be silent",
+      "rule": "audio.opus",
+      "severity": "risk"
+     },
+     {
+      "code": "unverified_path",
+      "confidence": "unknown",
+      "message": "the least certain rule used is audio.opus (unknown), so the score is a range",
+      "rule": "audio.opus",
+      "severity": "info"
+     }
+    ],
+    "player": "windows_player",
+    "score": 53.8,
+    "score_range": [
+     38.8,
+     68.8
+    ],
+    "subtitle_choice": "hdmv_pgs_subtitle",
+    "verdict": "RISKY"
+   }
+  },
+  {
+   "device": "galaxy_tab_s9_ultra",
+   "fixture": "X:\\fixture\\lpcm_only",
+   "player": "vlc",
+   "result": {
+    "audio_language": "eng",
+    "device": "galaxy_tab_s9_ultra",
+    "effective_audio": "PCM 6ch",
+    "effective_hdr": "HDR10",
+    "effective_hdr_class": "hdr10",
+    "evidence": "forum",
+    "hints": [],
+    "issues": [
+     {
+      "code": "video_codec_note",
+      "confidence": "reviewed",
+      "message": "video codec hevc: hardware decode on the Snapdragon 8 Gen 2",
+      "rule": "video_codecs.hevc",
+      "severity": "info"
+     },
+     {
+      "code": "container_note",
+      "confidence": "reviewed",
+      "message": "container matroska: Samsung lists MKV among the tablet's playable containers",
+      "rule": "containers.matroska",
+      "severity": "info"
+     },
+     {
+      "code": "hdr_uncertain",
+      "confidence": "forum",
+      "message": "the picture path rests on forum evidence only: VLC for Android has washed-out HDR reports",
+      "rule": "hdr_map.hdr10",
+      "severity": "info"
+     },
+     {
+      "code": "unverified_path",
+      "confidence": "forum",
+      "message": "the least certain rule used is hdr_map.hdr10 (forum), so the score is a range",
+      "rule": "hdr_map.hdr10",
+      "severity": "info"
+     }
+    ],
+    "player": "vlc",
+    "score": 94.0,
+    "score_range": [
+     79.0,
+     100.0
+    ],
+    "subtitle_choice": null,
+    "verdict": "PLAYS_WELL"
+   }
+  },
+  {
+   "device": "galaxy_tab_s9_ultra",
+   "fixture": "X:\\fixture\\lpcm_only",
+   "player": "samsung_video",
+   "result": {
+    "audio_language": "eng",
+    "device": "galaxy_tab_s9_ultra",
+    "effective_audio": "PCM 6ch",
+    "effective_hdr": "HDR10",
+    "effective_hdr_class": "hdr10",
+    "evidence": "inferred",
+    "hints": [],
+    "issues": [
+     {
+      "code": "video_codec_note",
+      "confidence": "inferred",
+      "message": "video codec hevc: Samsung's player uses the hardware decoders",
+      "rule": "video_codecs.hevc",
+      "severity": "info"
+     },
+     {
+      "code": "container_note",
+      "confidence": "reviewed",
+      "message": "container matroska: Samsung lists MKV among the tablet's playable containers",
+      "rule": "containers.matroska",
+      "severity": "info"
+     },
+     {
+      "code": "hdr_uncertain",
+      "confidence": "inferred",
+      "message": "the picture path rests on inferred evidence only: not tested",
+      "rule": "hdr_map.hdr10",
+      "severity": "info"
+     },
+     {
+      "code": "unverified_path",
+      "confidence": "inferred",
+      "message": "the least certain rule used is video_codecs.hevc (inferred), so the score is a range",
+      "rule": "video_codecs.hevc",
+      "severity": "info"
+     }
+    ],
+    "player": "samsung_video",
+    "score": 94.0,
+    "score_range": [
+     79.0,
+     100.0
+    ],
+    "subtitle_choice": null,
+    "verdict": "PLAYS_WELL"
+   }
+  },
+  {
+   "device": "sony_bravia_8_ii",
+   "fixture": "X:\\fixture\\lpcm_only",
+   "player": "builtin_usb",
+   "result": {
+    "audio_language": "eng",
+    "device": "sony_bravia_8_ii",
+    "effective_audio": "PCM 6ch (unverified)",
+    "effective_hdr": "HDR10",
+    "effective_hdr_class": "hdr10",
+    "evidence": "unknown",
+    "hints": [],
+    "issues": [
+     {
+      "code": "video_codec_note",
+      "confidence": "official",
+      "message": "video codec hevc: HEVC Main/Main10 up to 4K@60 in MKV and MP4 (Sony help guide)",
+      "rule": "video_codecs.hevc",
+      "severity": "info"
+     },
+     {
+      "code": "container_note",
+      "confidence": "official",
+      "message": "container matroska: MKV with internal and external subtitles (Sony help guide)",
+      "rule": "containers.matroska",
+      "severity": "info"
+     },
+     {
+      "code": "audio_unverified",
+      "confidence": "unknown",
+      "message": "whether this player decodes pcm is unverified; it may be silent",
+      "rule": "audio.pcm",
+      "severity": "risk"
+     },
+     {
+      "code": "unverified_path",
+      "confidence": "unknown",
+      "message": "the least certain rule used is audio.pcm (unknown), so the score is a range",
+      "rule": "audio.pcm",
+      "severity": "info"
+     }
+    ],
+    "player": "builtin_usb",
+    "score": 76.0,
+    "score_range": [
+     61.0,
+     91.0
+    ],
+    "subtitle_choice": null,
+    "verdict": "RISKY"
+   }
+  },
+  {
+   "device": "sony_bravia_8_ii",
+   "fixture": "X:\\fixture\\lpcm_only",
+   "player": "kodi",
+   "result": {
+    "audio_language": "eng",
+    "device": "sony_bravia_8_ii",
+    "effective_audio": "PCM 6ch",
+    "effective_hdr": "HDR10",
+    "effective_hdr_class": "hdr10",
+    "evidence": "inferred",
+    "hints": [],
+    "issues": [
+     {
+      "code": "video_codec_note",
+      "confidence": "forum",
+      "message": "video codec hevc: Kodi 21.1 plays Dolby Vision HEVC MKV on a BRAVIA 9 (same platform family)",
+      "rule": "video_codecs.hevc",
+      "severity": "info"
+     },
+     {
+      "code": "container_note",
+      "confidence": "forum",
+      "message": "container matroska: MKV plays in Kodi on a BRAVIA 9 (same platform family)",
+      "rule": "containers.matroska",
+      "severity": "info"
+     },
+     {
+      "code": "hdr_uncertain",
+      "confidence": "forum",
+      "message": "the picture path rests on forum evidence only: HDR10 is reported from third-party players on a BRAVIA 9",
+      "rule": "hdr_map.hdr10",
+      "severity": "info"
+     },
+     {
+      "code": "unverified_path",
+      "confidence": "inferred",
+      "message": "the least certain rule used is audio.pcm (inferred), so the score is a range",
+      "rule": "audio.pcm",
+      "severity": "info"
+     }
+    ],
+    "player": "kodi",
+    "score": 94.0,
+    "score_range": [
+     79.0,
+     100.0
+    ],
+    "subtitle_choice": null,
+    "verdict": "PLAYS_WELL"
+   }
+  },
+  {
+   "device": "sony_bravia_8_ii",
+   "fixture": "X:\\fixture\\lpcm_only",
+   "player": "just_player",
+   "result": {
+    "audio_language": "eng",
+    "device": "sony_bravia_8_ii",
+    "effective_audio": "PCM 6ch",
+    "effective_hdr": "HDR10",
+    "effective_hdr_class": "hdr10",
+    "evidence": "inferred",
+    "hints": [],
+    "issues": [
+     {
+      "code": "video_codec_note",
+      "confidence": "forum",
+      "message": "video codec hevc: Just Player plays HEVC Dolby Vision MKV on a BRAVIA 9 (same platform family)",
+      "rule": "video_codecs.hevc",
+      "severity": "info"
+     },
+     {
+      "code": "container_note",
+      "confidence": "forum",
+      "message": "container matroska: MKV plays in Just Player on a BRAVIA 9",
+      "rule": "containers.matroska",
+      "severity": "info"
+     },
+     {
+      "code": "hdr_uncertain",
+      "confidence": "inferred",
+      "message": "the picture path rests on inferred evidence only: not tested on this TV",
+      "rule": "hdr_map.hdr10",
+      "severity": "info"
+     },
+     {
+      "code": "unverified_path",
+      "confidence": "inferred",
+      "message": "the least certain rule used is hdr_map.hdr10 (inferred), so the score is a range",
+      "rule": "hdr_map.hdr10",
+      "severity": "info"
+     }
+    ],
+    "player": "just_player",
+    "score": 94.0,
+    "score_range": [
+     79.0,
+     100.0
+    ],
+    "subtitle_choice": null,
+    "verdict": "PLAYS_WELL"
+   }
+  },
+  {
+   "device": "vivobook_pro_16x",
+   "fixture": "X:\\fixture\\lpcm_only",
+   "player": "vlc",
+   "result": {
+    "audio_language": "eng",
+    "device": "vivobook_pro_16x",
+    "effective_audio": "PCM 6ch",
+    "effective_hdr": "SDR (tone-mapped)",
+    "effective_hdr_class": "sdr",
+    "evidence": "inferred",
+    "hints": [],
+    "issues": [
+     {
+      "code": "video_codec_note",
+      "confidence": "reviewed",
+      "message": "video codec hevc: hardware decode on the AMD iGPU (HEVC 8/10-bit)",
+      "rule": "video_codecs.hevc",
+      "severity": "info"
+     },
+     {
+      "code": "container_note",
+      "confidence": "inferred",
+      "message": "container matroska: VLC plays it; no source for this exact build",
+      "rule": "containers.matroska",
+      "severity": "info"
+     },
+     {
+      "code": "hdr_tonemapped",
+      "confidence": "inferred",
+      "message": "HDR10 is shown tone-mapped to SDR on this player. VLC tone-maps to SDR on an SDR desktop; HDR output needs Windows HDR on, which is unconfirmed on this panel",
+      "rule": "hdr_map.hdr10",
+      "severity": "info"
+     },
+     {
+      "code": "unverified_path",
+      "confidence": "inferred",
+      "message": "the least certain rule used is containers.matroska (inferred), so the score is a range",
+      "rule": "containers.matroska",
+      "severity": "info"
+     }
+    ],
+    "player": "vlc",
+    "score": 82.0,
+    "score_range": [
+     67.0,
+     97.0
+    ],
+    "subtitle_choice": null,
+    "verdict": "PLAYS_WELL"
+   }
+  },
+  {
+   "device": "vivobook_pro_16x",
+   "fixture": "X:\\fixture\\lpcm_only",
+   "player": "windows_player",
+   "result": {
+    "audio_language": "eng",
+    "device": "vivobook_pro_16x",
+    "effective_audio": "PCM 6ch",
+    "effective_hdr": "SDR (tone-mapped)",
+    "effective_hdr_class": "sdr",
+    "evidence": "inferred",
+    "hints": [],
+    "issues": [
+     {
+      "code": "video_codecs_risky",
+      "confidence": "reviewed",
+      "message": "video codec hevc may not play: needs the paid HEVC Video Extensions from the Microsoft Store",
+      "rule": "video_codecs.hevc",
+      "severity": "risk"
+     },
+     {
+      "code": "container_note",
+      "confidence": "inferred",
+      "message": "container matroska: plays MKV; no source for this exact build",
+      "rule": "containers.matroska",
+      "severity": "info"
+     },
+     {
+      "code": "hdr_tonemapped",
+      "confidence": "inferred",
+      "message": "HDR10 is shown tone-mapped to SDR on this player. HDR output needs Windows HDR on, which is unconfirmed on this panel",
+      "rule": "hdr_map.hdr10",
+      "severity": "info"
+     },
+     {
+      "code": "unverified_path",
+      "confidence": "inferred",
+      "message": "the least certain rule used is containers.matroska (inferred), so the score is a range",
+      "rule": "containers.matroska",
+      "severity": "info"
+     }
+    ],
+    "player": "windows_player",
+    "score": 73.2,
+    "score_range": [
+     58.2,
+     88.2
+    ],
+    "subtitle_choice": null,
+    "verdict": "RISKY"
+   }
+  },
+  {
+   "device": "galaxy_tab_s9_ultra",
+   "fixture": "X:\\fixture\\pgs_only_subs",
+   "player": "vlc",
+   "result": {
+    "audio_language": "eng",
+    "device": "galaxy_tab_s9_ultra",
+    "effective_audio": "EAC3 6ch",
+    "effective_hdr": "HDR10",
+    "effective_hdr_class": "hdr10",
+    "evidence": "unknown",
+    "hints": [],
+    "issues": [
+     {
+      "code": "video_codec_note",
+      "confidence": "reviewed",
+      "message": "video codec hevc: hardware decode on the Snapdragon 8 Gen 2",
+      "rule": "video_codecs.hevc",
+      "severity": "info"
+     },
+     {
+      "code": "container_note",
+      "confidence": "reviewed",
+      "message": "container matroska: Samsung lists MKV among the tablet's playable containers",
+      "rule": "containers.matroska",
+      "severity": "info"
+     },
+     {
+      "code": "hdr_uncertain",
+      "confidence": "forum",
+      "message": "the picture path rests on forum evidence only: VLC for Android has washed-out HDR reports",
+      "rule": "hdr_map.hdr10",
+      "severity": "info"
+     },
+     {
+      "code": "unverified_path",
+      "confidence": "unknown",
+      "message": "the least certain rule used is subtitles.hdmv_pgs_subtitle (unknown), so the score is a range",
+      "rule": "subtitles.hdmv_pgs_subtitle",
+      "severity": "info"
+     }
+    ],
+    "player": "vlc",
+    "score": 83.0,
+    "score_range": [
+     68.0,
+     98.0
+    ],
+    "subtitle_choice": "hdmv_pgs_subtitle",
+    "verdict": "PLAYS_WELL"
+   }
+  },
+  {
+   "device": "galaxy_tab_s9_ultra",
+   "fixture": "X:\\fixture\\pgs_only_subs",
+   "player": "samsung_video",
+   "result": {
+    "audio_language": "eng",
+    "device": "galaxy_tab_s9_ultra",
+    "effective_audio": "EAC3 6ch (unverified)",
+    "effective_hdr": "HDR10",
+    "effective_hdr_class": "hdr10",
+    "evidence": "unknown",
+    "hints": [],
+    "issues": [
+     {
+      "code": "video_codec_note",
+      "confidence": "inferred",
+      "message": "video codec hevc: Samsung's player uses the hardware decoders",
+      "rule": "video_codecs.hevc",
+      "severity": "info"
+     },
+     {
+      "code": "container_note",
+      "confidence": "reviewed",
+      "message": "container matroska: Samsung lists MKV among the tablet's playable containers",
+      "rule": "containers.matroska",
+      "severity": "info"
+     },
+     {
+      "code": "hdr_uncertain",
+      "confidence": "inferred",
+      "message": "the picture path rests on inferred evidence only: not tested",
+      "rule": "hdr_map.hdr10",
+      "severity": "info"
+     },
+     {
+      "code": "audio_unverified",
+      "confidence": "unknown",
+      "message": "whether this player decodes eac3 is unverified; it may be silent",
+      "rule": "audio.eac3",
+      "severity": "risk"
+     },
+     {
+      "code": "unverified_path",
+      "confidence": "unknown",
+      "message": "the least certain rule used is audio.eac3 (unknown), so the score is a range",
+      "rule": "audio.eac3",
+      "severity": "info"
+     }
+    ],
+    "player": "samsung_video",
+    "score": 71.0,
+    "score_range": [
+     56.0,
+     86.0
+    ],
+    "subtitle_choice": "hdmv_pgs_subtitle",
+    "verdict": "RISKY"
+   }
+  },
+  {
+   "device": "sony_bravia_8_ii",
+   "fixture": "X:\\fixture\\pgs_only_subs",
+   "player": "builtin_usb",
+   "result": {
+    "audio_language": "eng",
+    "device": "sony_bravia_8_ii",
+    "effective_audio": "EAC3 6ch",
+    "effective_hdr": "HDR10",
+    "effective_hdr_class": "hdr10",
+    "evidence": "official",
+    "hints": [
+     "PGS (picture) subtitles: convert them to SRT (for example with Subtitle Edit's OCR) or use a player that shows PGS"
+    ],
+    "issues": [
+     {
+      "code": "video_codec_note",
+      "confidence": "official",
+      "message": "video codec hevc: HEVC Main/Main10 up to 4K@60 in MKV and MP4 (Sony help guide)",
+      "rule": "video_codecs.hevc",
+      "severity": "info"
+     },
+     {
+      "code": "container_note",
+      "confidence": "official",
+      "message": "container matroska: MKV with internal and external subtitles (Sony help guide)",
+      "rule": "containers.matroska",
+      "severity": "info"
+     },
+     {
+      "code": "no_usable_subtitles",
+      "confidence": "inferred",
+      "message": "the embedded subtitles (hdmv_pgs_subtitle) will not show on this player",
+      "rule": "subtitles.hdmv_pgs_subtitle",
+      "severity": "warn"
+     }
+    ],
+    "player": "builtin_usb",
+    "score": 88.0,
+    "score_range": [
+     88.0,
+     88.0
+    ],
+    "subtitle_choice": null,
+    "verdict": "PLAYS_WELL"
+   }
+  },
+  {
+   "device": "sony_bravia_8_ii",
+   "fixture": "X:\\fixture\\pgs_only_subs",
+   "player": "kodi",
+   "result": {
+    "audio_language": "eng",
+    "device": "sony_bravia_8_ii",
+    "effective_audio": "EAC3 6ch",
+    "effective_hdr": "HDR10",
+    "effective_hdr_class": "hdr10",
+    "evidence": "inferred",
+    "hints": [],
+    "issues": [
+     {
+      "code": "video_codec_note",
+      "confidence": "forum",
+      "message": "video codec hevc: Kodi 21.1 plays Dolby Vision HEVC MKV on a BRAVIA 9 (same platform family)",
+      "rule": "video_codecs.hevc",
+      "severity": "info"
+     },
+     {
+      "code": "container_note",
+      "confidence": "forum",
+      "message": "container matroska: MKV plays in Kodi on a BRAVIA 9 (same platform family)",
+      "rule": "containers.matroska",
+      "severity": "info"
+     },
+     {
+      "code": "hdr_uncertain",
+      "confidence": "forum",
+      "message": "the picture path rests on forum evidence only: HDR10 is reported from third-party players on a BRAVIA 9",
+      "rule": "hdr_map.hdr10",
+      "severity": "info"
+     },
+     {
+      "code": "unverified_path",
+      "confidence": "inferred",
+      "message": "the least certain rule used is audio.eac3 (inferred), so the score is a range",
+      "rule": "audio.eac3",
+      "severity": "info"
+     }
+    ],
+    "player": "kodi",
+    "score": 88.0,
+    "score_range": [
+     73.0,
+     100.0
+    ],
+    "subtitle_choice": "hdmv_pgs_subtitle",
+    "verdict": "PLAYS_WELL"
+   }
+  },
+  {
+   "device": "sony_bravia_8_ii",
+   "fixture": "X:\\fixture\\pgs_only_subs",
+   "player": "just_player",
+   "result": {
+    "audio_language": "eng",
+    "device": "sony_bravia_8_ii",
+    "effective_audio": "EAC3 6ch",
+    "effective_hdr": "HDR10",
+    "effective_hdr_class": "hdr10",
+    "evidence": "unknown",
+    "hints": [],
+    "issues": [
+     {
+      "code": "video_codec_note",
+      "confidence": "forum",
+      "message": "video codec hevc: Just Player plays HEVC Dolby Vision MKV on a BRAVIA 9 (same platform family)",
+      "rule": "video_codecs.hevc",
+      "severity": "info"
+     },
+     {
+      "code": "container_note",
+      "confidence": "forum",
+      "message": "container matroska: MKV plays in Just Player on a BRAVIA 9",
+      "rule": "containers.matroska",
+      "severity": "info"
+     },
+     {
+      "code": "hdr_uncertain",
+      "confidence": "inferred",
+      "message": "the picture path rests on inferred evidence only: not tested on this TV",
+      "rule": "hdr_map.hdr10",
+      "severity": "info"
+     },
+     {
+      "code": "unverified_path",
+      "confidence": "unknown",
+      "message": "the least certain rule used is subtitles.hdmv_pgs_subtitle (unknown), so the score is a range",
+      "rule": "subtitles.hdmv_pgs_subtitle",
+      "severity": "info"
+     }
+    ],
+    "player": "just_player",
+    "score": 83.0,
+    "score_range": [
+     68.0,
+     98.0
+    ],
+    "subtitle_choice": "hdmv_pgs_subtitle",
+    "verdict": "PLAYS_WELL"
+   }
+  },
+  {
+   "device": "vivobook_pro_16x",
+   "fixture": "X:\\fixture\\pgs_only_subs",
+   "player": "vlc",
+   "result": {
+    "audio_language": "eng",
+    "device": "vivobook_pro_16x",
+    "effective_audio": "EAC3 6ch",
+    "effective_hdr": "SDR (tone-mapped)",
+    "effective_hdr_class": "sdr",
+    "evidence": "inferred",
+    "hints": [],
+    "issues": [
+     {
+      "code": "video_codec_note",
+      "confidence": "reviewed",
+      "message": "video codec hevc: hardware decode on the AMD iGPU (HEVC 8/10-bit)",
+      "rule": "video_codecs.hevc",
+      "severity": "info"
+     },
+     {
+      "code": "container_note",
+      "confidence": "inferred",
+      "message": "container matroska: VLC plays it; no source for this exact build",
+      "rule": "containers.matroska",
+      "severity": "info"
+     },
+     {
+      "code": "hdr_tonemapped",
+      "confidence": "inferred",
+      "message": "HDR10 is shown tone-mapped to SDR on this player. VLC tone-maps to SDR on an SDR desktop; HDR output needs Windows HDR on, which is unconfirmed on this panel",
+      "rule": "hdr_map.hdr10",
+      "severity": "info"
+     },
+     {
+      "code": "unverified_path",
+      "confidence": "inferred",
+      "message": "the least certain rule used is containers.matroska (inferred), so the score is a range",
+      "rule": "containers.matroska",
+      "severity": "info"
+     }
+    ],
+    "player": "vlc",
+    "score": 76.0,
+    "score_range": [
+     61.0,
+     91.0
+    ],
+    "subtitle_choice": "hdmv_pgs_subtitle",
+    "verdict": "PLAYS_WELL"
+   }
+  },
+  {
+   "device": "vivobook_pro_16x",
+   "fixture": "X:\\fixture\\pgs_only_subs",
+   "player": "windows_player",
+   "result": {
+    "audio_language": "eng",
+    "device": "vivobook_pro_16x",
+    "effective_audio": "EAC3 6ch (unverified)",
+    "effective_hdr": "SDR (tone-mapped)",
+    "effective_hdr_class": "sdr",
+    "evidence": "unknown",
+    "hints": [],
+    "issues": [
+     {
+      "code": "video_codecs_risky",
+      "confidence": "reviewed",
+      "message": "video codec hevc may not play: needs the paid HEVC Video Extensions from the Microsoft Store",
+      "rule": "video_codecs.hevc",
+      "severity": "risk"
+     },
+     {
+      "code": "container_note",
+      "confidence": "inferred",
+      "message": "container matroska: plays MKV; no source for this exact build",
+      "rule": "containers.matroska",
+      "severity": "info"
+     },
+     {
+      "code": "hdr_tonemapped",
+      "confidence": "inferred",
+      "message": "HDR10 is shown tone-mapped to SDR on this player. HDR output needs Windows HDR on, which is unconfirmed on this panel",
+      "rule": "hdr_map.hdr10",
+      "severity": "info"
+     },
+     {
+      "code": "audio_unverified",
+      "confidence": "unknown",
+      "message": "whether this player decodes eac3 is unverified; it may be silent",
+      "rule": "audio.eac3",
+      "severity": "risk"
+     },
+     {
+      "code": "unverified_path",
+      "confidence": "unknown",
+      "message": "the least certain rule used is audio.eac3 (unknown), so the score is a range",
+      "rule": "audio.eac3",
+      "severity": "info"
+     }
+    ],
+    "player": "windows_player",
+    "score": 50.2,
+    "score_range": [
+     35.2,
+     65.2
+    ],
+    "subtitle_choice": "hdmv_pgs_subtitle",
+    "verdict": "RISKY"
+   }
+  },
+  {
+   "device": "galaxy_tab_s9_ultra",
+   "fixture": "X:\\fixture\\no_audio",
+   "player": "vlc",
+   "result": {
+    "audio_language": null,
+    "device": "galaxy_tab_s9_ultra",
+    "effective_audio": null,
+    "effective_hdr": "SDR",
+    "effective_hdr_class": "sdr",
+    "evidence": "reviewed",
+    "hints": [],
+    "issues": [
+     {
+      "code": "video_codec_note",
+      "confidence": "reviewed",
+      "message": "video codec h264: hardware decode on the Snapdragon 8 Gen 2",
+      "rule": "video_codecs.h264",
+      "severity": "info"
+     },
+     {
+      "code": "container_note",
+      "confidence": "reviewed",
+      "message": "container matroska: Samsung lists MKV among the tablet's playable containers",
+      "rule": "containers.matroska",
+      "severity": "info"
+     },
+     {
+      "code": "no_audio_tracks",
+      "confidence": "n/a",
+      "message": "the file has no audio track",
+      "rule": "",
+      "severity": "warn"
+     }
+    ],
+    "player": "vlc",
+    "score": 58.0,
+    "score_range": [
+     58.0,
+     58.0
+    ],
+    "subtitle_choice": null,
+    "verdict": "PLAYS_DEGRADED"
+   }
+  },
+  {
+   "device": "galaxy_tab_s9_ultra",
+   "fixture": "X:\\fixture\\no_audio",
+   "player": "samsung_video",
+   "result": {
+    "audio_language": null,
+    "device": "galaxy_tab_s9_ultra",
+    "effective_audio": null,
+    "effective_hdr": "SDR",
+    "effective_hdr_class": "sdr",
+    "evidence": "inferred",
+    "hints": [],
+    "issues": [
+     {
+      "code": "video_codec_note",
+      "confidence": "inferred",
+      "message": "video codec h264: Samsung's player uses the hardware decoders",
+      "rule": "video_codecs.h264",
+      "severity": "info"
+     },
+     {
+      "code": "container_note",
+      "confidence": "reviewed",
+      "message": "container matroska: Samsung lists MKV among the tablet's playable containers",
+      "rule": "containers.matroska",
+      "severity": "info"
+     },
+     {
+      "code": "hdr_uncertain",
+      "confidence": "inferred",
+      "message": "the picture path rests on inferred evidence only: not tested",
+      "rule": "hdr_map.sdr",
+      "severity": "info"
+     },
+     {
+      "code": "no_audio_tracks",
+      "confidence": "n/a",
+      "message": "the file has no audio track",
+      "rule": "",
+      "severity": "warn"
+     },
+     {
+      "code": "unverified_path",
+      "confidence": "inferred",
+      "message": "the least certain rule used is video_codecs.h264 (inferred), so the score is a range",
+      "rule": "video_codecs.h264",
+      "severity": "info"
+     }
+    ],
+    "player": "samsung_video",
+    "score": 58.0,
+    "score_range": [
+     43.0,
+     73.0
+    ],
+    "subtitle_choice": null,
+    "verdict": "PLAYS_DEGRADED"
+   }
+  },
+  {
+   "device": "sony_bravia_8_ii",
+   "fixture": "X:\\fixture\\no_audio",
+   "player": "builtin_usb",
+   "result": {
+    "audio_language": null,
+    "device": "sony_bravia_8_ii",
+    "effective_audio": null,
+    "effective_hdr": "SDR",
+    "effective_hdr_class": "sdr",
+    "evidence": "official",
+    "hints": [],
+    "issues": [
+     {
+      "code": "video_codec_note",
+      "confidence": "official",
+      "message": "video codec h264: H.264 up to 4K@60 (Sony help guide)",
+      "rule": "video_codecs.h264",
+      "severity": "info"
+     },
+     {
+      "code": "container_note",
+      "confidence": "official",
+      "message": "container matroska: MKV with internal and external subtitles (Sony help guide)",
+      "rule": "containers.matroska",
+      "severity": "info"
+     },
+     {
+      "code": "no_audio_tracks",
+      "confidence": "n/a",
+      "message": "the file has no audio track",
+      "rule": "",
+      "severity": "warn"
+     }
+    ],
+    "player": "builtin_usb",
+    "score": 58.0,
+    "score_range": [
+     58.0,
+     58.0
+    ],
+    "subtitle_choice": null,
+    "verdict": "PLAYS_DEGRADED"
+   }
+  },
+  {
+   "device": "sony_bravia_8_ii",
+   "fixture": "X:\\fixture\\no_audio",
+   "player": "kodi",
+   "result": {
+    "audio_language": null,
+    "device": "sony_bravia_8_ii",
+    "effective_audio": null,
+    "effective_hdr": "SDR",
+    "effective_hdr_class": "sdr",
+    "evidence": "inferred",
+    "hints": [],
+    "issues": [
+     {
+      "code": "video_codec_note",
+      "confidence": "inferred",
+      "message": "video codec h264: not tested on this TV",
+      "rule": "video_codecs.h264",
+      "severity": "info"
+     },
+     {
+      "code": "container_note",
+      "confidence": "forum",
+      "message": "container matroska: MKV plays in Kodi on a BRAVIA 9 (same platform family)",
+      "rule": "containers.matroska",
+      "severity": "info"
+     },
+     {
+      "code": "hdr_uncertain",
+      "confidence": "inferred",
+      "message": "the picture path rests on inferred evidence only: not tested on this TV",
+      "rule": "hdr_map.sdr",
+      "severity": "info"
+     },
+     {
+      "code": "no_audio_tracks",
+      "confidence": "n/a",
+      "message": "the file has no audio track",
+      "rule": "",
+      "severity": "warn"
+     },
+     {
+      "code": "unverified_path",
+      "confidence": "inferred",
+      "message": "the least certain rule used is video_codecs.h264 (inferred), so the score is a range",
+      "rule": "video_codecs.h264",
+      "severity": "info"
+     }
+    ],
+    "player": "kodi",
+    "score": 58.0,
+    "score_range": [
+     43.0,
+     73.0
+    ],
+    "subtitle_choice": null,
+    "verdict": "PLAYS_DEGRADED"
+   }
+  },
+  {
+   "device": "sony_bravia_8_ii",
+   "fixture": "X:\\fixture\\no_audio",
+   "player": "just_player",
+   "result": {
+    "audio_language": null,
+    "device": "sony_bravia_8_ii",
+    "effective_audio": null,
+    "effective_hdr": "SDR",
+    "effective_hdr_class": "sdr",
+    "evidence": "inferred",
+    "hints": [],
+    "issues": [
+     {
+      "code": "video_codec_note",
+      "confidence": "inferred",
+      "message": "video codec h264: the TV's hardware decoders; not tested on this TV",
+      "rule": "video_codecs.h264",
+      "severity": "info"
+     },
+     {
+      "code": "container_note",
+      "confidence": "forum",
+      "message": "container matroska: MKV plays in Just Player on a BRAVIA 9",
+      "rule": "containers.matroska",
+      "severity": "info"
+     },
+     {
+      "code": "hdr_uncertain",
+      "confidence": "inferred",
+      "message": "the picture path rests on inferred evidence only: not tested on this TV",
+      "rule": "hdr_map.sdr",
+      "severity": "info"
+     },
+     {
+      "code": "no_audio_tracks",
+      "confidence": "n/a",
+      "message": "the file has no audio track",
+      "rule": "",
+      "severity": "warn"
+     },
+     {
+      "code": "unverified_path",
+      "confidence": "inferred",
+      "message": "the least certain rule used is video_codecs.h264 (inferred), so the score is a range",
+      "rule": "video_codecs.h264",
+      "severity": "info"
+     }
+    ],
+    "player": "just_player",
+    "score": 58.0,
+    "score_range": [
+     43.0,
+     73.0
+    ],
+    "subtitle_choice": null,
+    "verdict": "PLAYS_DEGRADED"
+   }
+  },
+  {
+   "device": "vivobook_pro_16x",
+   "fixture": "X:\\fixture\\no_audio",
+   "player": "vlc",
+   "result": {
+    "audio_language": null,
+    "device": "vivobook_pro_16x",
+    "effective_audio": null,
+    "effective_hdr": "SDR",
+    "effective_hdr_class": "sdr",
+    "evidence": "inferred",
+    "hints": [],
+    "issues": [
+     {
+      "code": "video_codec_note",
+      "confidence": "reviewed",
+      "message": "video codec h264: hardware decode on the AMD iGPU",
+      "rule": "video_codecs.h264",
+      "severity": "info"
+     },
+     {
+      "code": "container_note",
+      "confidence": "inferred",
+      "message": "container matroska: VLC plays it; no source for this exact build",
+      "rule": "containers.matroska",
+      "severity": "info"
+     },
+     {
+      "code": "hdr_uncertain",
+      "confidence": "inferred",
+      "message": "the picture path rests on inferred evidence only: SDR plays on any display",
+      "rule": "hdr_map.sdr",
+      "severity": "info"
+     },
+     {
+      "code": "no_audio_tracks",
+      "confidence": "n/a",
+      "message": "the file has no audio track",
+      "rule": "",
+      "severity": "warn"
+     },
+     {
+      "code": "unverified_path",
+      "confidence": "inferred",
+      "message": "the least certain rule used is containers.matroska (inferred), so the score is a range",
+      "rule": "containers.matroska",
+      "severity": "info"
+     }
+    ],
+    "player": "vlc",
+    "score": 58.0,
+    "score_range": [
+     43.0,
+     73.0
+    ],
+    "subtitle_choice": null,
+    "verdict": "PLAYS_DEGRADED"
+   }
+  },
+  {
+   "device": "vivobook_pro_16x",
+   "fixture": "X:\\fixture\\no_audio",
+   "player": "windows_player",
+   "result": {
+    "audio_language": null,
+    "device": "vivobook_pro_16x",
+    "effective_audio": null,
+    "effective_hdr": "SDR",
+    "effective_hdr_class": "sdr",
+    "evidence": "inferred",
+    "hints": [],
+    "issues": [
+     {
+      "code": "video_codec_note",
+      "confidence": "inferred",
+      "message": "video codec h264: built into Windows",
+      "rule": "video_codecs.h264",
+      "severity": "info"
+     },
+     {
+      "code": "container_note",
+      "confidence": "inferred",
+      "message": "container matroska: plays MKV; no source for this exact build",
+      "rule": "containers.matroska",
+      "severity": "info"
+     },
+     {
+      "code": "hdr_uncertain",
+      "confidence": "inferred",
+      "message": "the picture path rests on inferred evidence only: SDR plays on any display",
+      "rule": "hdr_map.sdr",
+      "severity": "info"
+     },
+     {
+      "code": "no_audio_tracks",
+      "confidence": "n/a",
+      "message": "the file has no audio track",
+      "rule": "",
+      "severity": "warn"
+     },
+     {
+      "code": "unverified_path",
+      "confidence": "inferred",
+      "message": "the least certain rule used is video_codecs.h264 (inferred), so the score is a range",
+      "rule": "video_codecs.h264",
+      "severity": "info"
+     }
+    ],
+    "player": "windows_player",
+    "score": 58.0,
+    "score_range": [
+     43.0,
+     73.0
+    ],
+    "subtitle_choice": null,
+    "verdict": "PLAYS_DEGRADED"
+   }
+  },
+  {
+   "device": "galaxy_tab_s9_ultra",
+   "fixture": "X:\\fixture\\many_subs",
+   "player": "vlc",
+   "result": {
+    "audio_language": "eng",
+    "device": "galaxy_tab_s9_ultra",
+    "effective_audio": "EAC3 6ch",
+    "effective_hdr": "HDR10",
+    "effective_hdr_class": "hdr10",
+    "evidence": "inferred",
+    "hints": [],
+    "issues": [
+     {
+      "code": "video_codec_note",
+      "confidence": "reviewed",
+      "message": "video codec hevc: hardware decode on the Snapdragon 8 Gen 2",
+      "rule": "video_codecs.hevc",
+      "severity": "info"
+     },
+     {
+      "code": "container_note",
+      "confidence": "reviewed",
+      "message": "container matroska: Samsung lists MKV among the tablet's playable containers",
+      "rule": "containers.matroska",
+      "severity": "info"
+     },
+     {
+      "code": "hdr_uncertain",
+      "confidence": "forum",
+      "message": "the picture path rests on forum evidence only: VLC for Android has washed-out HDR reports",
+      "rule": "hdr_map.hdr10",
+      "severity": "info"
+     },
+     {
+      "code": "unverified_path",
+      "confidence": "inferred",
+      "message": "the least certain rule used is audio.eac3 (inferred), so the score is a range",
+      "rule": "audio.eac3",
+      "severity": "info"
+     }
+    ],
+    "player": "vlc",
+    "score": 88.0,
+    "score_range": [
+     73.0,
+     100.0
+    ],
+    "subtitle_choice": "subrip",
+    "verdict": "PLAYS_WELL"
+   }
+  },
+  {
+   "device": "galaxy_tab_s9_ultra",
+   "fixture": "X:\\fixture\\many_subs",
+   "player": "samsung_video",
+   "result": {
+    "audio_language": "eng",
+    "device": "galaxy_tab_s9_ultra",
+    "effective_audio": "EAC3 6ch (unverified)",
+    "effective_hdr": "HDR10",
+    "effective_hdr_class": "hdr10",
+    "evidence": "unknown",
+    "hints": [],
+    "issues": [
+     {
+      "code": "video_codec_note",
+      "confidence": "inferred",
+      "message": "video codec hevc: Samsung's player uses the hardware decoders",
+      "rule": "video_codecs.hevc",
+      "severity": "info"
+     },
+     {
+      "code": "container_note",
+      "confidence": "reviewed",
+      "message": "container matroska: Samsung lists MKV among the tablet's playable containers",
+      "rule": "containers.matroska",
+      "severity": "info"
+     },
+     {
+      "code": "hdr_uncertain",
+      "confidence": "inferred",
+      "message": "the picture path rests on inferred evidence only: not tested",
+      "rule": "hdr_map.hdr10",
+      "severity": "info"
+     },
+     {
+      "code": "audio_unverified",
+      "confidence": "unknown",
+      "message": "whether this player decodes eac3 is unverified; it may be silent",
+      "rule": "audio.eac3",
+      "severity": "risk"
+     },
+     {
+      "code": "unverified_path",
+      "confidence": "unknown",
+      "message": "the least certain rule used is audio.eac3 (unknown), so the score is a range",
+      "rule": "audio.eac3",
+      "severity": "info"
+     }
+    ],
+    "player": "samsung_video",
+    "score": 76.0,
+    "score_range": [
+     61.0,
+     91.0
+    ],
+    "subtitle_choice": "subrip",
+    "verdict": "RISKY"
+   }
+  },
+  {
+   "device": "sony_bravia_8_ii",
+   "fixture": "X:\\fixture\\many_subs",
+   "player": "builtin_usb",
+   "result": {
+    "audio_language": "eng",
+    "device": "sony_bravia_8_ii",
+    "effective_audio": "EAC3 6ch",
+    "effective_hdr": "HDR10",
+    "effective_hdr_class": "hdr10",
+    "evidence": "inferred",
+    "hints": [],
+    "issues": [
+     {
+      "code": "video_codec_note",
+      "confidence": "official",
+      "message": "video codec hevc: HEVC Main/Main10 up to 4K@60 in MKV and MP4 (Sony help guide)",
+      "rule": "video_codecs.hevc",
+      "severity": "info"
+     },
+     {
+      "code": "container_note",
+      "confidence": "official",
+      "message": "container matroska: MKV with internal and external subtitles (Sony help guide)",
+      "rule": "containers.matroska",
+      "severity": "info"
+     },
+     {
+      "code": "many_subtitle_tracks",
+      "confidence": "inferred",
+      "message": "the file has 38 subtitle tracks; more than 20 may make this player slow to open it or hide some tracks: many embedded subtitle tracks are reported to make TV players slow to open a file or to list only some tracks; unverified on this TV",
+      "rule": "limits.max_subtitle_tracks",
+      "severity": "warn"
+     },
+     {
+      "code": "unverified_path",
+      "confidence": "inferred",
+      "message": "the least certain rule used is limits.max_subtitle_tracks (inferred), so the score is a range",
+      "rule": "limits.max_subtitle_tracks",
+      "severity": "info"
+     }
+    ],
+    "player": "builtin_usb",
+    "score": 88.0,
+    "score_range": [
+     73.0,
+     100.0
+    ],
+    "subtitle_choice": "subrip",
+    "verdict": "PLAYS_WELL"
+   }
+  },
+  {
+   "device": "sony_bravia_8_ii",
+   "fixture": "X:\\fixture\\many_subs",
+   "player": "kodi",
+   "result": {
+    "audio_language": "eng",
+    "device": "sony_bravia_8_ii",
+    "effective_audio": "EAC3 6ch",
+    "effective_hdr": "HDR10",
+    "effective_hdr_class": "hdr10",
+    "evidence": "inferred",
+    "hints": [],
+    "issues": [
+     {
+      "code": "video_codec_note",
+      "confidence": "forum",
+      "message": "video codec hevc: Kodi 21.1 plays Dolby Vision HEVC MKV on a BRAVIA 9 (same platform family)",
+      "rule": "video_codecs.hevc",
+      "severity": "info"
+     },
+     {
+      "code": "container_note",
+      "confidence": "forum",
+      "message": "container matroska: MKV plays in Kodi on a BRAVIA 9 (same platform family)",
+      "rule": "containers.matroska",
+      "severity": "info"
+     },
+     {
+      "code": "hdr_uncertain",
+      "confidence": "forum",
+      "message": "the picture path rests on forum evidence only: HDR10 is reported from third-party players on a BRAVIA 9",
+      "rule": "hdr_map.hdr10",
+      "severity": "info"
+     },
+     {
+      "code": "unverified_path",
+      "confidence": "inferred",
+      "message": "the least certain rule used is audio.eac3 (inferred), so the score is a range",
+      "rule": "audio.eac3",
+      "severity": "info"
+     }
+    ],
+    "player": "kodi",
+    "score": 88.0,
+    "score_range": [
+     73.0,
+     100.0
+    ],
+    "subtitle_choice": "subrip",
+    "verdict": "PLAYS_WELL"
+   }
+  },
+  {
+   "device": "sony_bravia_8_ii",
+   "fixture": "X:\\fixture\\many_subs",
+   "player": "just_player",
+   "result": {
+    "audio_language": "eng",
+    "device": "sony_bravia_8_ii",
+    "effective_audio": "EAC3 6ch",
+    "effective_hdr": "HDR10",
+    "effective_hdr_class": "hdr10",
+    "evidence": "inferred",
+    "hints": [],
+    "issues": [
+     {
+      "code": "video_codec_note",
+      "confidence": "forum",
+      "message": "video codec hevc: Just Player plays HEVC Dolby Vision MKV on a BRAVIA 9 (same platform family)",
+      "rule": "video_codecs.hevc",
+      "severity": "info"
+     },
+     {
+      "code": "container_note",
+      "confidence": "forum",
+      "message": "container matroska: MKV plays in Just Player on a BRAVIA 9",
+      "rule": "containers.matroska",
+      "severity": "info"
+     },
+     {
+      "code": "hdr_uncertain",
+      "confidence": "inferred",
+      "message": "the picture path rests on inferred evidence only: not tested on this TV",
+      "rule": "hdr_map.hdr10",
+      "severity": "info"
+     },
+     {
+      "code": "unverified_path",
+      "confidence": "inferred",
+      "message": "the least certain rule used is hdr_map.hdr10 (inferred), so the score is a range",
+      "rule": "hdr_map.hdr10",
+      "severity": "info"
+     }
+    ],
+    "player": "just_player",
+    "score": 88.0,
+    "score_range": [
+     73.0,
+     100.0
+    ],
+    "subtitle_choice": "subrip",
+    "verdict": "PLAYS_WELL"
+   }
+  },
+  {
+   "device": "vivobook_pro_16x",
+   "fixture": "X:\\fixture\\many_subs",
+   "player": "vlc",
+   "result": {
+    "audio_language": "eng",
+    "device": "vivobook_pro_16x",
+    "effective_audio": "EAC3 6ch",
+    "effective_hdr": "SDR (tone-mapped)",
+    "effective_hdr_class": "sdr",
+    "evidence": "inferred",
+    "hints": [],
+    "issues": [
+     {
+      "code": "video_codec_note",
+      "confidence": "reviewed",
+      "message": "video codec hevc: hardware decode on the AMD iGPU (HEVC 8/10-bit)",
+      "rule": "video_codecs.hevc",
+      "severity": "info"
+     },
+     {
+      "code": "container_note",
+      "confidence": "inferred",
+      "message": "container matroska: VLC plays it; no source for this exact build",
+      "rule": "containers.matroska",
+      "severity": "info"
+     },
+     {
+      "code": "hdr_tonemapped",
+      "confidence": "inferred",
+      "message": "HDR10 is shown tone-mapped to SDR on this player. VLC tone-maps to SDR on an SDR desktop; HDR output needs Windows HDR on, which is unconfirmed on this panel",
+      "rule": "hdr_map.hdr10",
+      "severity": "info"
+     },
+     {
+      "code": "unverified_path",
+      "confidence": "inferred",
+      "message": "the least certain rule used is containers.matroska (inferred), so the score is a range",
+      "rule": "containers.matroska",
+      "severity": "info"
+     }
+    ],
+    "player": "vlc",
+    "score": 76.0,
+    "score_range": [
+     61.0,
+     91.0
+    ],
+    "subtitle_choice": "subrip",
+    "verdict": "PLAYS_WELL"
+   }
+  },
+  {
+   "device": "vivobook_pro_16x",
+   "fixture": "X:\\fixture\\many_subs",
+   "player": "windows_player",
+   "result": {
+    "audio_language": "eng",
+    "device": "vivobook_pro_16x",
+    "effective_audio": "EAC3 6ch (unverified)",
+    "effective_hdr": "SDR (tone-mapped)",
+    "effective_hdr_class": "sdr",
+    "evidence": "unknown",
+    "hints": [],
+    "issues": [
+     {
+      "code": "video_codecs_risky",
+      "confidence": "reviewed",
+      "message": "video codec hevc may not play: needs the paid HEVC Video Extensions from the Microsoft Store",
+      "rule": "video_codecs.hevc",
+      "severity": "risk"
+     },
+     {
+      "code": "container_note",
+      "confidence": "inferred",
+      "message": "container matroska: plays MKV; no source for this exact build",
+      "rule": "containers.matroska",
+      "severity": "info"
+     },
+     {
+      "code": "hdr_tonemapped",
+      "confidence": "inferred",
+      "message": "HDR10 is shown tone-mapped to SDR on this player. HDR output needs Windows HDR on, which is unconfirmed on this panel",
+      "rule": "hdr_map.hdr10",
+      "severity": "info"
+     },
+     {
+      "code": "audio_unverified",
+      "confidence": "unknown",
+      "message": "whether this player decodes eac3 is unverified; it may be silent",
+      "rule": "audio.eac3",
+      "severity": "risk"
+     },
+     {
+      "code": "unverified_path",
+      "confidence": "unknown",
+      "message": "the least certain rule used is audio.eac3 (unknown), so the score is a range",
+      "rule": "audio.eac3",
+      "severity": "info"
+     }
+    ],
+    "player": "windows_player",
+    "score": 50.2,
+    "score_range": [
+     35.2,
+     65.2
+    ],
+    "subtitle_choice": "subrip",
+    "verdict": "RISKY"
+   }
+  }
+ ],
+ "schema": "videosuite-scores-snapshot/1"
+}

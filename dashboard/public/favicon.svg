@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 96 96" width="512" height="512" aria-label="Videolyzer Exchange Play">
+  <defs>
+    <linearGradient id="bright-blue" x1="0" y1="0" x2=".45" y2="1">
+      <stop stop-color="#66b3fd"/>
+      <stop offset="1" stop-color="#0071e3"/>
+    </linearGradient>
+    <linearGradient id="bright-warm" x1="0" y1="0" x2=".45" y2="1">
+      <stop stop-color="#ffb84d"/>
+      <stop offset="1" stop-color="#ff6b6b"/>
+    </linearGradient>
+  </defs>
+  <path fill="url(#bright-blue)" d="M6 49V33Q6 16 23 16H55V5Q55 0 60 4L91 26Q96 29.64 91 31.24L57.39 42 42 32.4Q38 30 38 35V48.2L10 57.16Q6 58.44 6 54.44Z"/>
+  <path fill="url(#bright-warm)" d="M90 47V63Q90 80 73 80H41V91Q41 96 36 92L5 70Q0 66.36 5 64.76L37 54.52Q38 54.2 38 55.2V61Q38 66 42 63.6L68 48L64.2 45.8L86 38.84Q90 37.56 90 47Z"/>
+</svg>

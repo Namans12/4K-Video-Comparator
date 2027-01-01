@@ -1,0 +1,42 @@
+# =============================================================================
+# 4K Video Comparator - CORE requirements (CLI + GUI comparison, CPU)
+# =============================================================================
+# Install profiles (see ENVIRONMENT_SETUP.md):
+#   core            pip install -r requirements.txt
+#   + GPU           pip install -r requirements-gpu.txt
+#   + neural        pip install -r requirements-neural.txt   (implies GPU stack)
+#   + server        pip install -r requirements-server.txt
+#   + dev/tests     pip install -r requirements-dev.txt
+# Exact, verified, known-good set (Windows / Python 3.11):
+#   pip install -r requirements-lock-py311-win.txt
+# One-shot installer for a new Windows machine: setup\setup_windows.bat
+#
+# Version policy: lower bound = oldest version known to work, upper bound =
+# next major (excluded).
+#
+# *** OPENCV RULE - READ THIS ***
+# Exactly ONE OpenCV distribution may be installed. opencv-python,
+# opencv-python-headless, opencv-contrib-python and
+# opencv-contrib-python-headless ALL install the same top-level `cv2/`
+# package and silently overwrite each other. This project needs the CONTRIB
+# build (cv2.quality.* is used for SSIM/BRISQUE).
+#   * If you use the custom CUDA build (opencv_cuda wheel), do NOT install the
+#     line below - install the CUDA wheel instead.
+#   * `pip install pyiqa` drags in opencv-python-headless and clobbers
+#     cv2 -> setup\setup_windows.ps1 re-enforces the right OpenCV afterwards.
+#     Manual fix: see ENVIRONMENT_SETUP.md ("OpenCV rules").
+# =============================================================================
+
+opencv-contrib-python>=4.8.0,<5
+numpy>=1.24.0,<3
+scipy>=1.10.0,<2
+scikit-image>=0.21.0,<1
+pillow>=10.0.0,<13
+imagehash>=4.3.0,<5
+pyyaml>=6.0,<7
+pymediainfo>=6.0.0,<8
+# Used by the GUI's optional LLM chat panel (lazy import, but treated as core).
+requests>=2.31.0,<3
+
+# NOT listed on purpose: matplotlib / seaborn (never imported anywhere in the
+# code base - removed), colormath (replaced by scikit-image CIEDE2000).

@@ -1,0 +1,504 @@
+.welcome-shell.app-shell {
+  display: flex;
+  flex-direction: column;
+  height: 100dvh;
+  min-height: 0;
+  padding-bottom: 0;
+}
+
+.welcome-shell .top-nav {
+  flex: none;
+  overflow: visible;
+}
+
+/* The approved welcome design keeps its own colours: later palette work on the other screens
+   (App.css tokens) must not repaint the filmstrip, wordmark or links. */
+html .app-shell.welcome-shell.theme-dark {
+  --muted-text: rgba(255,255,255,0.8);
+  --section-light: #f5f5f7;
+}
+html .app-shell.welcome-shell.theme-light {
+  --page-bg: #eef4ff;
+  --muted-text: rgba(0,0,0,0.8);
+  --soft-text: rgba(0,0,0,0.55);
+  --panel-border: rgba(0,113,227,0.14);
+  --section-light: #f5f5f7;
+  --card-bg: rgba(255,255,255,0.92);
+  --accent-bright: #2266e3;
+  --severity-warn: #a86200;
+  --ok: #1d8a3e;
+}
+html .app-shell.welcome-shell.theme-dark .top-nav {
+  background: rgba(22,22,24,0.55);
+  border-bottom-color: rgba(255,255,255,0.08);
+}
+html .app-shell.welcome-shell.theme-light .top-nav {
+  background: rgba(255,255,255,0.6);
+  border-bottom-color: rgba(0,0,0,0.08);
+  box-shadow: none;
+}
+
+.welcome-brand {
+  display: flex;
+  align-items: center;
+  white-space: pre;
+  font: 800 29px/1.1 "Segoe UI Variable Display", "Segoe UI", sans-serif;
+  letter-spacing: -.055em;
+}
+
+.welcome-logo {
+  width: 46px;
+  margin-right: 13px;
+}
+
+.welcome-name, .welcome-descriptor { transform: skewX(-8deg); }
+
+.welcome-descriptor {
+  font-size: .84em;
+  font-weight: 700;
+  letter-spacing: -.045em;
+  color: var(--muted-text);
+  margin-left: 4px;
+}
+
+.welcome {
+  container-type: size;
+  flex: 1 1 0;
+  min-height: 0;
+  display: grid;
+  place-items: center;
+  overflow: clip;
+  color: var(--page-text);
+  background:
+    radial-gradient(ellipse 60% 65% at 46% 29%, color-mix(in srgb, var(--accent) 19%, transparent), transparent),
+    linear-gradient(165deg, var(--page-bg), color-mix(in srgb, var(--accent) 5%, var(--page-bg)) 57%, var(--page-bg));
+  font-family: "Segoe UI Variable Text", "Segoe UI", Arial, sans-serif;
+  transition: opacity 350ms ease, transform 350ms ease;
+}
+
+.welcome-shell.theme-light .welcome {
+  background:
+    radial-gradient(ellipse 68% 65% at 52% 21%, color-mix(in srgb, var(--accent-bright) 14%, transparent), transparent),
+    linear-gradient(160deg, var(--page-bg), var(--card-bg) 63%, var(--page-bg));
+}
+
+.welcome-leaving {
+  opacity: 0;
+  transform: scale(.98);
+  pointer-events: none;
+}
+
+.welcome-inner {
+  width: 100%;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  animation: welcome-appear .5s ease-out;
+}
+
+.welcome-art {
+  --welcome-film-width: min(130vw, 230cqh);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+
+  position: relative;
+  height: min(16vw, 28cqh);
+  margin-bottom: clamp(24px, 6cqh, 70px);
+}
+
+.welcome-art::before {
+  content: "";
+  position: absolute;
+  bottom: -17%;
+  width: calc(var(--welcome-film-width) * .51);
+  height: 36%;
+  background: radial-gradient(ellipse, color-mix(in srgb, var(--section-light-text) 20%, transparent), transparent 70%);
+  pointer-events: none;
+}
+
+.welcome-film {
+  position: relative;
+  --welcome-ink: color-mix(in srgb, var(--section-light-text) 96%, var(--accent));
+  --welcome-rim: color-mix(in srgb, var(--section-light-text) 94%, var(--section-light));
+  --welcome-metal: color-mix(in srgb, var(--section-light-text) 68%, var(--section-light));
+  --welcome-holes: color-mix(in srgb, var(--page-bg) 80%, var(--accent-bright));
+  overflow: visible;
+  /* Own compositor layer: a hover repaint elsewhere does not redraw the moving strip. */
+  will-change: transform;
+  flex: none;
+  width: var(--welcome-film-width);
+  height: auto;
+  display: block;
+  /* Ease the ink into the page before the final frame boundary. */
+  --welcome-faint: color-mix(in srgb, currentColor 1%, transparent);
+  --welcome-haze: color-mix(in srgb, currentColor 5%, transparent);
+  --welcome-midpoint: color-mix(in srgb, currentColor 43%, transparent);
+  --welcome-solid: color-mix(in srgb, currentColor 92%, transparent);
+  mask-image: linear-gradient(90deg,
+    transparent 14%, var(--welcome-faint) 17%, var(--welcome-haze) 19%,
+    var(--welcome-midpoint) 24%, var(--welcome-solid) 30%, currentColor 32.6% 67.4%,
+    var(--welcome-solid) 70%, var(--welcome-midpoint) 76%,
+    var(--welcome-haze) 81%, var(--welcome-faint) 83%, transparent 86%);
+}
+
+.welcome-shell.theme-dark .welcome-film {
+  --welcome-holes: color-mix(in srgb, var(--welcome-metal) 80%, var(--accent-bright));
+}
+
+.welcome-A {
+  --welcome-sky: url(#welcome-A-sky);
+  --welcome-lake: url(#welcome-A-lake);
+  --welcome-halo: url(#welcome-A-halo);
+  --welcome-sun: var(--section-light);
+  --welcome-zenith: color-mix(in srgb, var(--accent) 40%, var(--section-light-text));
+  --welcome-mid: var(--accent-bright);
+  --welcome-snow: color-mix(in srgb, var(--section-light) 84%, var(--accent-bright));
+  --welcome-far: color-mix(in srgb, var(--accent-bright) 47%, var(--section-light));
+  --welcome-rock: color-mix(in srgb, var(--accent) 74%, var(--section-light-text));
+  --welcome-ridge: color-mix(in srgb, var(--accent) 53%, var(--section-light-text));
+  --welcome-shadow: color-mix(in srgb, var(--accent) 28%, var(--section-light-text));
+}
+
+.welcome-B {
+  --welcome-sky: url(#welcome-B-sky);
+  --welcome-lake: url(#welcome-B-lake);
+  --welcome-halo: url(#welcome-B-halo);
+  --welcome-sun: color-mix(in srgb, var(--section-light) 90%, var(--severity-warn));
+  --welcome-zenith: color-mix(in srgb, var(--accent) 52%, var(--severity-error));
+  --welcome-mid: color-mix(in srgb, var(--severity-error) 56%, var(--severity-warn));
+  --welcome-snow: color-mix(in srgb, var(--severity-warn) 55%, var(--section-light));
+  --welcome-far: color-mix(in srgb, var(--severity-error) 58%, var(--section-light));
+  --welcome-rock: color-mix(in srgb, var(--accent) 42%, var(--severity-error));
+  --welcome-ridge: color-mix(in srgb, var(--welcome-rock) 65%, var(--section-light-text));
+  --welcome-shadow: color-mix(in srgb, var(--welcome-rock) 32%, var(--section-light-text));
+}
+
+.welcome-C, .welcome-D, .welcome-E, .welcome-F {
+  --welcome-sun: var(--section-light);
+  --welcome-far: color-mix(in srgb, var(--welcome-mid) 50%, var(--welcome-snow));
+  --welcome-rock: color-mix(in srgb, var(--welcome-mid) 52%, var(--welcome-zenith));
+  --welcome-ridge: color-mix(in srgb, var(--welcome-rock) 60%, var(--section-light-text));
+  --welcome-shadow: color-mix(in srgb, var(--welcome-rock) 28%, var(--section-light-text));
+}
+
+.welcome-C {
+  --welcome-sky: url(#welcome-C-sky);
+  --welcome-lake: url(#welcome-C-lake);
+  --welcome-halo: url(#welcome-C-halo);
+  --welcome-zenith: color-mix(in srgb, var(--accent) 37%, var(--section-light-text));
+  --welcome-mid: color-mix(in srgb, var(--ok) 54%, var(--accent-bright));
+  --welcome-snow: color-mix(in srgb, var(--ok) 16%, var(--section-light));
+}
+
+.welcome-D {
+  --welcome-sky: url(#welcome-D-sky);
+  --welcome-lake: url(#welcome-D-lake);
+  --welcome-halo: url(#welcome-D-halo);
+  --welcome-zenith: color-mix(in srgb, var(--accent) 68%, var(--severity-error));
+  --welcome-mid: color-mix(in srgb, var(--severity-error) 52%, var(--accent-bright));
+  --welcome-snow: color-mix(in srgb, var(--severity-error) 35%, var(--section-light));
+}
+
+.welcome-E {
+  --welcome-sky: url(#welcome-E-sky);
+  --welcome-lake: url(#welcome-E-lake);
+  --welcome-halo: url(#welcome-E-halo);
+  --welcome-zenith: color-mix(in srgb, var(--severity-error) 38%, var(--section-light-text));
+  --welcome-mid: var(--severity-warn);
+  --welcome-snow: color-mix(in srgb, var(--severity-warn) 23%, var(--section-light));
+}
+
+.welcome-F {
+  --welcome-sky: url(#welcome-F-sky);
+  --welcome-lake: url(#welcome-F-lake);
+  --welcome-halo: url(#welcome-F-halo);
+  --welcome-zenith: var(--section-light-text);
+  --welcome-mid: color-mix(in srgb, var(--accent) 42%, var(--section-light-text));
+  --welcome-snow: color-mix(in srgb, var(--accent-bright) 50%, var(--section-light));
+}
+
+/* One frame advances by 338 SVG units, exactly 13 sprocket holes.
+   Each stop lasts half a beat, with the other half for the glide. */
+.welcome-frame {
+  --welcome-left: translate(-507px, 139px) skewY(-10deg) scaleY(1.15);
+  --welcome-right: translate(507px, 93px) skewY(-10deg) scaleY(1.15);
+  opacity: 0;
+}
+
+.welcome-frame.welcome-A { transform: translate(-169px, 116px); opacity: 1; --welcome-delay: -10.8s; }
+.welcome-frame.welcome-B { transform: translate(169px, 116px); opacity: 1; --welcome-delay: -7.2s; }
+.welcome-frame.welcome-C { transform: var(--welcome-right); opacity: .68; --welcome-delay: -3.6s; }
+.welcome-frame.welcome-D { --welcome-delay: 0s; }
+.welcome-frame.welcome-E { --welcome-delay: -18s; }
+.welcome-frame.welcome-F { transform: var(--welcome-left); opacity: .68; --welcome-delay: -14.4s; }
+
+@keyframes welcome-advance {
+  0%, 8.33333% { transform: translate(845px, 53px) skewY(4deg) scaleY(1.2); opacity: 0; }
+  16.66667%, 25% { transform: var(--welcome-right); opacity: .68; }
+  33.33333%, 41.66667% { transform: translate(169px, 116px); opacity: 1; }
+  50%, 58.33333% { transform: translate(-169px, 116px); opacity: 1; }
+  66.66667%, 75% { transform: var(--welcome-left); opacity: .68; }
+  83.33333%, 100% { transform: translate(-845px, 179px) skewY(4deg) scaleY(1.2); opacity: 0; }
+}
+
+@keyframes welcome-feed {
+  0%, 50% { stroke-dashoffset: 0; }
+  100% { stroke-dashoffset: 338; }
+}
+
+.welcome-art .welcome-reel-control {
+  position: absolute;
+  display: grid;
+  place-items: center;
+  width: max(36px, calc(var(--welcome-film-width) / 30));
+  aspect-ratio: 1;
+  padding: 0;
+  margin: 0;
+  background: var(--section-light-text);
+  border: 1px solid var(--soft-text);
+  color: var(--section-light);
+  opacity: 0;
+  transition: opacity .15s ease;
+}
+
+.welcome-playback { width: 52%; }
+/* Only while pointed at (or keyboard-focused) does the solid button replace the swap arrows:
+   pause while playing, play while paused. Moving away shows the arrows again, paused or not.
+   The quiet-button hover tint must not apply here, or the arrows show through in blue. */
+.welcome-art .welcome-reel-control.ui-quiet:is(:hover, :focus-visible) {
+  opacity: 1;
+  background: var(--section-light-text);
+  color: var(--section-light);
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .welcome-frame { animation: welcome-advance 21.6s cubic-bezier(.45, 0, .25, 1) var(--welcome-delay) infinite; }
+  .welcome-sprockets { animation: welcome-feed 3.6s cubic-bezier(.45, 0, .25, 1) infinite; }
+  .welcome-paused .welcome-frame,
+  .welcome-paused .welcome-sprockets { animation-play-state: paused; }
+}
+
+.welcome-title {
+  margin: 0;
+  padding-inline: 14px;
+  font: 700 clamp(32px, min(5.1vw, 9.4cqh), 86px)/1.09 "Segoe UI Variable Display", "Segoe UI", sans-serif;
+  letter-spacing: -.046em;
+  text-wrap: balance;
+}
+
+.welcome-emphasis {
+  margin-left: .045em;
+  font: italic 700 1.09em/1 Georgia, serif;
+  letter-spacing: -.065em;
+  color: var(--accent-bright);
+}
+
+.welcome-lead {
+  max-width: min(50ch, 90%);
+  margin: clamp(10px, 2.4cqh, 24px) 0 0;
+  font-size: clamp(16px, min(1.5vw, 2.8cqh), 22px);
+  line-height: 1.5;
+  letter-spacing: -.012em;
+  color: var(--muted-text);
+  text-wrap: balance;
+}
+
+.welcome .welcome-start {
+  --welcome-rest: calc(100% - 2.32em);
+  --welcome-slant: .64em;
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  padding: .92em 4.15em .92em 1.65em;
+  margin-top: clamp(22px, 4.8cqh, 52px);
+  font-size: clamp(17px, min(1.48vw, 2.7cqh), 21px);
+  line-height: 1.25;
+  font-weight: 600;
+  letter-spacing: -.018em;
+  background: linear-gradient(110deg, color-mix(in srgb, var(--accent-bright) 36%, var(--accent)), var(--accent));
+  box-shadow: inset 0 1px color-mix(in srgb, var(--section-light) 30%, transparent),
+    0 8px 32px color-mix(in srgb, var(--accent) 30%, transparent);
+  transition: box-shadow .25s;
+}
+
+.welcome-start:focus-visible,
+.welcome-link:focus-visible {
+  outline: 2px solid var(--accent-bright);
+  outline-offset: 4px;
+}
+
+/* The two prints share one flight path. Only the drawing changes at the cut. */
+.welcome-pass {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  display: flex;
+  align-items: center;
+}
+
+.welcome-arrow {
+  position: absolute;
+  left: var(--welcome-rest);
+  transform: translateX(-50%);
+  height: .99em;
+  width: auto;
+  transition: left .48s cubic-bezier(.25, .74, .22, 1), height .43s ease;
+}
+
+.welcome-start-label { transition: opacity .22s ease .2s; }
+
+.welcome-pass-b {
+  --welcome-gold: color-mix(in srgb, var(--severity-warn) 80%, var(--section-light));
+  --welcome-coral: color-mix(in srgb, var(--severity-error) 76%, var(--section-light));
+  background: linear-gradient(115deg, var(--welcome-gold) 48%, var(--welcome-coral));
+  color: var(--section-light-text);
+  clip-path: polygon(112% 0, 115% 0, 115% 100%, 105% 100%);
+  transition: clip-path .44s ease;
+}
+
+.welcome-shell.theme-light .welcome-pass-b {
+  --welcome-gold: color-mix(in srgb, var(--severity-warn) 52%, var(--section-light));
+  --welcome-coral: color-mix(in srgb, var(--severity-error) 52%, var(--section-light));
+}
+
+@media (hover: hover) {
+  .welcome .welcome-start:hover {
+    box-shadow: 0 9px 35px color-mix(in srgb, var(--accent) 42%, transparent);
+  }
+  .welcome-start:hover .welcome-start-label {
+    opacity: 0;
+    transition-delay: 0s;
+  }
+  .welcome-start:hover .welcome-pass-b {
+    clip-path: polygon(calc(50% + var(--welcome-slant)) 0, 115% 0,
+      115% 100%, calc(50% - var(--welcome-slant)) 100%);
+    transition-duration: .55s;
+  }
+  .welcome-start:hover .welcome-arrow {
+    left: 50%;
+    height: 68%;
+  }
+}
+
+/* Move past the right edge, wrap offscreen at 24%, then coast to the centre.
+   Transitioning left lets even a partial hover return from its current position. */
+@media (prefers-reduced-motion: no-preference) and (hover: hover) {
+  .welcome-start:hover .welcome-arrow {
+    transition: left .92s linear(
+      0, -.06 6%, -.23 12%, -.55 18%, -1.12 24%, 3.25 24%,
+      2.74 28%, 2.1 35%, 1.67 43%, 1.37 52%, 1.17 61%, 1.06 71%, 1.01 85%, 1
+    ), height .12s ease .17s;
+  }
+}
+
+.welcome-links {
+  display: flex;
+  align-items: center;
+  margin-top: clamp(20px, 5cqh, 54px);
+  gap: 9px;
+}
+
+.welcome-links::before {
+  content: "";
+  height: 16px;
+  width: 1px;
+  background: var(--soft-text);
+  opacity: .48;
+  order: 1;
+}
+
+.welcome-link:last-child { order: 2; }
+.welcome-links .welcome-link {
+  margin: 0;
+  display: inline-flex;
+  gap: 8px;
+  align-items: center;
+  font-size: 15px;
+  font-weight: 500;
+  letter-spacing: -.01em;
+  padding: 10px 13px;
+  color: var(--muted-text);
+}
+
+/* Beats .ui-quiet:hover (one hover rule applies); only colours change, so nothing moves. */
+.welcome-links .welcome-link.ui-quiet {
+  transition: background-color .15s ease, color .15s ease;
+}
+
+.welcome-links .welcome-link.ui-quiet:hover:not(:disabled) {
+  color: var(--page-text);
+  background: var(--panel-border);
+}
+
+.welcome-icon {
+  width: 1.25em;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.7;
+  stroke-linecap: round;
+}
+
+@keyframes welcome-appear {
+  from { transform: translateY(9px); opacity: 0; }
+}
+
+@media (min-width: 741px) and (max-aspect-ratio: 1/1) {
+  .welcome-art { --welcome-film-width: min(180vw, 230cqh); height: min(22vw, 28cqh); }
+  .welcome-title { font-size: 6.1vw; }
+}
+
+@media (max-width: 740px) {
+  .welcome-brand { display: grid; grid-template-columns: auto 1fr; }
+  .welcome-logo { grid-row: span 2; width: 36px; margin-right: 8px; }
+  .welcome-name { font-size: 22px; }
+  .welcome-descriptor { font-size: 13px; margin-left: 0; }
+  .welcome-title { font-size: clamp(32px, 8vw, min(8.5cqh, 49px)); max-width: 13em; }
+  .welcome-art { --welcome-film-width: min(246vw, 230cqh); height: min(30vw, 28cqh); }
+  .welcome-links { gap: 3px; }
+  .welcome-links .welcome-link { padding-inline: 9px; font-size: 14px; }
+}
+
+@media (max-width: 360px) {
+  .welcome-logo { width: 27px; margin-right: 5px; }
+  .welcome-name { font-size: 18px; }
+  .welcome-descriptor { font-size: 10px; }
+}
+
+@container (max-height: 515px) {
+  .welcome-art { --welcome-film-width: min(210vw, 192cqh); height: 23cqh; margin-bottom: 4cqh; }
+  .welcome-title { font-size: clamp(24px, min(7.8cqh, 8.2vw), 38px); }
+  .welcome-lead { font-size: 15px; max-width: min(72ch, 90%); line-height: 1.35; }
+  .welcome .welcome-start { margin-top: 4cqh; padding-block: .8em; }
+  .welcome-links { margin-top: 3cqh; }
+}
+
+@container (max-height: 365px) {
+  .welcome-art { display: none; }
+  .welcome-lead { margin-top: 6px; }
+}
+
+@container (min-width: 530px) and (min-height: 265px) and (max-height: 365px) {
+  .welcome-art { --welcome-film-width: 195cqh; display: flex; height: 24cqh; }
+  .welcome-links { margin-top: 1cqh; }
+  .welcome .welcome-start { margin-top: 3cqh; padding-block: .6em; }
+}
+
+@container (max-height: 230px) {
+  .welcome-lead { display: none; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .welcome-art .welcome-reel-control { display: none; }
+  .welcome, .welcome-inner, .welcome .welcome-start, .welcome-start-label,
+  .welcome-arrow, .welcome-pass-b, .welcome-links .welcome-link.ui-quiet {
+    animation: none;
+    transition: none;
+  }
+  .welcome-leaving { transform: none; }
+}

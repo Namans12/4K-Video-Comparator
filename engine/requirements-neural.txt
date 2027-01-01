@@ -1,0 +1,24 @@
+# =============================================================================
+# Neural quality metrics: pyiqa (NIMA/MUSIQ/...), MS-SSIM, OpenAI CLIP
+# Install AFTER requirements-gpu.txt (torch must already be the CUDA build,
+# otherwise pip pulls the CPU torch from PyPI):
+#     pip install -r requirements-gpu.txt
+#     pip install -r requirements-neural.txt
+#
+# *** pyiqa installs opencv-python-headless, which CLOBBERS cv2 (the contrib
+# *** build or the custom CUDA build). After this file, ALWAYS re-enforce
+# *** OpenCV - setup\setup_windows.ps1 does this automatically:
+#       pip uninstall -y opencv-python opencv-python-headless opencv-contrib-python-headless
+#       pip install --no-deps --force-reinstall "opencv-contrib-python>=4.8,<5"   (or the CUDA wheel)
+# =============================================================================
+-r requirements-gpu.txt
+
+pyiqa>=0.1.10,<1
+pytorch-msssim>=1.0,<2
+# PyPI package that provides the `clip` module (neural_iqa.py also accepts
+# open-clip-torch as a fallback).
+openai-clip>=1.0.1,<2
+ftfy>=6.0,<7
+# openai-clip imports pkg_resources (removed in setuptools 82); torch also caps it.
+setuptools>=61,<82
+regex>=2023.0.0
