@@ -1111,4 +1111,4 @@ How to read it: **the format hierarchy decides only when the measured pixels are
 
 Proprietary - see repository owner. Author: Naman Shrimal (see `pyproject.toml`).
 
-Built on OpenCV, NumPy, SciPy, scikit-image, PyTorch, pyiqa, OpenAI CLIP, CuPy, FFmpeg and libvmaf, MediaInfo, FastAPI and libtorrent. This repository continues [4K-Videolyzer](https://github.com/Namans12/4K-Videolyzer).
+Built on OpenCV, NumPy, SciPy, scikit-image, PyTorch, pyiqa, OpenAI CLIP, CuPy, FFmpeg and libvmaf, MediaInfo, FastAPI and libtorrent.

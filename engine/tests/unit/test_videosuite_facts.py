@@ -629,8 +629,52 @@ def test_local_file_with_an_unknown_audio_rate_has_an_unknown_video_rate():
 
 
 def test_a_stream_rate_is_kept_as_is():
-    rec = facts.record_from_probe("a.mkv", _qa_probe(video_kbps=24200), size_bytes=1_250_000_000)
+    rec = facts.record_from_probe("a.mkv", _qa_probe(video_kbps=24200), size_bytes=3_125_000_000)
     assert rec["video"]["bitrate_kbps"] == 24200 and rec["video"]["bitrate_source"] == "stream"
+
+
+def test_a_stated_rate_above_the_whole_files_rate_is_a_wrong_label():
+    """The Sixth Sense, GalaxyRG: the label says 22857 kb/s, the whole file has 3001."""
+    probe = _qa_probe(video_kbps=22857, audio_kbps=(384,), duration=6443.48)
+    rec = facts.record_from_probe("a.mkv", probe, size_bytes=2_417_340_666)
+    assert rec["video"]["bitrate_kbps"] == 2617 and rec["video"]["bitrate_source"] == "container_minus_audio"
+    head = facts.record_from_probe("a.mkv", probe, size_bytes=1024, whole_file=False)
+    assert head["video"]["bitrate_kbps"] == 22857                                                   # a head proves nothing yet
+    rec = facts.mark_partial(head, probed_bytes=1024, real_size=2_417_340_666, real_name="b.mkv", coverage="head")
+    assert rec["video"]["bitrate_kbps"] == 2617 and rec["video"]["bitrate_source"] == "container_minus_audio"
+
+
+def test_a_true_label_of_a_partial_file_is_kept():
+    head = facts.record_from_probe("a.mkv", _qa_probe(video_kbps=9232), size_bytes=1024, whole_file=False)
+    rec = facts.mark_partial(head, probed_bytes=1024, real_size=1_250_000_000, real_name="b.mkv", coverage="head")
+    assert rec["video"]["bitrate_kbps"] == 9232 and rec["video"]["bitrate_source"] == "stream"
+
+
+def test_a_cached_record_with_an_impossible_rate_is_read_again(tmp_path):
+    from videosuite.pipeline import load_or_build_record
+    film = tmp_path / "a.mkv"
+    film.write_bytes(b"x" * 1000)
+    st, built = film.stat(), []
+
+    def build(path, kbps):
+        built.append(kbps)
+        rec = facts.record_from_probe(path, _qa_probe(transfer="bt709"), size_bytes=st.st_size, mtime_ns=st.st_mtime_ns)
+        rec["container"]["overall_bitrate_kbps"] = 3001
+        rec["video"].update(codec="h264", bitrate_kbps=kbps, bitrate_source="stream")
+        return rec
+
+    load_or_build_record(str(film), lambda p: build(p, 22857), tmp_path / "c")
+    assert load_or_build_record(str(film), lambda p: build(p, 2617), tmp_path / "c")["video"]["bitrate_kbps"] == 2617
+    assert load_or_build_record(str(film), lambda p: build(p, 1), tmp_path / "c")["video"]["bitrate_kbps"] == 2617
+    assert built == [22857, 2617]
+
+
+def test_a_wrong_dolby_digital_label_gives_way_to_the_sounds_own_rate():
+    from remux_planner import _audio_kbps
+    assert _audio_kbps("eac3", "4607985", "384000") == 384
+    assert _audio_kbps("eac3", "768000", "768000") == 768 and _audio_kbps("eac3", "1536000", "1024000") == 1536
+    assert _audio_kbps("dts", "4200000", "1509000") == 4200 and _audio_kbps("truehd", "4200000", None) == 4200
+    assert _audio_kbps("aac", None, "256000") == 256
 
 
 def test_mark_partial_subtracts_known_audio_from_the_real_total():

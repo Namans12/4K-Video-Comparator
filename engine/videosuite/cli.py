@@ -998,6 +998,8 @@ def main(argv: Optional[Sequence[str]] = None, build_fn: Optional[Callable[[str]
             print("videosuite: ffprobe was not found; install the Video Comparator's tools (setup\\setup_windows.bat) or put ffprobe on PATH", file=sys.stderr)
             return EXIT_NO_FFPROBE
         build = functools.partial(build_record, deep_dv=args.deep_dv)
+        if getattr(args, "real_size", None) is not None:               # a head of a larger file
+            build = functools.partial(build, whole_file=False)
     else:
         build = build_fn
     cache_dir = Path(args.cache_dir) if args.cache_dir else default_cache_dir()

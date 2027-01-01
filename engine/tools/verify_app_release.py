@@ -236,7 +236,7 @@ def verify_release(root: Path, manifest: Dict[str,Any], *, smoke: bool=True,
         if not re.fullmatch('[0-9a-f]{40}',str(row['revision'])) or not re.fullmatch('[0-9a-f]{64}',str(row['tree_hash'])):
             raise ValueError('source identity mismatch')
     suite=manifest['suite']
-    if (not isinstance(suite,dict) or suite.get('facts_version')!=3 or suite.get('engine_tag')!='6661bb8f'
+    if (not isinstance(suite,dict) or suite.get('facts_version')!=3 or suite.get('engine_tag')!='f0e29493'
         or not isinstance(suite.get('schemas'),dict) or not isinstance(suite.get('rules_versions'),dict)):
         raise ValueError('suite identity mismatch')
     indexed={}

@@ -34,7 +34,7 @@ def release_tree(tmp_path):
         install_profile="rtx3050ti-cu126-py311", sources={k: dict(revision="a"*40, tree_hash="b"*64)
         for k in ("comparizer", "dashboard")},
         suite=dict(version="0.7.0", capabilities=["offline_payload"], schemas={}, facts_version=3,
-                   engine_tag="6661bb8f", rules_versions={}),
+                   engine_tag="f0e29493", rules_versions={}),
         frontend=dict(build_id="build-A", entry="dist/index.html"),
         backend=dict(build_id="build-A", entry="app_host.py"),
         locks={k: "c"*64 for k in ("suite_sha256", "dashboard_sha256", "npm_sha256")},

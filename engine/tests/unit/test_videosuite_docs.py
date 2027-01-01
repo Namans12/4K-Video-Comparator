@@ -100,7 +100,7 @@ def test_videosuite_docs_explain_packaged_offline_assets():
     guide = (ROOT / 'VIDEOSUITE.md').read_text('utf-8')
     for text in ('offline_payload', 'VIDEOSUITE_OFFLINE=1', 'NIMA', 'timm', 'CLIP',
                  'BPE', 'before a pixel worker starts', 'no runtime downloads',
-                 '6661bb8f', 'FACTS_VERSION = 3'):
+                 'f0e29493', 'FACTS_VERSION = 3'):
         assert text in guide
 
 

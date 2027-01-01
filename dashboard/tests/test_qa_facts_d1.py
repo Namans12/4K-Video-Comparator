@@ -218,3 +218,11 @@ def test_winner_name_only_claim_is_labelled():
     other = _release("B.2026.mkv", tv_score=70, dv_profile="Unknown")
     reasons = comparison.pick_winner([best, other])["reasons"]
     assert any("not checked" in r and "Dolby Vision" in r for r in reasons)
+
+
+def test_a_stated_rate_above_the_whole_files_rate_is_a_wrong_label():
+    # The Sixth Sense, GalaxyRG: the label says 22.86 Mbps, the whole file has 3.0
+    mbps, estimated = analysis.get_bitrate_info(
+        {"BitRate": "22857601"}, {"tags": {"BPS": "22857601"}}, None,
+        file_size_gb=2.42, duration_min=107.39, audio_total_kbps=384)
+    assert estimated and 2.5 < mbps < 2.7

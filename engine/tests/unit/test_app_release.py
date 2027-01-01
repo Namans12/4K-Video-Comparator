@@ -49,7 +49,7 @@ def complete_release(tmp_path, version='0.7.0', caps=None):
     (release / 'dashboard/dashboard-manifest.json').write_text(json.dumps(component))
     manifest = dict(schema='videosuite-app-release/1', build_channel='release', qa_dirty=False,
         build_id='previous', install_profile='rtx3050ti-cu126-py311', sources=sources,
-        suite=dict(version=version, facts_version=3, engine_tag='6661bb8f',
+        suite=dict(version=version, facts_version=3, engine_tag='f0e29493',
                    capabilities=caps, schemas={}, rules_versions={}),
         frontend=frontend, backend=backend, locks=locks, tools=[], models=[],
         runtimes={k:'runtimes/lock/'+k for k in ('suite','dashboard')}, required_free_bytes=0,

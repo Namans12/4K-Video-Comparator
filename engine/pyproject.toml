@@ -78,7 +78,7 @@ dev = [
 ]
 
 [project.urls]
-Repository = "https://github.com/Namans12/4K-Videolyzer-2"
+Repository = "https://github.com/Namans12/4K-Video-Comparator"
 
 # This project is a flat collection of top-level modules (no src/ layout, no
 # single package directory). Tell setuptools to discover only the modules we

@@ -185,7 +185,7 @@ def probe_file(path: str) -> Dict[str, Any]:
                 "channels": _i(s.get("channels")) or 0,
                 "channel_layout": str(s.get("channel_layout") or ""),
                 "sample_rate": _i(s.get("sample_rate")) or 0,
-                "bitrate_kbps": _kbps(_bps_tag(tags) or s.get("bit_rate")),
+                "bitrate_kbps": _audio_kbps(entry["codec"], _bps_tag(tags), s.get("bit_rate")),
                 "profile": str(s.get("profile") or ""),
             })
             out["audio"].append(entry)
@@ -344,6 +344,13 @@ def _kbps(v: Any) -> int:
         return int(int(v) / 1000)
     except (TypeError, ValueError):
         return 0
+
+
+def _audio_kbps(codec: str, tag: Any, header: Any) -> int:
+    """The tag's rate, else the header's. Dolby Digital (Plus) states its exact rate in the sound itself, so a tag more
+    than three times that is a wrong label from another file."""
+    stated, own = _kbps(tag), _kbps(header)
+    return own if not stated or (codec in ("ac3", "eac3") and 0 < own * 3 < stated) else stated
 
 
 # ==================== SAFETY ====================

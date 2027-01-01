@@ -155,7 +155,7 @@ def title_page_html() -> str:
 <div class="titlepage">
   <div class="t1">4K Video Comparator</div>
   <div class="t2">Complete reference: setup from scratch, usage, troubleshooting, accuracy and internals</div>
-  <div class="meta">Generated {today}<br>Repository: github.com/Namans12/4K-Videolyzer-2<br>
+  <div class="meta">Generated {today}<br>Repository: github.com/Namans12/4K-Video-Comparator<br>
   Built from branch <code>{branch}</code> (latest commit <code>{commit}</code>)</div>
   <div class="box"><b>How to use this document.</b> Part I is the README: purpose, quick start, step-by-step
   installation, moving to a new machine, the OpenCV CUDA decision, usage, every known breaking point with its fix,

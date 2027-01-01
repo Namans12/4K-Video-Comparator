@@ -536,9 +536,11 @@ def get_bitrate_info(
     if ffprobe_video:
         candidates.append(ffprobe_video.get("bit_rate"))
         candidates.append((ffprobe_video.get("tags") or {}).get("BPS"))
+    # A stated rate clearly above the whole file's rate is a wrong label left over from another file (20 % as in the engine).
+    whole_bps = file_size_gb * 8_000_000_000 / (duration_min * 60) if file_size_gb and duration_min and duration_min > 0 else None
     for candidate in candidates:
         value = coerce_float(candidate)
-        if value and value > 1_000:
+        if value and value > 1_000 and not (whole_bps and value > whole_bps * 1.2):
             reported = round(value / 1_000_000, 2)
             # Partial-probe sanity check: if size+duration says ≥ 2× the
             # reported bitrate, the reported one came from a sparse head

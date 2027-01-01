@@ -670,6 +670,10 @@ class MetadataExtractor:
             bitrate_kbps, bitrate_source = ffprobe_bitrate_kbps, ffprobe_source
         elif bitrate_kbps <= 0:
             bitrate_kbps, bitrate_source = self._container_minus_audio_kbps(video_path)
+        from videosuite.facts import rate_fits_file
+        if duration > 0 and not rate_fits_file(bitrate_kbps, os.path.getsize(video_path) * 8 / duration / 1000):
+            self.logger.info(f"the stated video bitrate ({bitrate_kbps} kbps) is above the whole file's: wrong label, not used")
+            bitrate_kbps, bitrate_source = self._container_minus_audio_kbps(video_path)
 
         # Detect codec family
         codec_family = self._detect_codec_family(codec, codec_profile)

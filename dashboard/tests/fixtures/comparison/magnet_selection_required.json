@@ -91,7 +91,7 @@
   "run_id": "run-0001",
   "stage": "selection_required",
   "versions": {
-   "engine_tag": "6661bb8f",
+   "engine_tag": "f0e29493",
    "facts_version": 3,
    "rules_versions": {},
    "tool_version": "0.7.0"

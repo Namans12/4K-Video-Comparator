@@ -47,6 +47,6 @@ The build also needs the packed downloads (`build-parts.zip`, 4 GB) and the buil
 
 ## Rules
 
-- Scoring does not change by accident. The engine has a fingerprint (now `6661bb8f`), and `engine/tests/unit/fixtures/videosuite_scores_before_plan4a.json` is never edited.
+- Scoring does not change by accident. The engine has a fingerprint (now `f0e29493`), and `engine/tests/unit/fixtures/videosuite_scores_before_plan4a.json` is never edited.
 - Every backend route and setting must be in `dashboard/README.md`. A test checks it.
 - No real torrent links, films or personal settings in the code.

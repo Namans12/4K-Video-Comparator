@@ -85,7 +85,7 @@ def test_actual_version_emitter_is_accepted_by_release_manifest_validator(tmp_pa
     assert result.returncode == 0, result.stderr
     emitted = json.loads(result.stdout)
     assert emitted['tool_version'] == '0.7.0'
-    assert emitted['facts_version'] == 3 and emitted['engine_tag'] == '6661bb8f'
+    assert emitted['facts_version'] == 3 and emitted['engine_tag'] == 'f0e29493'
     root, pointer, manifest = release_tree(tmp_path)
     manifest['suite'] = {'version': emitted['tool_version'], **{key: emitted[key] for key in
                         ('capabilities', 'schemas', 'facts_version', 'engine_tag', 'rules_versions')}}

@@ -95,7 +95,7 @@ def resolve_release(install_root: Path):
                 or value.get("entry") != entry):
             raise ValueError("release component build identity mismatch")
     suite = manifest["suite"]
-    if (not isinstance(suite, dict) or suite.get("facts_version") != 3 or suite.get("engine_tag") != "6661bb8f"
+    if (not isinstance(suite, dict) or suite.get("facts_version") != 3 or suite.get("engine_tag") != "f0e29493"
             or not isinstance(suite.get("capabilities"), list) or "offline_payload" not in suite["capabilities"]
             or not isinstance(suite.get("version"), str) or not isinstance(suite.get("schemas"), dict)
             or not isinstance(suite.get("rules_versions"), dict)):

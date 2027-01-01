@@ -58,6 +58,9 @@ def _read_cached(cached: Path, rid: str, path: str) -> Optional[Dict[str, Any]]:
         return None
     if validate_record(rec) or rec["id"] != rid or rec["source"]["path"] != path or rec["facts_version"] != FACTS_VERSION:
         return None
+    from videosuite.facts import rate_fits_file                        # lazy: facts is only needed for this check
+    if not rate_fits_file(rec["video"].get("bitrate_kbps"), rec["container"].get("overall_bitrate_kbps")):
+        return None                                                    # read before wrong rate labels were recognised
     return rec
 
 

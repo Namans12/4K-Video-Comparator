@@ -141,7 +141,7 @@ def _result(depth, results, **changes):
                   completed_stages=["planning", "facts"] + (["quick"] if depth == "quick" else ["pixels", "rank"]),
                   overall={} if results in ("overall", "both") else None,
                   device={} if results in ("device", "both") else None,
-                  provenance=dict(engine_tag="6661bb8f", tool_version="0.7.0"))
+                  provenance=dict(engine_tag="f0e29493", tool_version="0.7.0"))
     result.update(changes)
     return result
 
@@ -150,7 +150,7 @@ def _result(depth, results, **changes):
 def test_videosuite_comparison_gate_accepts_each_honest_mode(key):
     depth, results = MODES[key]
     check_mode(_result(depth, results), depth, results,
-               dict(suite=dict(engine_tag="6661bb8f", version="0.7.0")))
+               dict(suite=dict(engine_tag="f0e29493", version="0.7.0")))
 
 
 @pytest.mark.parametrize("change", [

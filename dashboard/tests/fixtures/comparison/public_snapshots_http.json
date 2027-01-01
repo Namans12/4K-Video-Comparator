@@ -1245,7 +1245,7 @@
    ],
    "provenance": {
     "build_id": null,
-    "engine_tag": "6661bb8f",
+    "engine_tag": "f0e29493",
     "facts_version": 3,
     "records_digest": "8a32409d2bc14f277b1c0a4439f40bff86feca1263970fbb5e2b8b9f303786a9",
     "rules_versions": {
@@ -1257,7 +1257,7 @@
    "reports": [
     {
      "kind": "json",
-     "name": "A_vs_B_accurate_927080d52b.json",
+     "name": "A_vs_B_accurate_595ad46b03.json",
      "pair": [
       "A.mkv",
       "B.mkv"
@@ -1266,13 +1266,13 @@
       "2e9929ac57d537af2a54a53d3c96d15af6fb4526",
       "aa62d61172a26aa7aec6cfa47a3e4bcc892d06c9"
      ],
-     "report_id": "2d569b0740800d53",
+     "report_id": "b9c45d7009bfbd13",
      "sha256": "c3fd93755e9a277a91a90575791a7901d50fe6b2415adba49aec3be37ca974dd",
-     "url": "/comparison/runs/run-0001/reports/2d569b0740800d53"
+     "url": "/comparison/runs/run-0001/reports/b9c45d7009bfbd13"
     },
     {
      "kind": "json",
-     "name": "A_vs_C_accurate_40505309d8.json",
+     "name": "A_vs_C_accurate_ff78b9aaeb.json",
      "pair": [
       "A.mkv",
       "C.mkv"
@@ -1281,13 +1281,13 @@
       "2e9929ac57d537af2a54a53d3c96d15af6fb4526",
       "7b744b6c607f349a50d8af4e976ef0ac7c0b3d49"
      ],
-     "report_id": "21ee9be4cfe968b8",
+     "report_id": "d47458f9887c7045",
      "sha256": "96dffdd16d2471f4bd5b500664ae6bdf4891d478b7c0d93d2331cacdc621f8ad",
-     "url": "/comparison/runs/run-0001/reports/21ee9be4cfe968b8"
+     "url": "/comparison/runs/run-0001/reports/d47458f9887c7045"
     },
     {
      "kind": "json",
-     "name": "B_vs_C_accurate_e8879b608b.json",
+     "name": "B_vs_C_accurate_9c9dc87d9e.json",
      "pair": [
       "B.mkv",
       "C.mkv"
@@ -1296,9 +1296,9 @@
       "aa62d61172a26aa7aec6cfa47a3e4bcc892d06c9",
       "7b744b6c607f349a50d8af4e976ef0ac7c0b3d49"
      ],
-     "report_id": "17f17bf0d335c358",
+     "report_id": "5397ed4cc8fe0b1e",
      "sha256": "177a450230db32e715885468689a12c1921957762656af5d15237bf5bfecc29f",
-     "url": "/comparison/runs/run-0001/reports/17f17bf0d335c358"
+     "url": "/comparison/runs/run-0001/reports/5397ed4cc8fe0b1e"
     }
    ],
    "request": {
@@ -1401,7 +1401,7 @@
     "run_id": "run-0001",
     "stage": "done",
     "versions": {
-     "engine_tag": "6661bb8f",
+     "engine_tag": "f0e29493",
      "facts_version": 3,
      "rules_versions": {
       "sony_bravia_8_ii": 3
@@ -1491,7 +1491,7 @@
    "run_id": "run-0001",
    "stage": "done",
    "versions": {
-    "engine_tag": "6661bb8f",
+    "engine_tag": "f0e29493",
     "facts_version": 3,
     "rules_versions": {
      "sony_bravia_8_ii": 3
@@ -1583,7 +1583,7 @@
     "run_id": "run-0001",
     "stage": "done",
     "versions": {
-     "engine_tag": "6661bb8f",
+     "engine_tag": "f0e29493",
      "facts_version": 3,
      "rules_versions": {
       "sony_bravia_8_ii": 3
@@ -1691,7 +1691,7 @@
    "run_id": "run-0001",
    "stage": "awaiting_confirmation",
    "versions": {
-    "engine_tag": "6661bb8f",
+    "engine_tag": "f0e29493",
     "facts_version": 3,
     "rules_versions": {
      "sony_bravia_8_ii": 3
@@ -2968,7 +2968,7 @@
    ],
    "provenance": {
     "build_id": null,
-    "engine_tag": "6661bb8f",
+    "engine_tag": "f0e29493",
     "facts_version": 3,
     "records_digest": "8a32409d2bc14f277b1c0a4439f40bff86feca1263970fbb5e2b8b9f303786a9",
     "rules_versions": {
@@ -2980,7 +2980,7 @@
    "reports": [
     {
      "kind": "json",
-     "name": "A_vs_B_accurate_927080d52b.json",
+     "name": "A_vs_B_accurate_595ad46b03.json",
      "pair": [
       "A.mkv",
       "B.mkv"
@@ -2989,13 +2989,13 @@
       "2e9929ac57d537af2a54a53d3c96d15af6fb4526",
       "aa62d61172a26aa7aec6cfa47a3e4bcc892d06c9"
      ],
-     "report_id": "2d569b0740800d53",
+     "report_id": "b9c45d7009bfbd13",
      "sha256": "c3fd93755e9a277a91a90575791a7901d50fe6b2415adba49aec3be37ca974dd",
-     "url": "/comparison/runs/run-0001/reports/2d569b0740800d53"
+     "url": "/comparison/runs/run-0001/reports/b9c45d7009bfbd13"
     },
     {
      "kind": "json",
-     "name": "A_vs_C_accurate_40505309d8.json",
+     "name": "A_vs_C_accurate_ff78b9aaeb.json",
      "pair": [
       "A.mkv",
       "C.mkv"
@@ -3004,13 +3004,13 @@
       "2e9929ac57d537af2a54a53d3c96d15af6fb4526",
       "7b744b6c607f349a50d8af4e976ef0ac7c0b3d49"
      ],
-     "report_id": "21ee9be4cfe968b8",
+     "report_id": "d47458f9887c7045",
      "sha256": "96dffdd16d2471f4bd5b500664ae6bdf4891d478b7c0d93d2331cacdc621f8ad",
-     "url": "/comparison/runs/run-0001/reports/21ee9be4cfe968b8"
+     "url": "/comparison/runs/run-0001/reports/d47458f9887c7045"
     },
     {
      "kind": "json",
-     "name": "B_vs_C_accurate_e8879b608b.json",
+     "name": "B_vs_C_accurate_9c9dc87d9e.json",
      "pair": [
       "B.mkv",
       "C.mkv"
@@ -3019,9 +3019,9 @@
       "aa62d61172a26aa7aec6cfa47a3e4bcc892d06c9",
       "7b744b6c607f349a50d8af4e976ef0ac7c0b3d49"
      ],
-     "report_id": "17f17bf0d335c358",
+     "report_id": "5397ed4cc8fe0b1e",
      "sha256": "177a450230db32e715885468689a12c1921957762656af5d15237bf5bfecc29f",
-     "url": "/comparison/runs/run-0001/reports/17f17bf0d335c358"
+     "url": "/comparison/runs/run-0001/reports/5397ed4cc8fe0b1e"
     }
    ],
    "request": {
@@ -3124,7 +3124,7 @@
     "run_id": "run-0001",
     "stage": "done",
     "versions": {
-     "engine_tag": "6661bb8f",
+     "engine_tag": "f0e29493",
      "facts_version": 3,
      "rules_versions": {
       "sony_bravia_8_ii": 3
@@ -3214,7 +3214,7 @@
    "run_id": "run-0001",
    "stage": "done",
    "versions": {
-    "engine_tag": "6661bb8f",
+    "engine_tag": "f0e29493",
     "facts_version": 3,
     "rules_versions": {
      "sony_bravia_8_ii": 3

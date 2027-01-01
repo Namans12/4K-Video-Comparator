@@ -131,7 +131,7 @@ print("DENIED urllib requests torch HF IPv6 connected UDP sendto send sendall")
 
 def test_offline_capability_does_not_change_engine_or_facts():
     from videosuite import __version__, cli
-    assert (pixel.ENGINE_TAG, FACTS_VERSION) == ("6661bb8f", 3)
+    assert (pixel.ENGINE_TAG, FACTS_VERSION) == ("f0e29493", 3)
     assert __version__ == "0.7.0"
     preserved = ["devices", "version", "device_quality", "best_player", "guards", "settings", "score_partial", "pair_progress", "calibration", "offline_payload", "compare_all", "compare_plan", "neutral_only", "record_snapshot"]
     assert cli.CAPABILITIES[:len(preserved)] == preserved

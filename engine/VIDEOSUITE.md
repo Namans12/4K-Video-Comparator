@@ -287,7 +287,7 @@ Missing or corrupt assets refuse Full comparison with a named asset error; there
 no runtime downloads and no substitute metrics. Repair the packaged release to restore
 Full comparison. Metadata commands remain available. Source CLI defaults are unchanged.
 The external wrapper preserves the engine's arguments, working directory and exit code;
-the engine is `6661bb8f`, with `FACTS_VERSION = 3`. The 2026-12-14 QA round changed scoring where findings proved it wrong
+the engine is `f0e29493`, with `FACTS_VERSION = 3`. The 2026-12-14 QA round changed scoring where findings proved it wrong
 (motion and noise bursts, picture pairing by presentation time, the near-tie confidence cap, Quick
 rate tolerances: 2%, 10% when a rate is an estimate; the HDR axis now uses its real name `hdr_fidelity` in the decision weights, so it carries weight 0.15, halved unless both files are HDR); the locked score snapshot is unchanged.
 The 2026-12-16 QA round moved the engine to `6704a771`: an axis that is not compared (HDR fidelity when HDR meets SDR)
@@ -336,6 +336,10 @@ The 2027-01-01 Avatar check moved it to `6661bb8f`. Scoring changed, with the ow
 disc", or nothing about the source, no longer costs points on noise, motion and information (it was 20, 5 or 10 %); WEBRip, HDTV,
 DVDRip and CAM names keep their lower trust. Files with a few oddly timed frames are paired by the picture itself, so they are no
 longer compared one frame apart.
+
+The 2027-01-02 fix moved it to `f0e29493`: a picture rate written in the file that is clearly above the rate of the whole file is a
+wrong label (left over from another file) and is no longer used; the rate is then the file total minus the sound. No score formula
+changed.
 
 The payload includes OpenCV BRISQUE model/range data, the default NIMA weights,
 timm inception_resnet_v2.tf_in1k at revision

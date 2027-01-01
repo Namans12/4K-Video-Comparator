@@ -139,6 +139,14 @@ SDR_TRANSFERS = frozenset(("bt709", "smpte170m", "bt470m", "bt470bg", "smpte240m
 _TS_HEAD_CAVEAT = "the duration of a transport stream is estimated from the downloaded bytes, so the bitrate is unknown"
 
 
+def rate_fits_file(kbps: Any, overall: Any) -> bool:
+    """False when a stated picture rate is clearly above the rate of the whole file: a wrong label, left over from another
+    file. The 20 percent are for a container that is longer than its picture. An unknown total, or one too small
+    to hold any picture (under 50 kb/s), proves nothing."""
+    numbers = all(isinstance(x, (int, float)) and not isinstance(x, bool) and x > 0 for x in (kbps, overall))
+    return not numbers or overall < 50 or kbps <= overall * 1.2
+
+
 def video_rate_from_total(overall: Optional[float], audio: Any, audio_list_complete: bool = True) -> tuple:
     """The video rate of a file whose video stream states none: ``(kbps, source)``.
 
@@ -187,7 +195,8 @@ def mark_partial(rec: Dict[str, Any], *, probed_bytes: int, real_size: int, real
         except (OverflowError, ValueError):                           # a size too large for a float: no bitrate, never a crash
             overall = None
     container["overall_bitrate_kbps"] = overall
-    if rec["video"].get("bitrate_source") != "stream":           # the probed total was the head's, not the whole file's
+    if rec["video"].get("bitrate_source") != "stream" or not rate_fits_file(rec["video"].get("bitrate_kbps"), overall):
+        # not stated (the probed total was the head's, not the whole file's), or a label that cannot be true
         rec["video"]["bitrate_kbps"], rec["video"]["bitrate_source"] = video_rate_from_total(
             overall, rec.get("audio"), container.get("format") in ("matroska", "mp4"))
     rec["claims"] = parse_claims(real_name)
@@ -370,9 +379,10 @@ def detect_frame_rate(path: str) -> Optional[Dict[str, Any]]:
 def record_from_probe(path: str, probe: Dict[str, Any], dv: Optional[Dict[str, Any]] = None,
                       size_bytes: Optional[int] = None, mtime_ns: Optional[int] = None,
                       hdr10plus: Optional[Dict[str, Any]] = None, tools: Optional[Dict[str, str]] = None,
-                      frame_rate: Optional[Dict[str, Any]] = None) -> Dict[str, Any]:
+                      frame_rate: Optional[Dict[str, Any]] = None, whole_file: bool = True) -> Dict[str, Any]:
     """The media record for one file from its probe, Dolby Vision facts (``dv``), HDR10+ sample (``hdr10plus``) and
-    frame rate mode (``frame_rate``, see ``detect_frame_rate``)."""
+    frame rate mode (``frame_rate``, see ``detect_frame_rate``). ``whole_file=False`` is a head of a larger file: its size
+    says nothing about a stated rate, ``mark_partial`` checks that against the real size."""
     probe = probe or {}
     size = size_bytes if size_bytes is not None else probe.get("size")
     rec = new_record(path, size, mtime_ns)
@@ -387,6 +397,8 @@ def record_from_probe(path: str, probe: Dict[str, Any], dv: Optional[Dict[str, A
                              "duration_s": duration, "overall_bitrate_kbps": overall})
     v = probe["video"][0]
     stream_kbps = v.get("bitrate_kbps") or None
+    if whole_file and not rate_fits_file(stream_kbps, overall):
+        stream_kbps = None
     rec["video"].update({
         "codec": normalise_video_codec(v.get("codec")), "profile": v.get("profile") or None, "level": v.get("level"),
         "width": v.get("width"), "height": v.get("height"), "fps": v.get("fps"), "bit_depth": bit_depth(v),
@@ -529,7 +541,7 @@ def dv_tier2(path: str) -> Optional[Dict[str, Any]]:
 def build_record(path: str, probe_fn: Optional[Callable[[str], Dict[str, Any]]] = None,
                  dv_fn: Optional[Callable[[str], Optional[Dict[str, Any]]]] = None,
                  hdr10plus_fn: Optional[Callable[[str], Optional[Dict[str, Any]]]] = None,
-                 deep_dv: bool = False) -> Dict[str, Any]:
+                 deep_dv: bool = False, whole_file: bool = True) -> Dict[str, Any]:
     """Probe one file. ``probe_fn``/``dv_fn``/``hdr10plus_fn`` are injectable; defaults use the Comparizer's own probes.
 
     Dolby Vision is only looked for in HEVC; the HDR10+ sample is only taken for PQ (``smpte2084``) video.
@@ -551,4 +563,5 @@ def build_record(path: str, probe_fn: Optional[Callable[[str], Dict[str, Any]]] 
         plus = (hdr10plus_fn or detect_hdr10plus)(path)
     tools = {"ffprobe": ffprobe_version() if default_probe else ""}
     return record_from_probe(path, probe, dv=dv, size_bytes=size, mtime_ns=mtime, hdr10plus=plus, tools=tools,
-                             frame_rate=detect_frame_rate(path) if default_probe and probe.get("video") else None)
+                             frame_rate=detect_frame_rate(path) if default_probe and probe.get("video") else None,
+                             whole_file=whole_file)
